@@ -1,0 +1,67 @@
+MesenCE KO 2.2.1 R1 TEST — 수정 소스 빌드
+========================================
+
+이 ZIP에는 MesenCE 2.2.1 전체 원본 소스와 KO 변경, 셰이더, 테스트,
+Windows x64 빌드 스크립트가 포함됩니다.
+기준 커밋: 20ba206cef5ba207c21203176d02cb9f43dda9fb
+
+이 수정판은 C# UI/입력/출력 편의 기능을 변경했습니다.
+에뮬레이션 코어의 C++ 소스는 변경하지 않았습니다.
+공식 2.2.1 배포본에서 추출한 일치하는 네이티브 의존성 아카이브를 사용합니다.
+build-support/Dependencies.zip은 검증된 공식 파일이며, 실행 전 빌드 과정에서
+UI 리소스로 포함되고 Mesen이 첫 실행 시 포터블 설정 폴더에 추출합니다.
+
+1. Windows PowerShell
+----------------------
+.NET 8 SDK를 설치하고 이 소스 폴더에서 실행합니다.
+검증한 SDK는 8.0.428이며, 일반 사용자는 SDK를 설치할 필요가 없습니다.
+
+  .\build-support\publish-windows.ps1 -SourceRoot . -OutputDirectory .\publish-win-x64 -DependenciesArchive .\build-support\Dependencies.zip
+
+실행 정책이 로컬 스크립트를 차단하면 스크립트 내용을 검토하고 해당 컴퓨터의
+정책에 맞게 실행하세요. 스크립트는 정책이나 보안 설정을 변경하지 않습니다.
+빌드에는 NuGet 패키지를 받을 수 있는 인터넷 연결이 필요합니다.
+
+2. Linux / bash
+----------------
+.NET 8 SDK와 Python 3를 설치한 뒤 소스 폴더에서 실행합니다.
+
+  bash build-support/publish-windows.sh . ./publish-win-x64 ./build-support/Dependencies.zip
+
+별도 SDK 위치를 사용하려면 DOTNET=/절대/경로/dotnet 환경변수를 지정합니다.
+결과는 Windows x64용이며 Linux에서 직접 실행하는 파일이 아닙니다.
+빌드 스크립트는 셰이더/문서/라이선스와 첫 실행 settings.json을 함께 배치합니다.
+출력 폴더에 이미 settings.json이 있으면 해당 파일을 덮어쓰지 않습니다.
+완전히 새 배포본을 만들 때는 비어 있는 출력 폴더를 지정하세요.
+
+3. 공식 네이티브 파일 다시 추출
+--------------------------------
+Python 3에서 아래 명령으로 정확한 공식 배포본을 받고 의존성을 다시 추출합니다.
+이미 있는 공식 ZIP도 SHA-256 일치 확인을 통과해야 합니다.
+
+  python build-support/extract_official_dependencies.py
+
+공식 ZIP SHA-256:
+  c19e10b3b3865eb0e86e4d01bf09a5027a4452081c04b5bd5b6cbbf76e346fd6
+Dependencies.zip SHA-256:
+  8ed7c11111ee6db28a77be04d56e3042230af1f9c27657f636039d31ebc0064b
+MesenCore.dll SHA-256:
+  55a5f918c8ead04d4a401fc12f0ce9e4de69bebbc484f1ca3a7c018916b1fad1
+
+C++ 코어까지 수정하려면 원본 COMPILING.md와 플랫폼별 프로젝트/Makefile을 따르고
+새 코어에 맞는 의존성을 구성해야 합니다. 위 스크립트는 원본 코어가 유지되는
+이번 KO 수정판을 빌드하기 위한 경로이며, 새 코어를 원본으로 위장하지 않습니다.
+
+4. 검증 자료
+-------------
+QA_KO_R1.txt: 통과한 검증과 실제 Windows 실행 미확인 범위.
+tests/KoInputCapture: 실제 입력 처리 코드를 연결한 상태 전이 검증.
+tests/ShaderRendererTests: 실제 제품 렌더러/프리셋/설정 동기화 코드 검증.
+verification: 최종 검증 보고서/로그와 GPU 테스트 패턴 출력.
+
+한국어 문구 재적용 스크립트: ko-tools/localize_ui.py
+원본 전체 소스에는 원래 개발용 영문 README 및 기종별 프로젝트도 보존했습니다.
+
+이 빌드는 자체 포함 .NET 8 Windows x64 publish입니다.
+공식 배포본의 NativeAOT 단일 실행파일과 파일 구성 및 빌드 방식이 다릅니다.
+사용할 때는 publish 출력의 모든 파일과 하위 폴더를 함께 배포해야 합니다.

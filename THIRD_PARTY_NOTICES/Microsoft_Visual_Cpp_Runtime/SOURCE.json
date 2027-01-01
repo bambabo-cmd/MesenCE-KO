@@ -1,0 +1,30 @@
+{
+  "source_url": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+  "resolved_download_url": "https://download.visualstudio.microsoft.com/download/pr/e9604e21-4b79-4096-a4b3-1b63d4b55b4d/CC0FF0EB1DC3F5188AE6300FAEF32BF5BEEBA4BDD6E8E445A9184072096B713B/VC_redist.x64.exe",
+  "archive_name": "vc_redist.x64.exe",
+  "archive_size": 25635768,
+  "archive_sha256": "cc0ff0eb1dc3f5188ae6300faef32bf5beeba4bdd6e8e445a9184072096b713b",
+  "version": "14.44.35211.0",
+  "files": [
+    {
+      "file": "msvcp140.dll",
+      "size": 557728,
+      "sha256": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9",
+      "cab_member": "msvcp140.dll_amd64"
+    },
+    {
+      "file": "vcruntime140.dll",
+      "size": 124544,
+      "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
+      "cab_member": "vcruntime140.dll_amd64"
+    },
+    {
+      "file": "vcruntime140_1.dll",
+      "size": 49792,
+      "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f",
+      "cab_member": "vcruntime140_1.dll_amd64"
+    }
+  ],
+  "cab_payload": "packages/vcRuntimeMinimum_amd64/cab1.cab",
+  "cab_sha256": "640aa6c516c72444523b8fbe034db46ff4e118ed02705340e3ccb62d426ff040"
+}

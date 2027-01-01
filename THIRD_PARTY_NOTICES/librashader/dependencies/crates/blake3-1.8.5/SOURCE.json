@@ -1,0 +1,53 @@
+{
+  "name": "blake3",
+  "version": "1.8.5",
+  "license_expression": "CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception",
+  "license_file": null,
+  "authors": [
+    "Jack O'Connor <oconnor663@gmail.com>",
+    "Samuel Neves"
+  ],
+  "repository": "https://github.com/BLAKE3-team/BLAKE3",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/blake3/blake3-1.8.5.crate",
+  "crate_sha256": "0aa83c34e62843d924f905e0f5c866eb1dd6545fc4d719e803d9ba6030371fce",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "fe9cfe94c5843bf43cb3a4f236eaff18e9c078513f105b4fad90a11772d7f350",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "f52ed13941e35d7f7119e535ef7f2f7a25a75a6d3403aff17db861c89e9760ae",
+      "size": 2629
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "ef9f1d208250e95dbe5b79b6cd34198e73af9c1df073c0e74259d14702ff7c94",
+      "size": 6358
+    },
+    {
+      "path": "LICENSE_A2",
+      "sha256": "00fcc7a934ddbc9ece2a7cc063ac788e284b703b1d705ccbba72d462aa97921e",
+      "size": 11361
+    },
+    {
+      "path": "LICENSE_A2LLVM",
+      "sha256": "a5695f57ea0c221e0e8b7d784ff774c35e88c3d3270353646a925880bb3492cc",
+      "size": 12267
+    },
+    {
+      "path": "LICENSE_CC0",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "size": 7048
+    }
+  ],
+  "license_files": [
+    "LICENSE_A2",
+    "LICENSE_A2LLVM",
+    "LICENSE_CC0"
+  ]
+}

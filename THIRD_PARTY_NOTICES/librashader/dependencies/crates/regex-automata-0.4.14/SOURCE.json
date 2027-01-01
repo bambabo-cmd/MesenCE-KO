@@ -1,0 +1,47 @@
+{
+  "name": "regex-automata",
+  "version": "0.4.14",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The Rust Project Developers",
+    "Andrew Gallant <jamslam@gmail.com>"
+  ],
+  "repository": "https://github.com/rust-lang/regex",
+  "homepage": "https://github.com/rust-lang/regex/tree/master/regex-automata",
+  "crate_url": "https://static.crates.io/crates/regex-automata/regex-automata-0.4.14.crate",
+  "crate_sha256": "6e1dd4122fc1595e8162618945476892eefca7b88c52820e74af6262213cae8f",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "efcc0016ad6392fed117d0532fb6b4dbf4efd1a5d219672a68d348ab39589000",
+      "size": 108
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "83e288a27db86536cc16d1b1b82e9c5e89276781340518d234ecc919dde093fc",
+      "size": 4277
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "a6338d56b8aabaa60eb784d53e45441747a231eac9c8b6da00ef577508410297",
+      "size": 5217
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "size": 1071
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

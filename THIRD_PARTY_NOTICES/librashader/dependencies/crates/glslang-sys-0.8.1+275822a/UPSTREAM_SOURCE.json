@@ -1,0 +1,14 @@
+{
+  "source_repository": "https://github.com/SnowflakePowered/glslang-rs",
+  "source_commit": "28a76e82a5969e8242119c4d540ffa10088d7c72",
+  "commit_origin": "checksum-verified crate .cargo_vcs_info.json",
+  "crate_published_with_dirty_worktree": false,
+  "files": [
+    {
+      "path": "upstream-root/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/SnowflakePowered/glslang-rs/28a76e82a5969e8242119c4d540ffa10088d7c72/LICENSE.md",
+      "sha256": "162b2e076e7fb5f1a1bbe5f9170a7ba30a860a96161c997dd888d6612f58e0e1",
+      "size": 2166
+    }
+  ]
+}

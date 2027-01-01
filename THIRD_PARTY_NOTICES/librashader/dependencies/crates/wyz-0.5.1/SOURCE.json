@@ -1,0 +1,40 @@
+{
+  "name": "wyz",
+  "version": "0.5.1",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [
+    "myrrlyn <self@myrrlyn.dev>"
+  ],
+  "repository": "https://github.com/myrrlyn/wyz",
+  "homepage": "https://myrrlyn.net/crates/wyz",
+  "crate_url": "https://static.crates.io/crates/wyz/wyz-0.5.1.crate",
+  "crate_sha256": "05f360fc0b24296329c78fda852a1e9ae82de9cf7b27dae4b7f62f118f77b9ed",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "fb749cff80bbd2ee5001d0b19baa9e8e8f0ba577cf054212abce5b09ff842876",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "91e8b522b0a6f9bdfca01cf33e3e4ce22ed0d2c777200ca8c6dc98dff25e88b0",
+      "size": 1152
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "f48d28e340bf863b5fb6551f444f484ab8f58e6600de2ab976782e57f551ef0a",
+      "size": 1196
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "411781fd38700f2357a14126d0ab048164ab881f1dcb335c1bb932e232c9a2f5",
+      "size": 1082
+    }
+  ],
+  "license_files": [
+    "LICENSE.txt"
+  ]
+}

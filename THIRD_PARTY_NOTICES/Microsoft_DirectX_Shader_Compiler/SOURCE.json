@@ -1,0 +1,54 @@
+{
+  "source_url": "https://api.nuget.org/v3-flatcontainer/microsoft.direct3d.dxc/1.9.2609.5/microsoft.direct3d.dxc.1.9.2609.5.nupkg",
+  "package": "Microsoft.Direct3D.DXC",
+  "version": "1.9.2609.5",
+  "archive_size": 53395273,
+  "archive_sha256": "73cfa082245918c2cc1ec6740250eb7377e83a757b3b3a3e16e0d71535bfbfc3",
+  "files": [
+    {
+      "file": "dxcompiler.dll",
+      "size": 22274872,
+      "sha256": "0689e2fee0a1c9df8662a59680469f24e2a3ad7ce6bbbcc9284f7a83172bfc59",
+      "archive_member": "build/native/bin/x64/dxcompiler.dll"
+    },
+    {
+      "file": "dxil.dll",
+      "size": 1995584,
+      "sha256": "64be2368211d257a038a7d4ea6bb3e24c878eb8d588c7b8414fccf759b69c2ac",
+      "archive_member": "build/native/bin/x64/dxil.dll"
+    }
+  ],
+  "notices": [
+    {
+      "file": "LICENSE-MS.txt",
+      "size": 13163,
+      "sha256": "734f72f239fe7b07b4c7203f294c1a7ce27095687278bab7e56d630d7c672963",
+      "archive_member": "LICENSE-MS.txt"
+    },
+    {
+      "file": "LICENSE-LLVM.txt",
+      "size": 1979,
+      "sha256": "729615317e28dd03907e46f0fc3b5e88f7853cee61d1a1471d2749335516b46f",
+      "archive_member": "LICENSE-LLVM.txt"
+    },
+    {
+      "file": "Microsoft.Direct3D.DXC.nuspec",
+      "size": 936,
+      "sha256": "39a4bb2388dca2b49e9c24b6208f6fac000dbd47ea379e304decab71281edc09",
+      "archive_member": "Microsoft.Direct3D.DXC.nuspec"
+    },
+    {
+      "file": "ReleaseNotes.md",
+      "size": 31138,
+      "sha256": "5e0c9736fc30b35c2a23398c086aa29ba3f566b7678e96c29a953ef0cc22a4b0",
+      "archive_member": "ReleaseNotes.md"
+    },
+    {
+      "file": "LICENCE-MIT.txt",
+      "size": 1093,
+      "sha256": "903df5512f7d02609fed0c780a9b704f5a3eeb6e4d84ebe42a29845c81899a3c",
+      "archive_member": "LICENCE-MIT.txt"
+    }
+  ],
+  "purpose": "The full upstream librashader Windows binary delay-imports dxcompiler.dll. The matching dxil.dll is distributed with it for DXIL validation."
+}

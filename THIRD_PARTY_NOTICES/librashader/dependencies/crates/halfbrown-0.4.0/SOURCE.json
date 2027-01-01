@@ -1,0 +1,46 @@
+{
+  "name": "halfbrown",
+  "version": "0.4.0",
+  "license_expression": "Apache-2.0/MIT",
+  "license_file": null,
+  "authors": [
+    "Heinz N. Gies <heinz@licenser.net>"
+  ],
+  "repository": "https://github.com/Licenser/halfbrown",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/halfbrown/halfbrown-0.4.0.crate",
+  "crate_sha256": "0c7ed2f2edad8a14c8186b847909a41fbb9c3eafa44f88bd891114ed5019da09",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "e607257481d075ea5973462235058fc3e3fc16922741d283903dbf40607cba7c",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "3bcd13b5595bdaaa99e03534e94779ba15e2679990c653a89c9a27c0db82fcc9",
+      "size": 1354
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "2b1fc8981fc30fbfac5433d1f886b36b32dca4c71c7b4451e21860c6a9600321",
+      "size": 644
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "002c2696d92b5c8cf956c11072baa58eaf9f6ade995c031ea635c6a1ee342ad1",
+      "size": 1069
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

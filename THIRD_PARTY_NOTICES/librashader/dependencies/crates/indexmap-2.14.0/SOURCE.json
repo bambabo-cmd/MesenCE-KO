@@ -1,0 +1,44 @@
+{
+  "name": "indexmap",
+  "version": "2.14.0",
+  "license_expression": "Apache-2.0 OR MIT",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/indexmap-rs/indexmap",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/indexmap/indexmap-2.14.0.crate",
+  "crate_sha256": "d466e9454f08e4a911e14806c24e16fba1b4c121d1ea474396f396069cf949d9",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "adaa445c6325cbe511c8e7a2ce67fc45bc91dd6b332b0c06dc1abce39c38fbb4",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "0057dba2c19b1fc812bc3a98d0b01994071028a3497463358c98b98212792de8",
+      "size": 3007
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "e23e8a3d8bd015402c58e2865e7a5a4511162bb12aeb57a488827eb648731c37",
+      "size": 2239
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "ecc269ef87fd38a1d98e30bfac9ba964a9dbd9315c3770fed98d4d7cb5882055",
+      "size": 1049
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

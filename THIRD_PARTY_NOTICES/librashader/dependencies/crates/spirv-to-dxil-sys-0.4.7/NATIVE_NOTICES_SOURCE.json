@@ -1,0 +1,15 @@
+{
+  "crate_url": "https://static.crates.io/crates/spirv-to-dxil-sys/spirv-to-dxil-sys-0.4.7.crate",
+  "crate_sha256": "037a06e11f21b121d2aff4575185e1f61486908d1202f91d55997b05fdc51140",
+  "source_files_scanned": 2619,
+  "unique_original_notice_blocks": 834,
+  "notice_file": "NATIVE_SOURCE_NOTICES.txt",
+  "notice_sha256": "b64f33781cbfbce93dd8f4a52a21f2a796ab433a887a496b04bfb85216626376",
+  "build_metadata": [
+    {
+      "archive_path": "build.rs",
+      "saved_path": "NATIVE_BUILD.rs",
+      "sha256": "312233d10fdfd1895e1343fd3570dddccec72cb3d28cefb8d8cd5097a37688a6"
+    }
+  ]
+}

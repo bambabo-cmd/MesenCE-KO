@@ -1,0 +1,40 @@
+{
+  "name": "funty",
+  "version": "2.0.0",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [
+    "myrrlyn <self@myrrlyn.dev>"
+  ],
+  "repository": "https://github.com/myrrlyn/funty",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/funty/funty-2.0.0.crate",
+  "crate_sha256": "e6d5a32815ae3f33302d95fdcb2ce17862f8c65363dcfd29360480ba1001fc9c",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "1d4a10cb63c79956001e37e2c6714463996ff984addf2dae49ea1cc6ef6f8a5f",
+      "size": 74
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "32592e4fc609561a1f7da60da38f684b5e54bdee0db4c31fab476b2340186326",
+      "size": 1046
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "4a17ec9947614d8710a69210f62f314e967bd7ed739b75ab12191897dc6676db",
+      "size": 637
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "f790cc576999f5998c766d3d26d7d64dc368e805a98461484f65e8d961ec6d9f",
+      "size": 1082
+    }
+  ],
+  "license_files": [
+    "LICENSE.txt"
+  ]
+}

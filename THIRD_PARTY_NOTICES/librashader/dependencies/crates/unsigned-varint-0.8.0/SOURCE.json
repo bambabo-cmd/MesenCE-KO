@@ -1,0 +1,40 @@
+{
+  "name": "unsigned-varint",
+  "version": "0.8.0",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [
+    "Parity Technologies <admin@parity.io>"
+  ],
+  "repository": "https://github.com/paritytech/unsigned-varint",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/unsigned-varint/unsigned-varint-0.8.0.crate",
+  "crate_sha256": "eb066959b24b5196ae73cb057f45598450d2c5f71460e98c49b738086eff9c06",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "cbc8af6ae1ac9b172aecc21cdc0dd18f01b0dd3206cac3f709b82b10976b9f17",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "8ad7e2224c30b607c52abc00468978e561175a145ea1a2b6228d252655840209",
+      "size": 1612
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "6af9e7f2c53fc6495cf62164fd7ffaab25fe17894fb94271bee3b24ce3d5c435",
+      "size": 972
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "ec353d4fecf7963b4c054384557e5dbc3c7a717997eb4a3815b315721a6aa75a",
+      "size": 1069
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ]
+}

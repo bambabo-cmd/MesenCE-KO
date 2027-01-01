@@ -1,0 +1,38 @@
+{
+  "name": "spirv-cross2",
+  "version": "0.7.1",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Ronny Chan <ronny@ronnychan.ca>"
+  ],
+  "repository": "https://github.com/SnowflakePowered/spirv-cross2",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/spirv-cross2/spirv-cross2-0.7.1.crate",
+  "crate_sha256": "7e01f93f6f1637a1a72b43d2ca50ebbcd94c3f4c4e94eda8e27144834671f008",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "d2aa1ebe98c405732710f083579f2d804073b05ea0491cc32619c614f6622a7c",
+      "size": 106
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "f07baa954a69b9c4e917b3604052aa4c17011d5403d7fb6d81512d73a05ad5cd",
+      "size": 2213
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "a5dd1036a38c738262bcba0e456925631da57d031e2ff86e08080441abd8f384",
+      "size": 1417
+    },
+    {
+      "path": "README.md",
+      "sha256": "c8adcebe71b46fe4ecf992c112e3ab8f21410d32ad5d2507b4dfca37db921f81",
+      "size": 4242
+    }
+  ],
+  "license_files": []
+}

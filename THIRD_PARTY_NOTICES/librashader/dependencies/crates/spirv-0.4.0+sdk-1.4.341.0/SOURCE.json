@@ -1,0 +1,38 @@
+{
+  "name": "spirv",
+  "version": "0.4.0+sdk-1.4.341.0",
+  "license_expression": "Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Lei Zhang <antiagainst@gmail.com>"
+  ],
+  "repository": "https://github.com/gfx-rs/rspirv",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/spirv/spirv-0.4.0+sdk-1.4.341.0.crate",
+  "crate_sha256": "d9571ea910ebd84c86af4b3ed27f9dbdc6ad06f17c5f96146b2b671e2976744f",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "d6c805477fb7dd3f7ac6cd6589be6e91acb67f4976954a144278258409b8fa04",
+      "size": 99
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "ccfb331b7ceec409f22af871472a4421fadc2bc37cd3b7b79416e0136d56a00d",
+      "size": 1253
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "4d19e7aaeba0b0dd52eaa00bb592dfc6015813385fc47badcee396c353cc1d61",
+      "size": 610
+    },
+    {
+      "path": "README.md",
+      "sha256": "af6ace1b0c00e63c3dd0af5754fb33512005f3709b7a621cc7ed184656ee4c14",
+      "size": 1040
+    }
+  ],
+  "license_files": []
+}

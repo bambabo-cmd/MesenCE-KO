@@ -1,0 +1,46 @@
+{
+  "name": "png",
+  "version": "0.18.1",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The image-rs Developers"
+  ],
+  "repository": "https://github.com/image-rs/image-png",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/png/png-0.18.1.crate",
+  "crate_sha256": "60769b8b31b2a9f263dae2776c37b1b28ae246943cf719eb6946a1db05128a61",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "8773db20f33df731c5464d83badcfd31e799f11384d0fc0bab063950fb8d077a",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "642c5d3c2bf538404cf1d5c4aac254d033e0854af844610435fd13e910bf93aa",
+      "size": 2607
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "9cdbefa37506d26968c74e93355c29d8471ec961ebcadb0fdde25bb0e98870f0",
+      "size": 1899
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "eaf40297c75da471f7cda1f3458e8d91b4b2ec866e609527a13acfa93b638652",
+      "size": 1048
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

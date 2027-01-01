@@ -1,0 +1,41 @@
+{
+  "name": "tap",
+  "version": "1.0.1",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [
+    "Elliott Linder <elliott.darfink@gmail.com>",
+    "myrrlyn <self@myrrlyn.dev>"
+  ],
+  "repository": "https://github.com/myrrlyn/tap",
+  "homepage": "https://github.com/myrrlyn/tap",
+  "crate_url": "https://static.crates.io/crates/tap/tap-1.0.1.crate",
+  "crate_sha256": "55937e1799185b12863d447f42597ed69d9928686b8d88a1df17376a097d8369",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "b343ee560e32d80f6ef606a52146164ff5bc8ac542a5f0061c5a91ae745a42d5",
+      "size": 74
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "e1411b0ffb2a7d409e1706baf31dd4536fdf8834bcc62ca6d4bb1105733fe7cd",
+      "size": 1052
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "70d9f6e252afd5d674437f0c5c1f87ab42c2f0e9cab978f56ec767db36f5fe88",
+      "size": 552
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "8b4e95f5cf0dc40269c99f7b787203ffe04ded245ca2427422c196efa2b2f42a",
+      "size": 1090
+    }
+  ],
+  "license_files": [
+    "LICENSE.txt"
+  ]
+}

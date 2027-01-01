@@ -1,0 +1,44 @@
+{
+  "name": "crossbeam-deque",
+  "version": "0.8.6",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/crossbeam-rs/crossbeam",
+  "homepage": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-deque",
+  "crate_url": "https://static.crates.io/crates/crossbeam-deque/crossbeam-deque-0.8.6.crate",
+  "crate_sha256": "9dd111b7b7f7d55b72c0a6ae361660ee5853c9af73f70c3c2ef6858b950e2e51",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "d9ccc496cf1bd0f02d77bac0221c8ff040efca5156f835d0adf491d8ebdb89ca",
+      "size": 109
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "93550ef824cb400b7a92af6b2ebe9ef24aa5a37567d80be5e4ba149bdc651be1",
+      "size": 1875
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "2b164c815b5ae4e596a6dc8b5f7b99b9eed7681d8b3372267638ac0d73ddcbc5",
+      "size": 1088
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+      "size": 1099
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

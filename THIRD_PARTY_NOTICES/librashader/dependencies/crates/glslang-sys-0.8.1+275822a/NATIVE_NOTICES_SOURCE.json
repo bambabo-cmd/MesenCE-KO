@@ -1,0 +1,15 @@
+{
+  "crate_url": "https://static.crates.io/crates/glslang-sys/glslang-sys-0.8.1+275822a.crate",
+  "crate_sha256": "ec80baca8831e8414db40c562fd76ca6a32a792c1db990451d4e7d3cb246e1ed",
+  "source_files_scanned": 173,
+  "unique_original_notice_blocks": 92,
+  "notice_file": "NATIVE_SOURCE_NOTICES.txt",
+  "notice_sha256": "d410e06df04669d7ad5bfecae416ddd22759c24a9a2c0272d37b3697a2e30ff9",
+  "build_metadata": [
+    {
+      "archive_path": "build.rs",
+      "saved_path": "NATIVE_BUILD.rs",
+      "sha256": "16d71374e3d3ee8ead718d31d8cca060cea54229a7d73f0aad2976871ca37724"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "log",
+  "version": "0.4.32",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The Rust Project Developers"
+  ],
+  "repository": "https://github.com/rust-lang/log",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/log/log-0.4.32.crate",
+  "crate_sha256": "953f07c43838f8e6f9758cab68bf5bed85465e7587ebe0b823f1bcd81978ad3a",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "3914ac3394216df6a663df59965262204c43cd921801fb6be0bc4d68613cf642",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "5b11270725c9f320606651778f8e263b6957e8abfe30f51aaa8913c91e5222de",
+      "size": 2813
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "62aa960ee09be4acba46affd50152acf4ec41f9594247df2fe6d2a81a48db38d",
+      "size": 2642
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "size": 1071
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

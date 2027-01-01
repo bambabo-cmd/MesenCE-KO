@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>ReactiveUI</id>
+    <version>20.1.1</version>
+    <authors>.NET Foundation and Contributors</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <icon>logo.png</icon>
+    <readme>README.md</readme>
+    <projectUrl>https://reactiveui.net/</projectUrl>
+    <description>A MVVM framework that integrates with the Reactive Extensions for .NET to create elegant, testable User Interfaces that run on any mobile or desktop platform. This is the base package with the base platform implementations</description>
+    <releaseNotes>https://github.com/reactiveui/ReactiveUI/releases</releaseNotes>
+    <copyright>Copyright (c) .NET Foundation and Contributors</copyright>
+    <tags>mvvm reactiveui rx reactive extensions observable LINQ events frp xamarin android ios mac forms monodroid monotouch xamarin.android xamarin.ios xamarin.forms xamarin.mac xamarin.tvos wpf net netstandard net462 winui maui tizen unoplatform</tags>
+    <repository type="git" url="https://github.com/reactiveui/reactiveui" commit="b5149620adef1abc99816bc3a9798bd39f8195fe" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.6.2">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Annotations" version="5.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="8.0.3" exclude="Build,Analyzers" />
+        <dependency id="System.ValueTuple" version="4.5.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETFramework4.7.2">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Annotations" version="5.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="8.0.3" exclude="Build,Analyzers" />
+        <dependency id="System.ValueTuple" version="4.5.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Annotations" version="5.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="8.0.3" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0-windows10.0.17763">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Annotations" version="5.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="8.0.3" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0-windows10.0.19041">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Annotations" version="5.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="8.0.3" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Annotations" version="5.0.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0-android34.0">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0-ios17.2">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0-maccatalyst17.2">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0-macos14.2">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0-tvos17.2">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0-windows10.0.17763">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Annotations" version="5.0.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0-windows10.0.19041">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Annotations" version="5.0.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="DynamicData" version="8.4.1" exclude="Build,Analyzers" />
+        <dependency id="Splat" version="15.1.1" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.ComponentModel.Annotations" version="5.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Diagnostics.Contracts" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Dynamic.Runtime" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.Serialization.Primitives" version="4.3.0" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="8.0.3" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

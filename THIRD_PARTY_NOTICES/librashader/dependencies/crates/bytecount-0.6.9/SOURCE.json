@@ -1,0 +1,47 @@
+{
+  "name": "bytecount",
+  "version": "0.6.9",
+  "license_expression": "Apache-2.0/MIT",
+  "license_file": null,
+  "authors": [
+    "Andre Bogus <bogusandre@gmail.de>",
+    "Joshua Landau <joshua@landau.ws>"
+  ],
+  "repository": "https://github.com/llogiq/bytecount",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/bytecount/bytecount-0.6.9.crate",
+  "crate_sha256": "175812e0be2bccb6abe50bb8d566126198344f707e304f45c648fd8f2cc0365e",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "8698fe1540967dce4ac2897f977dec7a0e1c7d9b0b4c976aada7ed99a4583a1e",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "1ee9e9d90007822d3dfa7fa1eaec6811e155a753c816c792d8d9df2e088f8d37",
+      "size": 1573
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "36733509d5d9d4a7ab6524a6ebea40f10b916733a2548d5ff218ae53ecb37d8d",
+      "size": 806
+    },
+    {
+      "path": "LICENSE.Apache2",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "size": 11357
+    },
+    {
+      "path": "LICENSE.MIT",
+      "sha256": "a5dea80c1f383cb5f80a6bb0da5e55a2beb9f24adb123ce6300af2cbaaa3bf65",
+      "size": 1068
+    }
+  ],
+  "license_files": [
+    "LICENSE.Apache2",
+    "LICENSE.MIT"
+  ]
+}

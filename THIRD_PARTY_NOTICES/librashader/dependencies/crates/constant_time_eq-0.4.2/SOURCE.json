@@ -1,0 +1,52 @@
+{
+  "name": "constant_time_eq",
+  "version": "0.4.2",
+  "license_expression": "CC0-1.0 OR MIT-0 OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Cesar Eduardo Barros <cesarb@cesarb.eti.br>"
+  ],
+  "repository": "https://github.com/cesarb/constant_time_eq",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/constant_time_eq/constant_time_eq-0.4.2.crate",
+  "crate_sha256": "3d52eff69cd5e647efe296129160853a42795992097e8af39800e1060caeea9b",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "5c5ec459b5044c84664da69668fc8b32075aa3f0680507eb7d6bbaf57bb80d75",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "b1c150b3119accc5c3d9633434b2c4e1313f026e65b2f9883bccb109119a0d1e",
+      "size": 1888
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "4b30537938312f9a08962db364932e23c4bc2e435ae0f40f4817997f8c434170",
+      "size": 943
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723
+    },
+    {
+      "path": "LICENSE-CC0",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "size": 7048
+    },
+    {
+      "path": "LICENSE-MIT0",
+      "sha256": "9a3aeb3f63659c4c6302d315e1d98784d1e8559858a47ff9562e091bb922d28d",
+      "size": 858
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-CC0",
+    "LICENSE-MIT0"
+  ]
+}

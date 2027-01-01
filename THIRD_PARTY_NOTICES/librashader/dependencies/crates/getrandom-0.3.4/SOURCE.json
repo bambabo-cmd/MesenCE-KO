@@ -1,0 +1,46 @@
+{
+  "name": "getrandom",
+  "version": "0.3.4",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The Rand Project Developers"
+  ],
+  "repository": "https://github.com/rust-random/getrandom",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/getrandom/getrandom-0.3.4.crate",
+  "crate_sha256": "899def5c37c4fd7b2664648c28120ecec138e4d395b459e5ca34f9cce2dd77fd",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "9930208af94a68f65edfe7acb4b4f967c9aaa8bdf8f8e5bb5806539207f9f039",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "5fd1d61c342777480822b8f8259a7bd8cbf6c2486a3d389b2d5b235f667a7952",
+      "size": 4271
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "4b13c332865245a22cb5fef091e02547ef792a0aa7291dcf2d9c07ae783f19b0",
+      "size": 4247
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf",
+      "size": 10849
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "29e9fe5074bd27e0e5d5d110394fbbcd841baee2651a3c4b4560a632702cede4",
+      "size": 1130
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

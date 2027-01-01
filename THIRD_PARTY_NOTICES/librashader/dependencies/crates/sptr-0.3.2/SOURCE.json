@@ -1,0 +1,36 @@
+{
+  "name": "sptr",
+  "version": "0.3.2",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/Gankra/sptr",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/sptr/sptr-0.3.2.crate",
+  "crate_sha256": "3b9b39299b249ad65f3b7e96443bad61c02ca5cd3589f46cb6d610a0fd6c0d6a",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "7edda22ea505081ded26f69fa6159649f84e4679dea921ac360543f12e386a94",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "55ca3d8830461a6aac89be106ca2cfd666e63e21f832e7493d9bbb0f33fcc36e",
+      "size": 769
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "5b0a31f0a9d41e64fea52fae884f74a931cfd3800cdaf4967a2031e24d55b0a4",
+      "size": 400
+    },
+    {
+      "path": "README.md",
+      "sha256": "a98623cb764caa7b3911431d33773013d1da99c378f69b1583a24299d0b2efde",
+      "size": 2887
+    }
+  ],
+  "license_files": []
+}

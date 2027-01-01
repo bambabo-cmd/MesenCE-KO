@@ -1,0 +1,56 @@
+PASS New preferences disable update checks
+PASS New preferences hide menu
+PASS Frame callback renderer is enabled by default
+PASS User profile folder is separate from upstream
+PASS First-run wizard also defaults update checks off
+PASS Wizard points at the KO profile
+PASS Production JSON source-generator writes all new config types
+PASS Slow-motion speed survives save and reload
+PASS Slow-motion mode survives save and reload
+PASS Unicode shader path survives save and reload
+PASS Shader parameters survive save and reload
+PASS Independent saved parameter maps for two shader presets survive save and reload
+PASS Missing update preference stays off after deserialize
+PASS Explicit user opt-in remains respected
+PASS Packaged settings retain the first-run controller initialization marker
+PASS Packaged settings request Xbox and arrow-key controller defaults
+PASS Packaged settings disable updates and hide the menu
+PASS Packaged settings enable frame transport with shaders initially off
+PASS Windows shortcut quoting round-trips 1012 adversarial arguments
+PASS ROM, patch and fullscreen remain separate arguments
+PASS KO startup leaves original Mesen association untouched
+PASS KO disable leaves another emulator association untouched
+PASS Explicit association opts into the KO ProgID
+PASS Association command safely quotes a Unicode path with spaces
+PASS Explicit KO association preserves upstream command definition
+PASS KO disable removes its own association
+PASS Batch mapping SnesController port 1 turbo False: 12 independent targets
+PASS Batch mapping SnesController port 1 turbo True: 18 independent targets
+PASS Batch mapping GbaController port 1 turbo False: 10 independent targets
+PASS Batch mapping GbaController port 1 turbo True: 14 independent targets
+PASS Batch mapping NesController port 1 turbo False: 8 independent targets
+PASS Batch mapping GameboyController port 1 turbo False: 8 independent targets
+PASS Batch mapping PceController port 1 turbo False: 8 independent targets
+PASS Batch mapping PceAvenuePad6 port 1 turbo False: 12 independent targets
+PASS Batch mapping SmsController port 1 turbo False: 7 independent targets
+PASS Batch mapping SmsController port 2 turbo False: 6 independent targets
+PASS Batch mapping WsController port 1 turbo False: 12 independent targets
+PASS Batch mapping WsControllerVertical port 1 turbo False: 12 independent targets
+PASS Batch mapping Pcv2Controller port 1 turbo False: 9 independent targets
+PASS Production MainWindow starts with its menu hidden
+PASS Holding Alt does not toggle on key-repeat
+PASS Releasing lone Alt restores menu exactly once
+PASS Extra Alt key-up does not toggle again
+PASS Holding Escape toggles once despite key-repeat
+PASS Second Escape press restores menu
+PASS Alt+Enter does not accidentally hide menu on Alt release
+PASS Alt used in a modifier combination does not toggle menu
+PASS Ctrl-before-Alt combination does not toggle menu
+PASS Focus changes cancel a pending Alt menu toggle
+PASS Focus changes release stale Escape debounce state
+PASS Menu toggle persists hidden state in actual config
+PASS Menu toggle restores visibility and config together
+PASS Right-button press hides menu and is consumed
+PASS Pressing left while right is held does not trigger another right-click toggle
+PASS Next right-button press restores menu
+PASS Inactive window does not react to right-click input

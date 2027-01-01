@@ -1,0 +1,3 @@
+# Mesen KO Slang settings. Keep the referenced shader folder.
+#reference "identity.slangp"
+TINT = "0.25"

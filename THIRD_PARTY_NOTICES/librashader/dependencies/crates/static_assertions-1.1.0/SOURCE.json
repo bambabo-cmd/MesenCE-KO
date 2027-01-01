@@ -1,0 +1,46 @@
+{
+  "name": "static_assertions",
+  "version": "1.1.0",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Nikolai Vazquez"
+  ],
+  "repository": "https://github.com/nvzqz/static-assertions-rs",
+  "homepage": "https://github.com/nvzqz/static-assertions-rs",
+  "crate_url": "https://static.crates.io/crates/static_assertions/static_assertions-1.1.0.crate",
+  "crate_sha256": "a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "cbaf9e87698c9a7f41d1c9a4f88893af1804ba872b1bfa6cc3aed4ac9511cfaa",
+      "size": 74
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "6531dbe3d557e427f9e3510e50cdf3de751a319eece11c9a937b35cfab8744c4",
+      "size": 1411
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "ff82ac6034e40f4af74e2a31aa5a863070b83acd7d07c300fe47b77710714158",
+      "size": 881
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "ea084a2373ebc1f0902c09266e7bf25a05ab3814c1805bb017ffa7308f90c061",
+      "size": 1072
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

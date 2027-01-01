@@ -1,0 +1,14 @@
+[
+  {
+    "file": "standard-license-texts/MIT.txt",
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/MIT.txt",
+    "sha256": "6d7c9e9d7d12c8d3753bdb24417b84819ba4d6c2f025c37948113d86dc81eef9",
+    "size": 1087
+  },
+  {
+    "file": "standard-license-texts/Apache-2.0.txt",
+    "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/Apache-2.0.txt",
+    "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+    "size": 10280
+  }
+]

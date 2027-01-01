@@ -1,0 +1,85 @@
+MesenCE KO 2.2.1 R2 TEST 검증 기록
+2026-11-23 · Windows x64 배포 후보
+================================
+
+최종 결과
+---------
+Windows x64 self-contained 빌드: 성공, 경고 0 / 오류 0.
+실제 생산 코드 OpenGL 출력 검사: 184개 통과.
+실제 생산 코드 OpenGL ES 출력 검사: 184개 통과.
+최종 Mesen.dll 대상 기존 기능/설정 검사: 59개 통과.
+기존 입력 캡처 검사: 67개 통과.
+셰이더 폴더 검색 검사: 9개 통과, 현재 동봉 파일 64개 검색.
+Windows 네이티브 DLL 8개 크기/SHA-256/필수 export/import 의존성 검사: 통과.
+
+검사한 기능
+-----------
+- 동봉 GLSLP 프리셋 44개 읽기 및 고유 GLSL 프로그램 20개 컴파일/링크.
+- 사용자가 첨부한 CRT Mattias 원본 GLSL: 출력, 곡률·주사선 이동 값,
+  같은 프레임 재출력 시 FrameCount 유지.
+- LUT, 상대 경로 include와 #reference, 파라미터 상속 및 저장/복원.
+- PNG의 투명도, TGA raw/RLE 및 이미지 방향.
+- 입력/LUT mipmap, sRGB 중간 화면, 배율 우선순위와 독립 가로/세로 배율.
+- Prev/Prev1, 기존 14패스 CRT 피드백, 상태 불러오기 직후 기록 초기화.
+- 재출력 뒤 첫 새 프레임에서 리셋 이전 화면이 다시 섞이지 않음.
+- 잘못된 파일/프리셋/LUT 적용 시 이전 정상 출력 유지.
+- Slang 단독 파일과 프리셋, 실제 매개변수 변경, #reference 저장/복원.
+- Slang OriginalHistory1 첫 화면, 리셋, 반복 재출력 및 신규 프레임.
+- 원본 RetroArch Slang CRT Mattias 출력과 곡률 변경.
+- Slang에서 GLSL로 돌아온 뒤 정상 출력.
+- 키보드/컨트롤러 입력, 한글 경로 설정, 단축키, 메뉴 숨김 및 자동 업데이트 끔.
+
+폴더 복사 사례
+--------------
+아래 RetroArch GLSL 원본 프리셋과 참조 파일을 원래 구조대로 준비해,
+두 그래픽 경로에서 실제 화면 출력까지 검사했습니다.
+  CRT-Royale: 12패스, LUT 6개.
+  CRT Easymode Halation: 5패스, sRGB 중간 화면.
+  CRT Lottes.
+  LCD Grid v2.
+  mix_frames: 이전 프레임 입력.
+  NTSC Adaptive: 2패스.
+이 6종의 외부 검사용 전체 폴더는 배포본에 추가하지 않았습니다.
+사용자가 RetroArch 셰이더 폴더를 복사해 사용하는 기능의 시험 사례입니다.
+
+검증 환경과 한계
+----------------
+출력 검사 환경: Linux x64, Mesa 25.0.7, llvmpipe LLVM 19.1.7.
+실제 컨텍스트: OpenGL 4.5 Core / OpenGL ES 3.2.
+검사한 생산 코드의 호환 경로: OpenGL 3.3 / OpenGL ES 3.0.
+입력은 합성 테스트 패턴이며, 제공된 출력 이미지는 게임 스크린샷이 아닙니다.
+
+Linux Slang 시험용 라이브러리:
+  Mesen fork 01febce641d9e97ff99bfa266bcb17343609e296, ABI 2 / API 5.
+Windows 배포용 라이브러리:
+  upstream librashader 0.12.0,
+  87e8a97b50516d997defeaa168173dcd185d4022.
+두 파일은 다른 빌드입니다. Windows DLL은 해시, PE x64 형식,
+필수 GL 함수 16개, 일반/지연 import 의존성까지 확인했습니다.
+Windows에서 실제 게임을 실행하거나 Windows GPU/드라이버/전체화면/
+디스플레이 전환을 시험하지는 않았습니다. 이 때문에 R2 TEST로 제공합니다.
+모든 RetroArch 프리셋 및 모든 GPU에서의 동작을 보장하지 않습니다.
+
+지원하지 않는 형식/기능
+----------------------
+Cg(.cg/.cgp), 에뮬레이터 메모리 import 등 제공하지 않는 입력,
+GPU 또는 출력 경로가 지원하지 않는 기능은 적용 오류가 날 수 있습니다.
+GLSL 프리셋은 최대 64패스이며 과도한 이미지/화면 크기에는 제한이 있습니다.
+
+원본 코어 유지
+--------------
+최종 Mesen.dll 내부의 Dependencies.zip과 그 안의 MesenCore.dll을
+직접 읽어 공식 MesenCE 2.2.1의 해시와 일치함을 확인했습니다.
+R2의 수정은 UI 및 화면 출력 경로이며 에뮬레이션 코어를 교체하지 않았습니다.
+
+최종 Mesen.dll SHA-256:
+5680ea39ad54a287ba3e40a10b5e05a23aa2afc8e45a31727dc5fe435f13ac30
+Embedded Dependencies.zip SHA-256:
+8ed7c11111ee6db28a77be04d56e3042230af1f9c27657f636039d31ebc0064b
+Embedded MesenCore.dll SHA-256:
+55a5f918c8ead04d4a401fc12f0ce9e4de69bebbc484f1ca3a7c018916b1fad1
+
+증빙
+----
+실행 압축의 verification/R2에 요약/출력/기능/네이티브 검사 JSON을 동봉합니다.
+전체 테스트 소스와 빌드 로그는 별도 전체 소스 ZIP에 있습니다.

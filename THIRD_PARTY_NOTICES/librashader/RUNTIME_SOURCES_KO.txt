@@ -1,0 +1,27 @@
+Slang 셰이더 실행 라이브러리와 동봉 파일
+
+librashader.dll은 SnowflakePowered/librashader v0.12.0의 공식 Windows x64
+optimized 배포 파일을 수정하지 않고 사용합니다.
+원본 소스 커밋: 87e8a97b50516d997defeaa168173dcd185d4022
+https://github.com/SnowflakePowered/librashader/tree/librashader-v0.12.0
+
+라이브러리 구현에는 MPL 2.0이 적용되며, 원 저작자는 GPLv3 배포도 허용합니다.
+LICENSE.md와 LICENSE-GPL.md에 원문을 보존했습니다.
+C API 헤더의 MIT 고지는 C_API_HEADER_LICENSE.txt에 있습니다.
+정확한 구성 요소별 고지와 출처는 dependencies 폴더에 있습니다.
+
+함께 배포하는 Microsoft 런타임 파일은 각각의 원래 라이선스를 따릅니다.
+이 라이브러리의 라이선스가 Microsoft 런타임에 적용되는 것은 아닙니다.
+
+- Visual C++ Runtime 14.44.35211.0: msvcp140.dll, vcruntime140.dll,
+  vcruntime140_1.dll. 원문 고지: ../Microsoft_Visual_Cpp_Runtime
+- Microsoft.DXSDK.D3DX 9.29.952.8: D3DX9_43.dll, D3DCompiler_43.dll.
+  원문 고지와 app-local 재배포 목록: ../Microsoft_DXSDK_D3DX
+- Microsoft.Direct3D.DXC 1.9.2609.5: dxcompiler.dll, dxil.dll.
+  원문 고지: ../Microsoft_DirectX_Shader_Compiler
+
+Windows DLL은 모두 공식 배포물에서 추출한 원본입니다. 설치 프로그램을 실행하거나
+시스템 폴더에 복사할 필요 없이 Mesen 실행 파일과 같은 폴더에서 불러옵니다.
+출처 URL, 버전, 크기와 SHA-256은 각 고지 폴더의 SOURCE.json에 기록했습니다.
+전체 native 파일 목록과 import/export 검사 결과는 소스 패키지의
+build-support/native/windows-native-provenance.json 및 windows-verification.json에 있습니다.

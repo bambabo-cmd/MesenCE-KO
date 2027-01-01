@@ -1,0 +1,46 @@
+{
+  "name": "unty",
+  "version": "0.0.4",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Victor Koenders <bincode@trang.ar>"
+  ],
+  "repository": "https://github.com/bincode-org/unty",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/unty/unty-0.0.4.crate",
+  "crate_sha256": "6d49784317cd0d1ee7ec5c716dd598ec5b4483ea832a2dced265471cc0f690ae",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "360b4342cb872d766412a46649d456bafe3e63660c8a1d52b3cfecceb0e8c708",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "7e4a30b7dc7c13ad047964e57cc8681e11f7214820a6d7410bc18587c2c760b8",
+      "size": 895
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "329c1cb82f6819d65be555a4490e6d67beb74440eb315a95f11c18f15cbf4339",
+      "size": 269
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "fa84f04c495f2533ba036606acc8644b50077752f17bc2e943235459dda1c12c",
+      "size": 11541
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "ac1e6e437cd571f6b450abd33dc055cf26dfb0fe2a72952c3ef6ae3844549c12",
+      "size": 1085
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

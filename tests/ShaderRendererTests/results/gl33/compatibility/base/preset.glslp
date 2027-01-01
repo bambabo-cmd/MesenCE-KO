@@ -1,0 +1,7 @@
+shaders=1
+shader0="shaders/lut.glsl"
+textures="ColorLUT"
+ColorLUT="images/colors.png"
+ColorLUT_linear=false
+ColorLUT_wrap_mode=clamp_to_edge
+AMOUNT=1.0

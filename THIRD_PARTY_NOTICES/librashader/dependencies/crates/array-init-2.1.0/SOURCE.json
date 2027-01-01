@@ -1,0 +1,47 @@
+{
+  "name": "array-init",
+  "version": "2.1.0",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Manish Goregaokar <manishsmail@gmail.com>",
+    "Michal 'vorner' Vaner <vorner@vorner.cz>"
+  ],
+  "repository": "https://github.com/Manishearth/array-init/",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/array-init/array-init-2.1.0.crate",
+  "crate_sha256": "3d62b7694a562cdf5a74227903507c56ab2cc8bdd1f781ed5cb4cf9c9f810bfc",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "b2c0a5cb917a20bf646d183109b6e56938f15c8f2911f629c54277a9f9c7247f",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "dee4dc28ef0303e618c8a9321061edbd3f47b5c0bc4dd26f69d7824a6068ca57",
+      "size": 1051
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "bc439787e0bf12188e8b6f33a86b62a4fdd743fb32e136a12c8c3ae4eb413cd9",
+      "size": 636
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "c8d9a0d15dd76ca3bf277b6bf6da56799e266eac60bdc321a97ebc6d76d5153c",
+      "size": 10850
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "e27fb2953c088c71285a4f2f54a0ac53323460ee7c2b1b838d563bd2687a38af",
+      "size": 1074
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

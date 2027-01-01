@@ -1,0 +1,4 @@
+shaders=2
+shader0="quarter.glsl"
+srgb_framebuffer0=true
+shader1="direct.glsl"

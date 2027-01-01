@@ -1,0 +1,40 @@
+{
+  "name": "libloading",
+  "version": "0.8.9",
+  "license_expression": "ISC",
+  "license_file": null,
+  "authors": [
+    "Simonas Kazlauskas <libloading@kazlauskas.me>"
+  ],
+  "repository": "https://github.com/nagisa/rust_libloading/",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/libloading/libloading-0.8.9.crate",
+  "crate_sha256": "d7c4b02199fee7c5d21a5ae7d8cfa79a6ef5bb2fc834d6e9058e89c825efdc55",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "2c2a09896cf605d801de7c91dc9c99904e92c46aa4ec8d7963f67a12bd33f93b",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "c70a979f3e8987bcf85b377d310b895b4bbeae29f6b0a28735cf48230087d5e2",
+      "size": 1985
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "a3ba7155546bbf086806c8afe512a63af09288d2afd3b26e781d4f999534eb03",
+      "size": 1158
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "b29f8b01452350c20dd1af16ef83b598fea3053578ccc1c7a0ef40e57be2620f",
+      "size": 736
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ]
+}

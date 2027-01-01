@@ -1,0 +1,38 @@
+{
+  "name": "spirv-to-dxil-sys",
+  "version": "0.4.7",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/SnowflakePowered/spirv-to-dxil-rs",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/spirv-to-dxil-sys/spirv-to-dxil-sys-0.4.7.crate",
+  "crate_sha256": "037a06e11f21b121d2aff4575185e1f61486908d1202f91d55997b05fdc51140",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "5869e296a764d04954720647f71b039edeb860a9c22635042ecc72689723e6bb",
+      "size": 111
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "6552d9d8067333c0d9c1354a3e9f7e395829671087891f0c94be4057f1fa54d9",
+      "size": 876
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "a00b58f01cf157b0ac5ba400876d806967f7c2c3615986b65b880ecd8cd846d1",
+      "size": 371
+    },
+    {
+      "path": "native/mesa/src/mapi/glapi/gen/license.py",
+      "sha256": "50d22447a34a4d7e4087d30008e732476e582cb0832a4371835865b470772559",
+      "size": 2350
+    }
+  ],
+  "license_files": [
+    "native/mesa/src/mapi/glapi/gen/license.py"
+  ]
+}

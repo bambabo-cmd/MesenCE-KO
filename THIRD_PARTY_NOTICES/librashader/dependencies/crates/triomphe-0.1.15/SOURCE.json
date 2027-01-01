@@ -1,0 +1,47 @@
+{
+  "name": "triomphe",
+  "version": "0.1.15",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Manish Goregaokar <manishsmail@gmail.com>",
+    "The Servo Project Developers"
+  ],
+  "repository": "https://github.com/Manishearth/triomphe",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/triomphe/triomphe-0.1.15.crate",
+  "crate_sha256": "dd69c5aa8f924c7519d6372789a74eac5b94fb0f8fcf0d4a97eb0bfc3e785f39",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "50ee95a72b7742c13de9321e3dc7e494b0a99c9825e80d48b48d327098223b2e",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "5c092292a8fad8a21c0455c63796a78536bb8546306e700b6624ea9d00864e11",
+      "size": 1611
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "827e2f6b9383b61241dc1f57d072d576c97f70548ea4272e69b2399c62a176d4",
+      "size": 948
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a6b7260485462860838b76ad1846d21f1605e6d239141c3aa949a601d992676c",
+      "size": 10849
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "15656cc11a8331f28c0986b8ab97220d3e76f98e60ed388b5ffad37dfac4710c",
+      "size": 1074
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

@@ -1,0 +1,7 @@
+# Mesen KO packaging, 2026-11-20. CRT-Pi by davej, GPL-2.0.
+# Edge clamping keeps this preset compatible with ANGLE OpenGL ES 3.
+# Original shader and license retained in upstream/ and LICENSE.txt.
+shaders = "1"
+shader0 = "upstream/crt-pi.glsl"
+filter_linear0 = "true"
+wrap_mode0 = "clamp_to_edge"

@@ -1,0 +1,46 @@
+{
+  "name": "rustc-hash",
+  "version": "2.1.2",
+  "license_expression": "Apache-2.0 OR MIT",
+  "license_file": null,
+  "authors": [
+    "The Rust Project Developers"
+  ],
+  "repository": "https://github.com/rust-lang/rustc-hash",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/rustc-hash/rustc-hash-2.1.2.crate",
+  "crate_sha256": "94300abf3f1ae2e2b8ffb7b58043de3d399c73fa6f4b73826402a5c457614dbe",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "18714b27c324e1100a99a311c0104619f4c000aa44070928d72c8cd3e3ec8090",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "2db71897d3dc8cbd86f28507c3929a37b1d0a1e436037e40f935b647ee51e802",
+      "size": 1142
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "921bad999d97d293ab4a01163dfb9add86f20b4e1716cb32596da3795b8bcdb6",
+      "size": 499
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "95bd3988beee069fa2848f648dab43cc6e0b2add2ad6bcb17360caf749802bcc",
+      "size": 9722
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652",
+      "size": 1022
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

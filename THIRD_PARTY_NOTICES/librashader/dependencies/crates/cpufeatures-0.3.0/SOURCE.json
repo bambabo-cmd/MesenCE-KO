@@ -1,0 +1,46 @@
+{
+  "name": "cpufeatures",
+  "version": "0.3.0",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "RustCrypto Developers"
+  ],
+  "repository": "https://github.com/RustCrypto/utils",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/cpufeatures/cpufeatures-0.3.0.crate",
+  "crate_sha256": "8b2a41393f66f16b0823bb79094d54ac5fbd34ab292ddafb9a0456ac9f87d201",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "1fa42ce72c792157bc2ba13d4e523fe5243d63bfc26252b968a3fbe29a8e08ec",
+      "size": 105
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "fbbb55e0dc668a3109c3143fd986928ef3ef0c680087f7fc6605567ae89d2b58",
+      "size": 2958
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "82e7003112e4a28666674c4e6512b03323e19e8664730e64ca29a428398f5c0f",
+      "size": 1130
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5",
+      "size": 10849
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "ae9baa7beea910273c2f384c2a6b721fb7bd02bda3436074a1072e4ee689f985",
+      "size": 1082
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

@@ -1,0 +1,7 @@
+shaders = "1"
+shader0 = "crt-mattias.glsl"
+filter_linear0 = "true"
+wrap_mode0 = "clamp_to_edge"
+parameters = "CURVATURE;SCANSPEED"
+CURVATURE = "0.5"
+SCANSPEED = "1.0"

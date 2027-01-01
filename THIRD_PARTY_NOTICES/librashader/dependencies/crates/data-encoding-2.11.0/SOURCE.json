@@ -1,0 +1,40 @@
+{
+  "name": "data-encoding",
+  "version": "2.11.0",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [
+    "Julien Cretin <git@ia0.eu>"
+  ],
+  "repository": "https://github.com/ia0/data-encoding",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/data-encoding/data-encoding-2.11.0.crate",
+  "crate_sha256": "a4ae5f15dda3c708c0ade84bfee31ccab44a3da4f88015ed22f63732abe300c8",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "5f6deb11af6d301a3e3eaf9975154abb6cd15da9c79ec7acbdae7d230a2f85ec",
+      "size": 97
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "a1f3e1c73989c2619c974eda94e5620025c9f5ce3e01fc26da63f193a541c49f",
+      "size": 1574
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "680abd8afb018b024c4fb307e34b0df41328f8d1cf7b1cc5ec0298b7de0260a7",
+      "size": 1008
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "b68ad1a3367b825447089e1f8d6829b97f47a89eb78d2f4ebaef4672f5606186",
+      "size": 1121
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ]
+}

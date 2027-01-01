@@ -1,0 +1,44 @@
+{
+  "name": "crossbeam-epoch",
+  "version": "0.9.18",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/crossbeam-rs/crossbeam",
+  "homepage": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-epoch",
+  "crate_url": "https://static.crates.io/crates/crossbeam-epoch/crossbeam-epoch-0.9.18.crate",
+  "crate_sha256": "5b82ac4a3c2ca9c3460964f020e1402edd5753411d7737aa39c3714ad1b5420e",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "49529baffd2fd52cbf26931156570b752c8fc679c09a5091ba11c48645c77754",
+      "size": 109
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "cfbceb820c7a1519351826839decd3ff1b1ad54ef2c4dfc4d2c9f173e4726046",
+      "size": 1355
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "b3c80c139498aac55f4caabab81579a87169f6b92156312ebcaec61f5578af9d",
+      "size": 1999
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+      "size": 1099
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

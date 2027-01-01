@@ -1,0 +1,38 @@
+{
+  "name": "bitvec",
+  "version": "1.0.1",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/bitvecto-rs/bitvec",
+  "homepage": "https://bitvecto-rs.github.io/bitvec",
+  "crate_url": "https://static.crates.io/crates/bitvec/bitvec-1.0.1.crate",
+  "crate_sha256": "1bc2832c24239b0141d5674bb9174f9d68a8b5b3f2753311927c172ca46f7e9c",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "aea74832632b0bfeadb33f384d619eb1280103dc1c043192935877388187b8a7",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "cd4c8a0ae402bf7156c3fa4f88cd5ed11f765053409a9f296273fc0980a81d29",
+      "size": 2214
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "592c9a6126dc4a29eb425fb3e528405144e8cfbec810069bf4482ff71806e524",
+      "size": 2191
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "411781fd38700f2357a14126d0ab048164ab881f1dcb335c1bb932e232c9a2f5",
+      "size": 1082
+    }
+  ],
+  "license_files": [
+    "LICENSE.txt"
+  ]
+}

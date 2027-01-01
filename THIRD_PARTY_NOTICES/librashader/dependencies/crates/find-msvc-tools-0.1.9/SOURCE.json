@@ -1,0 +1,44 @@
+{
+  "name": "find-msvc-tools",
+  "version": "0.1.9",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/rust-lang/cc-rs",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/find-msvc-tools/find-msvc-tools-0.1.9.crate",
+  "crate_sha256": "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "a6a00e4fc7a085688fcd4550501bc164e55a5f6b84225a5a744d4124dd493e3d",
+      "size": 109
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "1162710613011a622ba62b035b570cc13584516082f9cf579cfaf2f144a77a76",
+      "size": 1175
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "3941ba1194442678125b6ca4221a07ac27ac64f7dadd7467490e55e39cc205f9",
+      "size": 525
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+      "size": 1057
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

@@ -1,0 +1,1100 @@
+{
+  "basis": "Mesen.deps.json runtime/native graph, checked against files present in win-x64 publish directory",
+  "deps_sha256": "a409a0e18d4d53cb5badb68cf90684b381706850cec5461f709c34afc8c35ae0",
+  "runtime_target": ".NETCoreApp,Version=v8.0/win-x64",
+  "packages": [
+    {
+      "package": "Microsoft.NETCore.App.Runtime.win-x64",
+      "version": "8.0.34",
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/dotnet/runtime",
+      "source_commit": "b455eab3a099cbec2bbd8e5b1b4703177c325284",
+      "project_url": "https://dot.net/",
+      "metadata_file": "packages/Microsoft.NETCore.App.Runtime.win-x64_8.0.34/microsoft.netcore.app.runtime.win-x64.nuspec",
+      "notices": [
+        "packages/Microsoft.NETCore.App.Runtime.win-x64_8.0.34/LICENSE.TXT",
+        "packages/Microsoft.NETCore.App.Runtime.win-x64_8.0.34/THIRD-PARTY-NOTICES.TXT"
+      ],
+      "published_assets": [
+        "Microsoft.CSharp.dll",
+        "Microsoft.DiaSymReader.Native.amd64.dll",
+        "Microsoft.VisualBasic.Core.dll",
+        "Microsoft.VisualBasic.dll",
+        "Microsoft.Win32.Primitives.dll",
+        "Microsoft.Win32.Registry.dll",
+        "System.AppContext.dll",
+        "System.Buffers.dll",
+        "System.Collections.Concurrent.dll",
+        "System.Collections.Immutable.dll",
+        "System.Collections.NonGeneric.dll",
+        "System.Collections.Specialized.dll",
+        "System.Collections.dll",
+        "System.ComponentModel.Annotations.dll",
+        "System.ComponentModel.DataAnnotations.dll",
+        "System.ComponentModel.EventBasedAsync.dll",
+        "System.ComponentModel.Primitives.dll",
+        "System.ComponentModel.TypeConverter.dll",
+        "System.ComponentModel.dll",
+        "System.Configuration.dll",
+        "System.Console.dll",
+        "System.Core.dll",
+        "System.Data.Common.dll",
+        "System.Data.DataSetExtensions.dll",
+        "System.Data.dll",
+        "System.Diagnostics.Contracts.dll",
+        "System.Diagnostics.Debug.dll",
+        "System.Diagnostics.DiagnosticSource.dll",
+        "System.Diagnostics.FileVersionInfo.dll",
+        "System.Diagnostics.Process.dll",
+        "System.Diagnostics.StackTrace.dll",
+        "System.Diagnostics.TextWriterTraceListener.dll",
+        "System.Diagnostics.Tools.dll",
+        "System.Diagnostics.TraceSource.dll",
+        "System.Diagnostics.Tracing.dll",
+        "System.Drawing.Primitives.dll",
+        "System.Drawing.dll",
+        "System.Dynamic.Runtime.dll",
+        "System.Formats.Asn1.dll",
+        "System.Formats.Tar.dll",
+        "System.Globalization.Calendars.dll",
+        "System.Globalization.Extensions.dll",
+        "System.Globalization.dll",
+        "System.IO.Compression.Brotli.dll",
+        "System.IO.Compression.FileSystem.dll",
+        "System.IO.Compression.Native.dll",
+        "System.IO.Compression.ZipFile.dll",
+        "System.IO.Compression.dll",
+        "System.IO.FileSystem.AccessControl.dll",
+        "System.IO.FileSystem.DriveInfo.dll",
+        "System.IO.FileSystem.Primitives.dll",
+        "System.IO.FileSystem.Watcher.dll",
+        "System.IO.FileSystem.dll",
+        "System.IO.IsolatedStorage.dll",
+        "System.IO.MemoryMappedFiles.dll",
+        "System.IO.Pipes.AccessControl.dll",
+        "System.IO.Pipes.dll",
+        "System.IO.UnmanagedMemoryStream.dll",
+        "System.IO.dll",
+        "System.Linq.Expressions.dll",
+        "System.Linq.Parallel.dll",
+        "System.Linq.Queryable.dll",
+        "System.Linq.dll",
+        "System.Memory.dll",
+        "System.Net.Http.Json.dll",
+        "System.Net.Http.dll",
+        "System.Net.HttpListener.dll",
+        "System.Net.Mail.dll",
+        "System.Net.NameResolution.dll",
+        "System.Net.NetworkInformation.dll",
+        "System.Net.Ping.dll",
+        "System.Net.Primitives.dll",
+        "System.Net.Quic.dll",
+        "System.Net.Requests.dll",
+        "System.Net.Security.dll",
+        "System.Net.ServicePoint.dll",
+        "System.Net.Sockets.dll",
+        "System.Net.WebClient.dll",
+        "System.Net.WebHeaderCollection.dll",
+        "System.Net.WebProxy.dll",
+        "System.Net.WebSockets.Client.dll",
+        "System.Net.WebSockets.dll",
+        "System.Net.dll",
+        "System.Numerics.Vectors.dll",
+        "System.Numerics.dll",
+        "System.ObjectModel.dll",
+        "System.Private.CoreLib.dll",
+        "System.Private.DataContractSerialization.dll",
+        "System.Private.Uri.dll",
+        "System.Private.Xml.Linq.dll",
+        "System.Private.Xml.dll",
+        "System.Reflection.DispatchProxy.dll",
+        "System.Reflection.Emit.ILGeneration.dll",
+        "System.Reflection.Emit.Lightweight.dll",
+        "System.Reflection.Emit.dll",
+        "System.Reflection.Extensions.dll",
+        "System.Reflection.Metadata.dll",
+        "System.Reflection.Primitives.dll",
+        "System.Reflection.TypeExtensions.dll",
+        "System.Reflection.dll",
+        "System.Resources.Reader.dll",
+        "System.Resources.ResourceManager.dll",
+        "System.Resources.Writer.dll",
+        "System.Runtime.CompilerServices.Unsafe.dll",
+        "System.Runtime.CompilerServices.VisualC.dll",
+        "System.Runtime.Extensions.dll",
+        "System.Runtime.Handles.dll",
+        "System.Runtime.InteropServices.JavaScript.dll",
+        "System.Runtime.InteropServices.RuntimeInformation.dll",
+        "System.Runtime.InteropServices.dll",
+        "System.Runtime.Intrinsics.dll",
+        "System.Runtime.Loader.dll",
+        "System.Runtime.Numerics.dll",
+        "System.Runtime.Serialization.Formatters.dll",
+        "System.Runtime.Serialization.Json.dll",
+        "System.Runtime.Serialization.Primitives.dll",
+        "System.Runtime.Serialization.Xml.dll",
+        "System.Runtime.Serialization.dll",
+        "System.Runtime.dll",
+        "System.Security.AccessControl.dll",
+        "System.Security.Claims.dll",
+        "System.Security.Cryptography.Algorithms.dll",
+        "System.Security.Cryptography.Cng.dll",
+        "System.Security.Cryptography.Csp.dll",
+        "System.Security.Cryptography.Encoding.dll",
+        "System.Security.Cryptography.OpenSsl.dll",
+        "System.Security.Cryptography.Primitives.dll",
+        "System.Security.Cryptography.X509Certificates.dll",
+        "System.Security.Cryptography.dll",
+        "System.Security.Principal.Windows.dll",
+        "System.Security.Principal.dll",
+        "System.Security.SecureString.dll",
+        "System.Security.dll",
+        "System.ServiceModel.Web.dll",
+        "System.ServiceProcess.dll",
+        "System.Text.Encoding.CodePages.dll",
+        "System.Text.Encoding.Extensions.dll",
+        "System.Text.Encoding.dll",
+        "System.Text.Encodings.Web.dll",
+        "System.Text.Json.dll",
+        "System.Text.RegularExpressions.dll",
+        "System.Threading.Channels.dll",
+        "System.Threading.Overlapped.dll",
+        "System.Threading.Tasks.Dataflow.dll",
+        "System.Threading.Tasks.Extensions.dll",
+        "System.Threading.Tasks.Parallel.dll",
+        "System.Threading.Tasks.dll",
+        "System.Threading.Thread.dll",
+        "System.Threading.ThreadPool.dll",
+        "System.Threading.Timer.dll",
+        "System.Threading.dll",
+        "System.Transactions.Local.dll",
+        "System.Transactions.dll",
+        "System.ValueTuple.dll",
+        "System.Web.HttpUtility.dll",
+        "System.Web.dll",
+        "System.Windows.dll",
+        "System.Xml.Linq.dll",
+        "System.Xml.ReaderWriter.dll",
+        "System.Xml.Serialization.dll",
+        "System.Xml.XDocument.dll",
+        "System.Xml.XPath.XDocument.dll",
+        "System.Xml.XPath.dll",
+        "System.Xml.XmlDocument.dll",
+        "System.Xml.XmlSerializer.dll",
+        "System.Xml.dll",
+        "System.dll",
+        "WindowsBase.dll",
+        "clretwrc.dll",
+        "clrgc.dll",
+        "clrjit.dll",
+        "coreclr.dll",
+        "createdump.exe",
+        "hostfxr.dll",
+        "hostpolicy.dll",
+        "mscordaccore.dll",
+        "mscordaccore_amd64_amd64_8.0.3426.52217.dll",
+        "mscordbi.dll",
+        "mscorlib.dll",
+        "mscorrc.dll",
+        "msquic.dll",
+        "netstandard.dll"
+      ]
+    },
+    {
+      "package": "Avalonia",
+      "version": "11.3.14",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "ebc60563a2f1037aba771d206af804be2901bea8",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia_11.3.14/avalonia.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.Base.dll",
+        "Avalonia.Controls.dll",
+        "Avalonia.DesignerSupport.dll",
+        "Avalonia.Dialogs.dll",
+        "Avalonia.Markup.Xaml.dll",
+        "Avalonia.Markup.dll",
+        "Avalonia.Metal.dll",
+        "Avalonia.MicroCom.dll",
+        "Avalonia.OpenGL.dll",
+        "Avalonia.Vulkan.dll",
+        "Avalonia.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "ebc60563a2f1037aba771d206af804be2901bea8"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "Avalonia.Angle.Windows.Natives",
+      "version": "2.1.25547.20250602",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2025 © The AvaloniaUI Project",
+      "license": "LICENSE",
+      "license_type": "file",
+      "source_url": "https://github.com/AvaloniaUI/angle/",
+      "source_commit": "cb8b4e1307a9d8f5ff56b8c5973bea4158ffead8",
+      "project_url": "https://avaloniaui.net/",
+      "metadata_file": "packages/Avalonia.Angle.Windows.Natives_2.1.25547.20250602/avalonia.angle.windows.natives.nuspec",
+      "notices": [
+        "packages/Avalonia.Angle.Windows.Natives_2.1.25547.20250602/LICENSE"
+      ],
+      "published_assets": [
+        "av_libglesv2.dll"
+      ]
+    },
+    {
+      "package": "Avalonia.AvaloniaEdit",
+      "version": "11.4.1",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2017-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/AvaloniaEdit/",
+      "source_commit": "b56a35a5d4838f3c9a9adeba90dd80952f70e774",
+      "project_url": "",
+      "metadata_file": "packages/Avalonia.AvaloniaEdit_11.4.1/avalonia.avaloniaedit.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_AvaloniaEdit_b56a35a5d483/LICENSE"
+      ],
+      "published_assets": [
+        "AvaloniaEdit.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_AvaloniaEdit_b56a35a5d483/LICENSE",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/AvaloniaEdit/b56a35a5d4838f3c9a9adeba90dd80952f70e774/LICENSE",
+        "sha256": "8a13531b616df7e9cd5d58bd8588da2288e14fab9e6785d1aead5c87e0a507d0",
+        "recorded_commit": "b56a35a5d4838f3c9a9adeba90dd80952f70e774"
+      }
+    },
+    {
+      "package": "Avalonia.Controls.ColorPicker",
+      "version": "11.3.14",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "ebc60563a2f1037aba771d206af804be2901bea8",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia.Controls.ColorPicker_11.3.14/avalonia.controls.colorpicker.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.Controls.ColorPicker.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "ebc60563a2f1037aba771d206af804be2901bea8"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "Avalonia.Desktop",
+      "version": "11.3.14",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "ebc60563a2f1037aba771d206af804be2901bea8",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia.Desktop_11.3.14/avalonia.desktop.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.Desktop.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "ebc60563a2f1037aba771d206af804be2901bea8"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "Avalonia.FreeDesktop",
+      "version": "11.3.14",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "ebc60563a2f1037aba771d206af804be2901bea8",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia.FreeDesktop_11.3.14/avalonia.freedesktop.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.FreeDesktop.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "ebc60563a2f1037aba771d206af804be2901bea8"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "Avalonia.Native",
+      "version": "11.3.14",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "ebc60563a2f1037aba771d206af804be2901bea8",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia.Native_11.3.14/avalonia.native.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.Native.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "ebc60563a2f1037aba771d206af804be2901bea8"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "Avalonia.ReactiveUI",
+      "version": "11.3.8",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2025 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "6dd9eb473b74a56cc42e5bc118cfe918b48a940b",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia.ReactiveUI_11.3.8/avalonia.reactiveui.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_6dd9eb473b74/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_6dd9eb473b74/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.ReactiveUI.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_6dd9eb473b74/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/6dd9eb473b74a56cc42e5bc118cfe918b48a940b/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "6dd9eb473b74a56cc42e5bc118cfe918b48a940b"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/6dd9eb473b74a56cc42e5bc118cfe918b48a940b/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "Avalonia.Remote.Protocol",
+      "version": "11.3.14",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "ebc60563a2f1037aba771d206af804be2901bea8",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia.Remote.Protocol_11.3.14/avalonia.remote.protocol.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.Remote.Protocol.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "ebc60563a2f1037aba771d206af804be2901bea8"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "Avalonia.Skia",
+      "version": "11.3.14",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "ebc60563a2f1037aba771d206af804be2901bea8",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia.Skia_11.3.14/avalonia.skia.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.Skia.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "ebc60563a2f1037aba771d206af804be2901bea8"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "Avalonia.Themes.Fluent",
+      "version": "11.3.14",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "ebc60563a2f1037aba771d206af804be2901bea8",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia.Themes.Fluent_11.3.14/avalonia.themes.fluent.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.Themes.Fluent.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "ebc60563a2f1037aba771d206af804be2901bea8"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "Avalonia.Win32",
+      "version": "11.3.14",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "ebc60563a2f1037aba771d206af804be2901bea8",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia.Win32_11.3.14/avalonia.win32.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.Win32.Automation.dll",
+        "Avalonia.Win32.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "ebc60563a2f1037aba771d206af804be2901bea8"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "Avalonia.X11",
+      "version": "11.3.14",
+      "authors": "Avalonia Team",
+      "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/AvaloniaUI/Avalonia/",
+      "source_commit": "ebc60563a2f1037aba771d206af804be2901bea8",
+      "project_url": "https://avaloniaui.net/?utm_source=nuget&utm_medium=referral&utm_content=project_homepage_link",
+      "metadata_file": "packages/Avalonia.X11_11.3.14/avalonia.x11.nuspec",
+      "notices": [
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/NOTICE.md"
+      ],
+      "published_assets": [
+        "Avalonia.X11.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/AvaloniaUI_Avalonia_ebc60563a2f1/licence.md",
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/licence.md",
+        "sha256": "213814d306090074d234d760239ff0f67eb9b8d20eefb4d5631bb39dbe0b769b",
+        "recorded_commit": "ebc60563a2f1037aba771d206af804be2901bea8"
+      },
+      "source_notice_download": {
+        "url": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia/ebc60563a2f1037aba771d206af804be2901bea8/NOTICE.md",
+        "sha256": "0e1ecea8b94eaacec8ade631994149d678940d05163b21d6f4be3d5dccb0a08d"
+      }
+    },
+    {
+      "package": "CommunityToolkit.Mvvm",
+      "version": "8.4.0",
+      "authors": "Microsoft",
+      "copyright": "(c) .NET Foundation and Contributors. All rights reserved.",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/CommunityToolkit/dotnet",
+      "source_commit": "638b41dad30dffabb123a39aa38eabc7e3721371",
+      "project_url": "https://github.com/CommunityToolkit/dotnet",
+      "metadata_file": "packages/CommunityToolkit.Mvvm_8.4.0/communitytoolkit.mvvm.nuspec",
+      "notices": [
+        "packages/CommunityToolkit.Mvvm_8.4.0/License.md",
+        "packages/CommunityToolkit.Mvvm_8.4.0/ThirdPartyNotices.txt"
+      ],
+      "published_assets": [
+        "CommunityToolkit.Mvvm.dll"
+      ]
+    },
+    {
+      "package": "Dock.Avalonia",
+      "version": "11.3.0.2",
+      "authors": "Wiesław Šoltés",
+      "copyright": "Copyright © Wiesław Šoltés 2025",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/wieslawsoltes/Dock",
+      "source_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728",
+      "project_url": "https://github.com/wieslawsoltes/Dock",
+      "metadata_file": "packages/Dock.Avalonia_11.3.0.2/dock.avalonia.nuspec",
+      "notices": [
+        "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT"
+      ],
+      "published_assets": [
+        "Dock.Avalonia.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT",
+        "url": "https://raw.githubusercontent.com/wieslawsoltes/Dock/8f9750c1459ca16f70f34cb167fe26a5d1c59728/LICENSE.TXT",
+        "sha256": "2b3a10daf2350f7b900bd7b989cdff149b6b4bd07358db9e5c112bd9560b6b46",
+        "recorded_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728"
+      }
+    },
+    {
+      "package": "Dock.Controls.ProportionalStackPanel",
+      "version": "11.3.0.2",
+      "authors": "Wiesław Šoltés",
+      "copyright": "Copyright © Wiesław Šoltés 2025",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/wieslawsoltes/Dock",
+      "source_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728",
+      "project_url": "https://github.com/wieslawsoltes/Dock",
+      "metadata_file": "packages/Dock.Controls.ProportionalStackPanel_11.3.0.2/dock.controls.proportionalstackpanel.nuspec",
+      "notices": [
+        "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT"
+      ],
+      "published_assets": [
+        "Dock.Controls.ProportionalStackPanel.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT",
+        "url": "https://raw.githubusercontent.com/wieslawsoltes/Dock/8f9750c1459ca16f70f34cb167fe26a5d1c59728/LICENSE.TXT",
+        "sha256": "2b3a10daf2350f7b900bd7b989cdff149b6b4bd07358db9e5c112bd9560b6b46",
+        "recorded_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728"
+      }
+    },
+    {
+      "package": "Dock.Controls.Recycling",
+      "version": "11.3.0.2",
+      "authors": "Wiesław Šoltés",
+      "copyright": "Copyright © Wiesław Šoltés 2025",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/wieslawsoltes/Dock",
+      "source_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728",
+      "project_url": "https://github.com/wieslawsoltes/Dock",
+      "metadata_file": "packages/Dock.Controls.Recycling_11.3.0.2/dock.controls.recycling.nuspec",
+      "notices": [
+        "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT"
+      ],
+      "published_assets": [
+        "Dock.Controls.Recycling.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT",
+        "url": "https://raw.githubusercontent.com/wieslawsoltes/Dock/8f9750c1459ca16f70f34cb167fe26a5d1c59728/LICENSE.TXT",
+        "sha256": "2b3a10daf2350f7b900bd7b989cdff149b6b4bd07358db9e5c112bd9560b6b46",
+        "recorded_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728"
+      }
+    },
+    {
+      "package": "Dock.Controls.Recycling.Model",
+      "version": "11.3.0.2",
+      "authors": "Wiesław Šoltés",
+      "copyright": "Copyright © Wiesław Šoltés 2025",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/wieslawsoltes/Dock",
+      "source_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728",
+      "project_url": "https://github.com/wieslawsoltes/Dock",
+      "metadata_file": "packages/Dock.Controls.Recycling.Model_11.3.0.2/dock.controls.recycling.model.nuspec",
+      "notices": [
+        "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT"
+      ],
+      "published_assets": [
+        "Dock.Controls.Recycling.Model.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT",
+        "url": "https://raw.githubusercontent.com/wieslawsoltes/Dock/8f9750c1459ca16f70f34cb167fe26a5d1c59728/LICENSE.TXT",
+        "sha256": "2b3a10daf2350f7b900bd7b989cdff149b6b4bd07358db9e5c112bd9560b6b46",
+        "recorded_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728"
+      }
+    },
+    {
+      "package": "Dock.MarkupExtension",
+      "version": "11.3.0.2",
+      "authors": "Wiesław Šoltés",
+      "copyright": "Copyright © Wiesław Šoltés 2025",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/wieslawsoltes/Dock",
+      "source_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728",
+      "project_url": "https://github.com/wieslawsoltes/Dock",
+      "metadata_file": "packages/Dock.MarkupExtension_11.3.0.2/dock.markupextension.nuspec",
+      "notices": [
+        "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT"
+      ],
+      "published_assets": [
+        "Dock.MarkupExtension.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT",
+        "url": "https://raw.githubusercontent.com/wieslawsoltes/Dock/8f9750c1459ca16f70f34cb167fe26a5d1c59728/LICENSE.TXT",
+        "sha256": "2b3a10daf2350f7b900bd7b989cdff149b6b4bd07358db9e5c112bd9560b6b46",
+        "recorded_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728"
+      }
+    },
+    {
+      "package": "Dock.Model",
+      "version": "11.3.0.2",
+      "authors": "Wiesław Šoltés",
+      "copyright": "Copyright © Wiesław Šoltés 2025",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/wieslawsoltes/Dock",
+      "source_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728",
+      "project_url": "https://github.com/wieslawsoltes/Dock",
+      "metadata_file": "packages/Dock.Model_11.3.0.2/dock.model.nuspec",
+      "notices": [
+        "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT"
+      ],
+      "published_assets": [
+        "Dock.Model.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT",
+        "url": "https://raw.githubusercontent.com/wieslawsoltes/Dock/8f9750c1459ca16f70f34cb167fe26a5d1c59728/LICENSE.TXT",
+        "sha256": "2b3a10daf2350f7b900bd7b989cdff149b6b4bd07358db9e5c112bd9560b6b46",
+        "recorded_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728"
+      }
+    },
+    {
+      "package": "Dock.Model.Mvvm",
+      "version": "11.3.0.2",
+      "authors": "Wiesław Šoltés",
+      "copyright": "Copyright © Wiesław Šoltés 2025",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/wieslawsoltes/Dock",
+      "source_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728",
+      "project_url": "https://github.com/wieslawsoltes/Dock",
+      "metadata_file": "packages/Dock.Model.Mvvm_11.3.0.2/dock.model.mvvm.nuspec",
+      "notices": [
+        "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT"
+      ],
+      "published_assets": [
+        "Dock.Model.Mvvm.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT",
+        "url": "https://raw.githubusercontent.com/wieslawsoltes/Dock/8f9750c1459ca16f70f34cb167fe26a5d1c59728/LICENSE.TXT",
+        "sha256": "2b3a10daf2350f7b900bd7b989cdff149b6b4bd07358db9e5c112bd9560b6b46",
+        "recorded_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728"
+      }
+    },
+    {
+      "package": "Dock.Settings",
+      "version": "11.3.0.2",
+      "authors": "Wiesław Šoltés",
+      "copyright": "Copyright © Wiesław Šoltés 2025",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/wieslawsoltes/Dock",
+      "source_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728",
+      "project_url": "https://github.com/wieslawsoltes/Dock",
+      "metadata_file": "packages/Dock.Settings_11.3.0.2/dock.settings.nuspec",
+      "notices": [
+        "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT"
+      ],
+      "published_assets": [
+        "Dock.Settings.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/wieslawsoltes_Dock_8f9750c1459c/LICENSE.TXT",
+        "url": "https://raw.githubusercontent.com/wieslawsoltes/Dock/8f9750c1459ca16f70f34cb167fe26a5d1c59728/LICENSE.TXT",
+        "sha256": "2b3a10daf2350f7b900bd7b989cdff149b6b4bd07358db9e5c112bd9560b6b46",
+        "recorded_commit": "8f9750c1459ca16f70f34cb167fe26a5d1c59728"
+      }
+    },
+    {
+      "package": "DynamicData",
+      "version": "8.4.1",
+      "authors": "Roland Pheasant",
+      "copyright": "Copyright (c) Roland Pheasant 2011-2024",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/reactiveui/DynamicData",
+      "source_commit": "5114d01a0f36868aeefcad760fa544185173b7e7",
+      "project_url": "http://dynamic-data.org/",
+      "metadata_file": "packages/DynamicData_8.4.1/dynamicdata.nuspec",
+      "notices": [
+        "packages/DynamicData_8.4.1/LICENSE/LICENSE"
+      ],
+      "published_assets": [
+        "DynamicData.dll"
+      ]
+    },
+    {
+      "package": "ELFSharp",
+      "version": "2.17.3",
+      "authors": "Konrad Kruczyński, Piotr Zierhoffer, Łukasz Kucharski, Bastian Eicher, Cameron, Everett Maus, Fox, Reuben Olinsky, Connor Christie, Rollrat, Ulysses Wu, Cédric Luthi, Yong Yan, Filip Navara, Dedmen Miller, Murat Ocaktürk, Grivus, Alex E., Pavel Vorozheykin",
+      "copyright": "",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "http://elfsharp.it/",
+      "source_commit": "892ddfc054939c4ffe70830bf5873d4ac8fc3b96",
+      "project_url": "http://elfsharp.it/",
+      "metadata_file": "packages/ELFSharp_2.17.3/elfsharp.nuspec",
+      "notices": [
+        "packages/ELFSharp_2.17.3/LICENSE"
+      ],
+      "published_assets": [
+        "ELFSharp.dll"
+      ]
+    },
+    {
+      "package": "HarfBuzzSharp",
+      "version": "8.3.1.1",
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://go.microsoft.com/fwlink/?linkid=868515",
+      "source_commit": "64f24b1cddb68d30ec0ac6b661964178fc21d5ec",
+      "project_url": "https://go.microsoft.com/fwlink/?linkid=868515",
+      "metadata_file": "packages/HarfBuzzSharp_8.3.1.1/harfbuzzsharp.nuspec",
+      "notices": [
+        "packages/HarfBuzzSharp_8.3.1.1/LICENSE.txt"
+      ],
+      "published_assets": [
+        "HarfBuzzSharp.dll"
+      ]
+    },
+    {
+      "package": "HarfBuzzSharp.NativeAssets.Win32",
+      "version": "8.3.1.1",
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://go.microsoft.com/fwlink/?linkid=868515",
+      "source_commit": "64f24b1cddb68d30ec0ac6b661964178fc21d5ec",
+      "project_url": "https://go.microsoft.com/fwlink/?linkid=868515",
+      "metadata_file": "packages/HarfBuzzSharp.NativeAssets.Win32_8.3.1.1/harfbuzzsharp.nativeassets.win32.nuspec",
+      "notices": [
+        "packages/HarfBuzzSharp.NativeAssets.Win32_8.3.1.1/LICENSE.txt",
+        "packages/HarfBuzzSharp.NativeAssets.Win32_8.3.1.1/THIRD-PARTY-NOTICES.txt"
+      ],
+      "published_assets": [
+        "libHarfBuzzSharp.dll"
+      ]
+    },
+    {
+      "package": "MicroCom.Runtime",
+      "version": "0.11.0",
+      "authors": "MicroCom.Runtime",
+      "copyright": "Copyright 2021 © Nikita Tsukanov",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/kekekeks/MicroCom",
+      "source_commit": "",
+      "project_url": "",
+      "metadata_file": "packages/MicroCom.Runtime_0.11.0/microcom.runtime.nuspec",
+      "notices": [
+        "source-licenses/kekekeks_MicroCom_master/LICENSE"
+      ],
+      "published_assets": [
+        "MicroCom.Runtime.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/kekekeks_MicroCom_master/LICENSE",
+        "url": "https://raw.githubusercontent.com/kekekeks/MicroCom/master/LICENSE",
+        "sha256": "6ee769c9ac4dac9abb16b98b1341e9528ff9f4ab685481410d3376d14148f3a9",
+        "recorded_commit": null
+      }
+    },
+    {
+      "package": "ReactiveUI",
+      "version": "20.1.1",
+      "authors": ".NET Foundation and Contributors",
+      "copyright": "Copyright (c) .NET Foundation and Contributors",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/reactiveui/reactiveui",
+      "source_commit": "b5149620adef1abc99816bc3a9798bd39f8195fe",
+      "project_url": "https://reactiveui.net/",
+      "metadata_file": "packages/ReactiveUI_20.1.1/reactiveui.nuspec",
+      "notices": [
+        "packages/ReactiveUI_20.1.1/LICENSE/LICENSE"
+      ],
+      "published_assets": [
+        "ReactiveUI.dll"
+      ]
+    },
+    {
+      "package": "ReactiveUI.Fody",
+      "version": "19.5.41",
+      "authors": ".NET Foundation and Contributors",
+      "copyright": "Copyright (c) .NET Foundation and Contributors",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/reactiveui/reactiveui",
+      "source_commit": "632b33dbfcc5955e4c06bbef590fae96c2f43a20",
+      "project_url": "https://reactiveui.net/",
+      "metadata_file": "packages/ReactiveUI.Fody_19.5.41/reactiveui.fody.nuspec",
+      "notices": [
+        "packages/ReactiveUI.Fody_19.5.41/LICENSE/LICENSE"
+      ],
+      "published_assets": [
+        "ReactiveUI.Fody.Helpers.dll"
+      ]
+    },
+    {
+      "package": "SkiaSharp",
+      "version": "2.88.9",
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/mono/SkiaSharp",
+      "source_commit": "9699cdf046a989423a5e5eca68e7fd813486d81c",
+      "project_url": "https://go.microsoft.com/fwlink/?linkid=868515",
+      "metadata_file": "packages/SkiaSharp_2.88.9/skiasharp.nuspec",
+      "notices": [
+        "packages/SkiaSharp_2.88.9/LICENSE.txt",
+        "packages/SkiaSharp_2.88.9/THIRD-PARTY-NOTICES.txt"
+      ],
+      "published_assets": [
+        "SkiaSharp.dll"
+      ]
+    },
+    {
+      "package": "SkiaSharp.NativeAssets.Win32",
+      "version": "2.88.9",
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/mono/SkiaSharp",
+      "source_commit": "9699cdf046a989423a5e5eca68e7fd813486d81c",
+      "project_url": "https://go.microsoft.com/fwlink/?linkid=868515",
+      "metadata_file": "packages/SkiaSharp.NativeAssets.Win32_2.88.9/skiasharp.nativeassets.win32.nuspec",
+      "notices": [
+        "packages/SkiaSharp.NativeAssets.Win32_2.88.9/LICENSE.txt",
+        "packages/SkiaSharp.NativeAssets.Win32_2.88.9/THIRD-PARTY-NOTICES.txt"
+      ],
+      "published_assets": [
+        "libSkiaSharp.dll"
+      ]
+    },
+    {
+      "package": "Splat",
+      "version": "15.1.1",
+      "authors": ".NET Foundation and Contributors",
+      "copyright": "Copyright (c) .NET Foundation and Contributors",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/reactiveui/splat",
+      "source_commit": "45068e99eee3290678a8585ca1a14d20d84e38c6",
+      "project_url": "https://github.com/reactiveui/splat/",
+      "metadata_file": "packages/Splat_15.1.1/splat.nuspec",
+      "notices": [
+        "packages/Splat_15.1.1/LICENSE/LICENSE"
+      ],
+      "published_assets": [
+        "Splat.dll"
+      ]
+    },
+    {
+      "package": "System.IO.Pipelines",
+      "version": "8.0.0",
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/dotnet/runtime",
+      "source_commit": "5535e31a712343a63f5d7d796cd874e563e5ac14",
+      "project_url": "https://dot.net/",
+      "metadata_file": "packages/System.IO.Pipelines_8.0.0/system.io.pipelines.nuspec",
+      "notices": [
+        "packages/System.IO.Pipelines_8.0.0/LICENSE.TXT",
+        "packages/System.IO.Pipelines_8.0.0/THIRD-PARTY-NOTICES.TXT"
+      ],
+      "published_assets": [
+        "System.IO.Pipelines.dll"
+      ]
+    },
+    {
+      "package": "System.Reactive",
+      "version": "6.0.1",
+      "authors": ".NET Foundation and Contributors",
+      "copyright": "Copyright (c) .NET Foundation and Contributors.",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/dotnet/reactive",
+      "source_commit": "1cfc6465d1c9c6144d5b4e6420240f2767c8f85c",
+      "project_url": "https://github.com/dotnet/reactive",
+      "metadata_file": "packages/System.Reactive_6.0.1/system.reactive.nuspec",
+      "notices": [
+        "source-licenses/dotnet_reactive_1cfc6465d1c9/LICENSE"
+      ],
+      "published_assets": [
+        "System.Reactive.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/dotnet_reactive_1cfc6465d1c9/LICENSE",
+        "url": "https://raw.githubusercontent.com/dotnet/reactive/1cfc6465d1c9c6144d5b4e6420240f2767c8f85c/LICENSE",
+        "sha256": "cfc21f5e8bd655ae997eec916138b707b1d290b83272c02a95c9f821b8c87310",
+        "recorded_commit": "1cfc6465d1c9c6144d5b4e6420240f2767c8f85c"
+      }
+    },
+    {
+      "package": "Tmds.DBus.Protocol",
+      "version": "0.21.3",
+      "authors": "Tom Deseyn",
+      "copyright": "Tom Deseyn",
+      "license": "MIT",
+      "license_type": "expression",
+      "source_url": "https://github.com/tmds/Tmds.DBus.git",
+      "source_commit": "8cb04f66c330b64244e996ff68f685f27f7381a0",
+      "project_url": "",
+      "metadata_file": "packages/Tmds.DBus.Protocol_0.21.3/tmds.dbus.protocol.nuspec",
+      "notices": [
+        "source-licenses/tmds_Tmds.DBus_8cb04f66c330/COPYING"
+      ],
+      "published_assets": [
+        "Tmds.DBus.Protocol.dll"
+      ],
+      "source_license_download": {
+        "path": "source-licenses/tmds_Tmds.DBus_8cb04f66c330/COPYING",
+        "url": "https://raw.githubusercontent.com/tmds/Tmds.DBus/8cb04f66c330b64244e996ff68f685f27f7381a0/COPYING",
+        "sha256": "aca3b49277abcc7886ccb2f115603a9f5b15fc3f96019a10c00f2974098b210c",
+        "recorded_commit": "8cb04f66c330b64244e996ff68f685f27f7381a0"
+      }
+    }
+  ],
+  "upstream_inline_notice_blocks": 138,
+  "r2_native_components": {
+    "release": "MesenCE KO 2.2.1 R2 TEST 20261123_01",
+    "files": [
+      {
+        "path": "build-support/native/windows/librashader.dll",
+        "size": 15157760,
+        "sha256": "1890f647c7fbe52d4cc591526db24367caca284996855c4565c6003c7e46f8cc"
+      },
+      {
+        "path": "build-support/native/windows/msvcp140.dll",
+        "size": 557728,
+        "sha256": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9"
+      },
+      {
+        "path": "build-support/native/windows/vcruntime140.dll",
+        "size": 124544,
+        "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066"
+      },
+      {
+        "path": "build-support/native/windows/vcruntime140_1.dll",
+        "size": 49792,
+        "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f"
+      },
+      {
+        "path": "build-support/native/windows/D3DX9_43.dll",
+        "size": 2404248,
+        "sha256": "36b84dfa0ef9d3ff3549a7ad54d2a8032bd22c879219ee1a959137c4ef8786c4"
+      },
+      {
+        "path": "build-support/native/windows/D3DCompiler_43.dll",
+        "size": 2529176,
+        "sha256": "ffedb064adc25328b24dcf145b04045a867a5574c931516d7845babf2a08937f"
+      },
+      {
+        "path": "build-support/native/windows/dxcompiler.dll",
+        "size": 22274872,
+        "sha256": "0689e2fee0a1c9df8662a59680469f24e2a3ad7ce6bbbcc9284f7a83172bfc59"
+      },
+      {
+        "path": "build-support/native/windows/dxil.dll",
+        "size": 1995584,
+        "sha256": "64be2368211d257a038a7d4ea6bb3e24c878eb8d588c7b8414fccf759b69c2ac"
+      }
+    ],
+    "verification_scope": "Pinned file sizes and SHA256; PE32+ x64 architecture; required OpenGL C ABI exports; complete hard/delay-import DLL closure against app-local files and Windows system DLLs. This is static inspection, not Windows runtime execution.",
+    "notices": [
+      "librashader",
+      "librashader/dependencies",
+      "Microsoft_Visual_Cpp_Runtime",
+      "Microsoft_DXSDK_D3DX",
+      "Microsoft_DirectX_Shader_Compiler"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "strumbra",
+  "version": "0.6.0",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://gitlab.com/ltungv/strumbra",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/strumbra/strumbra-0.6.0.crate",
+  "crate_sha256": "9b498044485e2789b38e047fdb4c7ac827bd72d66407af9e5d15626f9c45364e",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "969e02b90f67cfbc3ded40f43047c08e5e28f66715bdec041bfe05eb3b1f683e",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "a60d904de46087601b5db815960fae53889ce553f3c06b5bf2b07d1947847044",
+      "size": 1621
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "89e0cb3b9458df5c69717255928d45d96375594fa74a8434515bdef50550f0af",
+      "size": 738
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "9145052d374676249cc207337f02b6cf52c642a95061b1c472a359848e4f7869",
+      "size": 1067
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ]
+}

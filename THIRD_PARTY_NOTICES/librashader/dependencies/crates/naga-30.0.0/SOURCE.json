@@ -1,0 +1,46 @@
+{
+  "name": "naga",
+  "version": "30.0.0",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "gfx-rs developers"
+  ],
+  "repository": "https://github.com/gfx-rs/wgpu",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/naga/naga-30.0.0.crate",
+  "crate_sha256": "23bf0a141a9ab6f07dbb492db53245e464bc9db42f407772d9ae03d83a2c1033",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "c7b32e903be3b11499634af302d829a725b801fd8fad305198761a462123c0ac",
+      "size": 98
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "bebaa398cf92fd7c649a05834e1d3678615b8065d1406be5cee1bc794f45431e",
+      "size": 4383
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "2f89bd8361f4bce242eb094ddf5634ee3d8e1421a55653ff12772c2e30ca130a",
+      "size": 4377
+    },
+    {
+      "path": "LICENSE.APACHE",
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "size": 10173
+    },
+    {
+      "path": "LICENSE.MIT",
+      "sha256": "dc0d97139e8205818c703741c7be7cb3b96888bd5917b8d6fc6133731e403c21",
+      "size": 1078
+    }
+  ],
+  "license_files": [
+    "LICENSE.APACHE",
+    "LICENSE.MIT"
+  ]
+}

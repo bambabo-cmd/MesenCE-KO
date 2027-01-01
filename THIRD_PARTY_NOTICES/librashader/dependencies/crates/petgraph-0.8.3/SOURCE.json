@@ -1,0 +1,53 @@
+{
+  "name": "petgraph",
+  "version": "0.8.3",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "bluss",
+    "mitchmindtree"
+  ],
+  "repository": "https://github.com/petgraph/petgraph",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/petgraph/petgraph-0.8.3.crate",
+  "crate_sha256": "8701b58ea97060d5e5b155d383a69952a60943f0e6dfe30b04c287beb0b27455",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "9f06ebf103ba348ec51cbfacebb970f41b486b1b21ce253333c95cebf7309a9e",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "87116e6cade1288df44b843bd31a52725fe8e62e4b6ab7ca06d7be64fcd45c64",
+      "size": 6290
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "cef266f80898b352b6155eaae03c54ae1486aa1c71473da95f3503ebccc0489f",
+      "size": 2656
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545",
+      "size": 1043
+    },
+    {
+      "path": "assets/images/LICENSE.md",
+      "sha256": "608fdcbb7daea2541c57228f21fc97deec310b19dafde70b2f4b84a96bf779f8",
+      "size": 281
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "assets/images/LICENSE.md"
+  ]
+}

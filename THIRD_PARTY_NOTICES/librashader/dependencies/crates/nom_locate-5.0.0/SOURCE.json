@@ -1,0 +1,42 @@
+{
+  "name": "nom_locate",
+  "version": "5.0.0",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [
+    "Florent FAYOLLE <florent.fayolle69@gmail.com>",
+    "Christopher Durham <cad97@cad97.com>",
+    "Valentin Lorentz <progval+git@progval.net>"
+  ],
+  "repository": "https://github.com/fflorent/nom_locate",
+  "homepage": "https://github.com/fflorent/nom_locate",
+  "crate_url": "https://static.crates.io/crates/nom_locate/nom_locate-5.0.0.crate",
+  "crate_sha256": "0b577e2d69827c4740cba2b52efaad1c4cc7c73042860b199710b3575c68438d",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "7765d20c2f22e7ec58c717158d92b19eb8dfbffbfa4654b2824ff2487e62273f",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "5d4afeeb9d699b411eb13b45692af8a54ce9f62a854a27f5bed60baaa52442fb",
+      "size": 1594
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "0eadb95ae090d066f846f3eaee9b691d61348cd8e5eb8c7dee6b9a82e1641dfb",
+      "size": 1079
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "12de15dd3b3b4eae2ace70f8cb7ead8e780c07e5aadf25f61e3ebdc981c01c15",
+      "size": 1078
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ]
+}

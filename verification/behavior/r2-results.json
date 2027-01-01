@@ -1,0 +1,248 @@
+{
+  "testedAtUtc": "2026-11-23T11:48:43.2008481Z",
+  "assembly": "/workspace/scratch/3c311be6da0b/build-r2-windows/Mesen.dll",
+  "assemblySha256": "5680ea39ad54a287ba3e40a10b5e05a23aa2afc8e45a31727dc5fe435f13ac30",
+  "embeddedDependenciesSha256": "8ed7c11111ee6db28a77be04d56e3042230af1f9c27657f636039d31ebc0064b",
+  "embeddedWindowsCoreSha256": "55a5f918c8ead04d4a401fc12f0ce9e4de69bebbc484f1ca3a7c018916b1fad1",
+  "nativeCoreSha256": "f45cd3fd53d48176f66a1d2ff9713394e4428fae98bee53df69bed5a442e7e79",
+  "scope": "Actual compiled managed code; Avalonia headless input dispatch, exact-tag Linux native core. Not Windows/GPU runtime certification.",
+  "results": [
+    {
+      "name": "Published Mesen.dll embeds the verified native dependency archive",
+      "passed": true
+    },
+    {
+      "name": "Embedded dependency archive is byte-identical to official Mesen 2.2.1 Windows dependencies",
+      "passed": true
+    },
+    {
+      "name": "Embedded MesenCore.dll is byte-identical to the original Windows 2.2.1 core",
+      "passed": true
+    },
+    {
+      "name": "New preferences disable update checks",
+      "passed": true
+    },
+    {
+      "name": "New preferences hide menu",
+      "passed": true
+    },
+    {
+      "name": "Frame callback renderer is enabled by default",
+      "passed": true
+    },
+    {
+      "name": "User profile folder is separate from upstream",
+      "passed": true
+    },
+    {
+      "name": "First-run wizard also defaults update checks off",
+      "passed": true
+    },
+    {
+      "name": "Wizard points at the KO profile",
+      "passed": true
+    },
+    {
+      "name": "Production JSON source-generator writes all new config types",
+      "passed": true
+    },
+    {
+      "name": "Slow-motion speed survives save and reload",
+      "passed": true
+    },
+    {
+      "name": "Slow-motion mode survives save and reload",
+      "passed": true
+    },
+    {
+      "name": "Unicode shader path survives save and reload",
+      "passed": true
+    },
+    {
+      "name": "Shader parameters survive save and reload",
+      "passed": true
+    },
+    {
+      "name": "Independent saved parameter maps for two shader presets survive save and reload",
+      "passed": true
+    },
+    {
+      "name": "Missing update preference stays off after deserialize",
+      "passed": true
+    },
+    {
+      "name": "Explicit user opt-in remains respected",
+      "passed": true
+    },
+    {
+      "name": "Packaged settings retain the first-run controller initialization marker",
+      "passed": true
+    },
+    {
+      "name": "Packaged settings request Xbox and arrow-key controller defaults",
+      "passed": true
+    },
+    {
+      "name": "Packaged settings disable updates and hide the menu",
+      "passed": true
+    },
+    {
+      "name": "Packaged settings enable frame transport with shaders initially off",
+      "passed": true
+    },
+    {
+      "name": "Windows shortcut quoting round-trips 1012 adversarial arguments",
+      "passed": true
+    },
+    {
+      "name": "ROM, patch and fullscreen remain separate arguments",
+      "passed": true
+    },
+    {
+      "name": "KO startup leaves original Mesen association untouched",
+      "passed": true
+    },
+    {
+      "name": "KO disable leaves another emulator association untouched",
+      "passed": true
+    },
+    {
+      "name": "Explicit association opts into the KO ProgID",
+      "passed": true
+    },
+    {
+      "name": "Association command safely quotes a Unicode path with spaces",
+      "passed": true
+    },
+    {
+      "name": "Explicit KO association preserves upstream command definition",
+      "passed": true
+    },
+    {
+      "name": "KO disable removes its own association",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping SnesController port 1 turbo False: 12 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping SnesController port 1 turbo True: 18 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping GbaController port 1 turbo False: 10 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping GbaController port 1 turbo True: 14 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping NesController port 1 turbo False: 8 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping GameboyController port 1 turbo False: 8 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping PceController port 1 turbo False: 8 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping PceAvenuePad6 port 1 turbo False: 12 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping SmsController port 1 turbo False: 7 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping SmsController port 2 turbo False: 6 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping WsController port 1 turbo False: 12 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping WsControllerVertical port 1 turbo False: 12 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Batch mapping Pcv2Controller port 1 turbo False: 9 independent targets",
+      "passed": true
+    },
+    {
+      "name": "Production MainWindow starts with its menu hidden",
+      "passed": true
+    },
+    {
+      "name": "Holding Alt does not toggle on key-repeat",
+      "passed": true
+    },
+    {
+      "name": "Releasing lone Alt restores menu exactly once",
+      "passed": true
+    },
+    {
+      "name": "Extra Alt key-up does not toggle again",
+      "passed": true
+    },
+    {
+      "name": "Holding Escape toggles once despite key-repeat",
+      "passed": true
+    },
+    {
+      "name": "Second Escape press restores menu",
+      "passed": true
+    },
+    {
+      "name": "Alt\u002BEnter does not accidentally hide menu on Alt release",
+      "passed": true
+    },
+    {
+      "name": "Alt used in a modifier combination does not toggle menu",
+      "passed": true
+    },
+    {
+      "name": "Ctrl-before-Alt combination does not toggle menu",
+      "passed": true
+    },
+    {
+      "name": "Focus changes cancel a pending Alt menu toggle",
+      "passed": true
+    },
+    {
+      "name": "Focus changes release stale Escape debounce state",
+      "passed": true
+    },
+    {
+      "name": "Menu toggle persists hidden state in actual config",
+      "passed": true
+    },
+    {
+      "name": "Menu toggle restores visibility and config together",
+      "passed": true
+    },
+    {
+      "name": "Right-button press hides menu and is consumed",
+      "passed": true
+    },
+    {
+      "name": "Pressing left while right is held does not trigger another right-click toggle",
+      "passed": true
+    },
+    {
+      "name": "Next right-button press restores menu",
+      "passed": true
+    },
+    {
+      "name": "Inactive window does not react to right-click input",
+      "passed": true
+    }
+  ],
+  "failures": 0
+}

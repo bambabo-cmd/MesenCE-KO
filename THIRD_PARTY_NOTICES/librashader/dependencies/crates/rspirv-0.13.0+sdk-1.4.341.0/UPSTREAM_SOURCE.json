@@ -1,0 +1,14 @@
+{
+  "source_repository": "https://github.com/gfx-rs/rspirv",
+  "source_commit": "8afc3d0ac8e158128cd1410bb2e4b4c26ab11bb4",
+  "commit_origin": "checksum-verified crate .cargo_vcs_info.json",
+  "crate_published_with_dirty_worktree": false,
+  "files": [
+    {
+      "path": "upstream-root/LICENSE",
+      "url": "https://raw.githubusercontent.com/gfx-rs/rspirv/8afc3d0ac8e158128cd1410bb2e4b4c26ab11bb4/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    }
+  ]
+}

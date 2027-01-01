@@ -1,0 +1,39 @@
+{
+  "recorded_at_utc": "2026-11-20T14:04:34.562167+00:00",
+  "upstream_release": "2.2.1",
+  "upstream_commit": "20ba206cef5ba207c21203176d02cb9f43dda9fb",
+  "dotnet_sdk": "8.0.428",
+  "dotnet_runtime": "8.0.34",
+  "managed_ui_publish": "PASS",
+  "self_contained": true,
+  "target_rid": "win-x64",
+  "native_core_rebuilt": false,
+  "native_core_matches_tag": "PASS",
+  "windows_execution": "NOT VERIFIED: Wine initialization fails before app entry; sandbox disallows required IPC",
+  "baseline_build_log": "build/baseline-build.log",
+  "files": {
+    "upstream/Mesen_2.2.1_Windows.zip": {
+      "bytes": 34259023,
+      "sha256": "c19e10b3b3865eb0e86e4d01bf09a5027a4452081c04b5bd5b6cbbf76e346fd6"
+    },
+    "build-support/Dependencies.zip": {
+      "bytes": 7988237,
+      "sha256": "8ed7c11111ee6db28a77be04d56e3042230af1f9c27657f636039d31ebc0064b"
+    },
+    "upstream/official-dependencies/MesenCore.dll": {
+      "bytes": 7224320,
+      "sha256": "55a5f918c8ead04d4a401fc12f0ce9e4de69bebbc484f1ca3a7c018916b1fad1",
+      "pe_machine": "0x8664"
+    },
+    "build/baseline-win-x64/Mesen.exe": {
+      "bytes": 179200,
+      "sha256": "948334469f6ebb8109c058eac46c6f386a7fecf1e983ad8eba2e332b3ca1e497",
+      "pe_machine": "0x8664"
+    },
+    "build/baseline-win-x64/Mesen.dll": {
+      "bytes": 13582848,
+      "sha256": "fbfb1245dfaf8ff73c6bb7f53b6b44ece142edf78d2da319762c978ee1daef11",
+      "pe_machine": "0x8664"
+    }
+  }
+}

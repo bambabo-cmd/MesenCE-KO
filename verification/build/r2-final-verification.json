@@ -1,0 +1,97 @@
+{
+  "status": "pass",
+  "dotnet_sdk": "8.0.428",
+  "publish_target": "win-x64 self-contained",
+  "publish_warnings": 0,
+  "publish_errors": 0,
+  "published_mesen_dll_sha256": "5680ea39ad54a287ba3e40a10b5e05a23aa2afc8e45a31727dc5fe435f13ac30",
+  "embedded_dependencies_sha256": "8ed7c11111ee6db28a77be04d56e3042230af1f9c27657f636039d31ebc0064b",
+  "embedded_windows_core_sha256": "55a5f918c8ead04d4a401fc12f0ce9e4de69bebbc484f1ca3a7c018916b1fad1",
+  "production_sources_sha256": {
+    "UI/Controls/ShaderRenderer.cs": "2bf7d3be1338a9abf30e6dca62b6de1268427baac8737bdf0e3fabfc95c1d911",
+    "UI/Utilities/ShaderPreset.cs": "d7d4953de382c5973424b34fcd0b50a15a5c7b1246fcdf0e9e7619efde1df1f1",
+    "UI/Utilities/ShaderImage.cs": "6ccc47934518ab806d63a774a2ddb5f6ee0126d50dbc0428acce77bf4de130d2",
+    "UI/Utilities/SlangShader.cs": "7d5a23a8592e8763cb25e081cae46de4883b13ebd22fa979c87623c65d154cbf"
+  },
+  "gpu_reports": {
+    "gl33": {
+      "checks": 184,
+      "tested_at_utc": "2026-11-23T11:45:28.3704205+00:00",
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+      "slang_runtime": "librashader ABI 2 / API 5",
+      "slang_library_sha256": "d3a01ad5611708cfe667afc89de832162e4e9ae8cd186687df0047fab06ea1a8",
+      "external_retroarch_presets": 6
+    },
+    "es3": {
+      "checks": 184,
+      "tested_at_utc": "2026-11-23T11:46:10.1026889+00:00",
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+      "slang_runtime": "librashader ABI 2 / API 5",
+      "slang_library_sha256": "d3a01ad5611708cfe667afc89de832162e4e9ae8cd186687df0047fab06ea1a8",
+      "external_retroarch_presets": 6
+    }
+  },
+  "managed_behavior_checks": 59,
+  "managed_behavior_failures": 0,
+  "input_capture_report": {
+    "status": "pass",
+    "checks": 67,
+    "runtime": ".NET SDK 8.0.428 on Linux x64",
+    "command": "dotnet run --project tests/KoInputCapture/KoInputCapture.csproj --configuration Release",
+    "verified": [
+      "initial held input suppressed",
+      "stable press-release gate",
+      "one capture per physical cycle",
+      "repeat prevention",
+      "simultaneous input rejection and recovery",
+      "cancel/reset discards pending key",
+      "XInput button masks 1-16",
+      "trigger thresholds match native Mesen Windows reader",
+      "stick deadzones match native Mesen Windows reader",
+      "full-state reading unaffected by more than three held buttons",
+      "XInput port/code boundary validation"
+    ],
+    "not_verified": [
+      "physical gamepad hardware input",
+      "Windows UI runtime and focus behavior"
+    ]
+  },
+  "windows_native_files": {
+    "librashader.dll": {
+      "size": 15157760,
+      "sha256": "1890f647c7fbe52d4cc591526db24367caca284996855c4565c6003c7e46f8cc"
+    },
+    "msvcp140.dll": {
+      "size": 557728,
+      "sha256": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9"
+    },
+    "vcruntime140.dll": {
+      "size": 124544,
+      "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066"
+    },
+    "vcruntime140_1.dll": {
+      "size": 49792,
+      "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f"
+    },
+    "D3DX9_43.dll": {
+      "size": 2404248,
+      "sha256": "36b84dfa0ef9d3ff3549a7ad54d2a8032bd22c879219ee1a959137c4ef8786c4"
+    },
+    "D3DCompiler_43.dll": {
+      "size": 2529176,
+      "sha256": "ffedb064adc25328b24dcf145b04045a867a5574c931516d7845babf2a08937f"
+    },
+    "dxcompiler.dll": {
+      "size": 22274872,
+      "sha256": "0689e2fee0a1c9df8662a59680469f24e2a3ad7ce6bbbcc9284f7a83172bfc59"
+    },
+    "dxil.dll": {
+      "size": 1995584,
+      "sha256": "64be2368211d257a038a7d4ea6bb3e24c878eb8d588c7b8414fccf759b69c2ac"
+    }
+  },
+  "windows_runtime_tested": false,
+  "scope": "Built actual Windows x64 executable; managed behavior checked from published Mesen.dll on Linux with exact-tag native Linux MesenCore. GLSL and native Slang rendered through production code on Linux Mesa EGL. Linux Slang test binary and Windows upstream Slang DLL are independently pinned, different builds. Windows launch/GPU and physical controller checks were not performed."
+}

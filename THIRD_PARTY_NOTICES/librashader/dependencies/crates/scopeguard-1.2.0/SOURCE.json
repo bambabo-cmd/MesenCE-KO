@@ -1,0 +1,46 @@
+{
+  "name": "scopeguard",
+  "version": "1.2.0",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "bluss"
+  ],
+  "repository": "https://github.com/bluss/scopeguard",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/scopeguard/scopeguard-1.2.0.crate",
+  "crate_sha256": "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "67e8429b8aec316c810137d4aa65a9ace8ab25cd099929cc7bbb396e625cdb48",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "68899251551903e2e1ba03c927f12e4c19fc8a15e8bd3756610f53f5ec075b48",
+      "size": 1199
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "3801d6240ef274e0b02d83882bdc67ae3d9bd8a1def5019e4b2b57a884b0a214",
+      "size": 684
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "fb77f0a9c53e473abe5103c8632ef9f0f2874d4fb3f17cb2d8c661aab9cee9d7",
+      "size": 1097
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

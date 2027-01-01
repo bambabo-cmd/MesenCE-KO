@@ -1,0 +1,44 @@
+{
+  "name": "windows",
+  "version": "0.62.2",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/microsoft/windows-rs",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/windows/windows-0.62.2.crate",
+  "crate_sha256": "527fadee13e0c05939a6a05d5bd6eec6cd2e3dbd648b9f8e447c6518133d8580",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "538a2573b8f830d371f7018e6325ad2c40c4c2d6ce9537135dfeb3089fd4b335",
+      "size": 113
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "1faa29a77d208ba8b39979243819dbf07fb10a6e075420c8a847d5eca108db4a",
+      "size": 31766
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "266d9be70f4380ec3fa8f5364e67617794237afe0be82e3bbd4099dc46036323",
+      "size": 30879
+    },
+    {
+      "path": "license-apache-2.0",
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "size": 11351
+    },
+    {
+      "path": "license-mit",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "size": 1141
+    }
+  ],
+  "license_files": [
+    "license-apache-2.0",
+    "license-mit"
+  ]
+}

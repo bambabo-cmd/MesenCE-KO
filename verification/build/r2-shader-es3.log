@@ -1,0 +1,185 @@
+PASS all bundled GLSLP presets parse (44)
+PASS Real CRT 14 passes and explicit feedback pass 6
+PASS preset parameter/path round trip
+PASS pass count overflow rejected
+PASS invalid feedback rejected before file access
+PASS out-of-range pass property rejected
+GPU=llvmpipe (LLVM 19.1.7, 256 bits) OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1
+PASS all bundled unique GLSL programs compile and link (20)
+PASS GL state clean after frame
+PASS production renderer compiles and presents simple preset
+PASS simple output contains picture
+PASS BGRA channel conversion and vertical orientation
+PASS GL state clean after frame
+PASS production renderer executes Real CRT 14-pass RGBA16F pipeline
+PASS CRT changes the picture
+PASS GL state clean after frame
+PASS same-frame repaint is deterministic
+PASS GL state clean after frame
+PASS curvature/brightness parameters change GPU output
+PASS GL state clean after frame
+PASS CRT-Pi compiles and renders
+PASS GL state clean after frame
+PASS GL state clean after frame
+PASS GL state clean after frame
+PASS feedback does not advance on repaint
+PASS feedback retains phosphor afterglow after input turns black
+PASS GL state clean after frame
+PASS feedback decays only on a new submitted frame
+PASS GL state clean after frame
+PASS failed preset keeps previous pipeline
+PASS failed load leaves same-frame picture unchanged
+PASS GL state clean after frame
+PASS game/state reset clears feedback history without advancing source
+PASS PNG lookup decode preserves straight alpha and RGB channels
+PASS 24-bit bottom-origin TGA decodes to top-origin RGBA
+PASS 32-bit RLE TGA preserves run length, raw packets, and alpha
+PASS TGA RLE packet exceeding image bounds is rejected
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · legacy-conditional.glsl
+PASS conditional legacy gl_FragColor branch does not create a second active output (actual 76,143,210)
+PASS attached Mattias exposes curvature and crawl speed parameters
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · direct.glsl
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · crt-mattias.glsl
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · crt-mattias.glsl
+PASS attached Mattias curvature parameter changes actual GPU pixels
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · crt-mattias.glsl
+PASS attached Mattias repaint uses stable FrameCount
+PASS inherited unlisted parameter override is recognized
+PASS #reference shader path remains relative to declaring preset
+PASS #reference LUT path remains relative to declaring preset
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · preset.glslp · 보조 이미지 1개
+PASS relative LUT and nested include render correct inherited parameter value (actual 64,0,0)
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · inherited.glslp · 보조 이미지 1개
+PASS saved inherited preset preserves LUT and include dependencies (actual 128,0,0)
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · mipmap.glslp
+PASS mipmap_input builds usable lower levels from source image (actual 128,128,128)
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · lut-mipmap.glslp · 보조 이미지 1개
+PASS LUT mipmaps produce expected average color (actual 128,128,128)
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 2패스 · srgb.glslp
+PASS sRGB intermediate target encodes and decodes once (actual 64,64,64)
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · history.glsl · 이전 프레임 2장
+PASS first history frame begins with black history (actual 0,0,0)
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · history.glsl · 이전 프레임 2장
+PASS PrevTexture is exactly the previous submitted frame (actual 0,0,0)
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · history.glsl · 이전 프레임 2장
+PASS Prev1Texture is exactly two submitted frames old (actual 255,255,255)
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · history.glsl · 이전 프레임 2장
+PASS Prev frame history does not advance during repaint
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · history.glsl · 이전 프레임 2장
+PASS game/state history reset clears Prev and Prev1 immediately (actual 0,0,255)
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · history.glsl · 이전 프레임 2장
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · history.glsl · 이전 프레임 2장
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · history.glsl · 이전 프레임 2장
+PASS repeated paused repaint after reset is deterministic
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · history.glsl · 이전 프레임 2장
+PASS reset followed by repaint and fresh submit cannot reinsert old source into Prev history (actual 0,0,0)
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · history.glsl · 이전 프레임 2장
+PASS shared scale type takes precedence as in RetroArch
+PASS independent axis types are preserved when no shared type is present
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · split-scale.glslp
+PASS axis-specific scale pipeline renders correct image (actual 0,0,255)
+PASS GL state clean after frame
+PASS missing LUT rejects candidate while retaining the previous pipeline
+PASS failed LUT load leaves prior GPU output intact (actual 0,0,255)
+PASS cyclic #reference is rejected before rendering
+PASS GL state clean after frame
+PASS compatibility pipeline applied: GPU GLSL 1패스 · direct.glsl
+PASS valid shader applies normally after multiple rejected candidates (actual 76,143,210)
+PASS native Slang metadata exposes shader parameters
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · identity.slangp
+PASS native Slang target framebuffer contains picture before presentation; TINT=1
+PASS native Slang identity keeps BGRA channels and vertical orientation (bottom 0,255,0,255, top 0,0,0,255)
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · identity.slangp
+PASS native Slang parameter changes actual GPU output (actual 38,72,105)
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · identity.slangp
+PASS native Slang repaint is deterministic
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · saved.slangp
+PASS saved Slang #reference preserves source and parameter override (actual 19,36,53)
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · identity.slang
+PASS standalone Slang source runs through generated internal preset (actual 76,143,210)
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · animated.slang
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · animated.slang
+PASS Slang FrameCount remains stable without a new frame
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · animated.slang
+PASS Slang FrameCount advances when the emulator submits a new frame
+PASS GL state clean after frame
+PASS invalid Slang candidate preserves previous native pipeline and output
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · history.slang
+PASS native Slang first history frame starts empty (actual 0,0,0)
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · history.slang
+PASS native Slang OriginalHistory1 uses the previous source frame (actual 255,255,255)
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · history.slang
+PASS native Slang history resets immediately during repaint (actual 0,0,0)
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · history.slang
+PASS native Slang repeated paused repaint after reset is deterministic
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · history.slang
+PASS native Slang reset repaint cannot seed stale history for next frame (actual 0,0,0)
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · crt-mattias.slangp
+PASS unmodified RetroArch CRT Mattias Slang renders a nonempty picture
+PASS GL state clean after frame
+PASS native Slang pipeline applied: GPU Slang 1패스 · crt-mattias.slangp
+PASS real CRT Mattias Slang curvature changes pixels through native runtime
+PASS GL state clean after frame
+PASS GLSL pipeline can replace Slang without restarting
+PASS GLSL rendering remains intact after native Slang state changes (actual 76,143,210)
+PASS GL state clean after frame
+PASS GL state clean after frame
+PASS unmodified RetroArch folder renders: crt/crt-royale.glslp (12 passes)
+PASS copied RetroArch preset contains nonempty rendered picture: crt/crt-royale.glslp
+PASS GL state clean after frame
+PASS GL state clean after frame
+PASS unmodified RetroArch folder renders: crt/crt-easymode-halation.glslp (5 passes)
+PASS copied RetroArch preset contains nonempty rendered picture: crt/crt-easymode-halation.glslp
+PASS GL state clean after frame
+PASS GL state clean after frame
+PASS unmodified RetroArch folder renders: crt/crt-lottes.glslp (1 passes)
+PASS copied RetroArch preset contains nonempty rendered picture: crt/crt-lottes.glslp
+PASS GL state clean after frame
+PASS GL state clean after frame
+PASS unmodified RetroArch folder renders: handheld/lcd-grid-v2.glslp (1 passes)
+PASS copied RetroArch preset contains nonempty rendered picture: handheld/lcd-grid-v2.glslp
+PASS GL state clean after frame
+PASS GL state clean after frame
+PASS unmodified RetroArch folder renders: motionblur/mix_frames.glslp (1 passes)
+PASS copied RetroArch preset contains nonempty rendered picture: motionblur/mix_frames.glslp
+PASS GL state clean after frame
+PASS GL state clean after frame
+PASS unmodified RetroArch folder renders: ntsc/ntsc-adaptive.glslp (2 passes)
+PASS copied RetroArch preset contains nonempty rendered picture: ntsc/ntsc-adaptive.glslp
+PASS unchanged general video settings do not recompile shaders
+PASS general configuration reset propagates shader disable

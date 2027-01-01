@@ -1,0 +1,36 @@
+{
+  "name": "spirv-to-dxil",
+  "version": "0.4.7",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/SnowflakePowered/spirv-to-dxil-rs",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/spirv-to-dxil/spirv-to-dxil-0.4.7.crate",
+  "crate_sha256": "5a3fb4188c288f0bcf2d6e18a74647a6346ce974c7751ca075de89e4949d4b0e",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "ff99946058c5622febe99579a759895b052702fdc4f7ba6a65caaf135a89fbbf",
+      "size": 107
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "46c6f5d95cc21dbd9ba71643a828a852e7d4affd7d12cfd643a63eefefc49942",
+      "size": 928
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "4c6904298d13467ade54f514c0cc49cefc04196fe8a491f24aaae6c58cd85ed5",
+      "size": 487
+    },
+    {
+      "path": "README.md",
+      "sha256": "222f77a60b5919131fb154906eddaf7fc14b2216fe10c30adaf1f69b4d071d7b",
+      "size": 1909
+    }
+  ],
+  "license_files": []
+}

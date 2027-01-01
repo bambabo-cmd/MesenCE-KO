@@ -1,0 +1,46 @@
+{
+  "name": "version_check",
+  "version": "0.9.5",
+  "license_expression": "MIT/Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Sergio Benitez <sb@sergio.bz>"
+  ],
+  "repository": "https://github.com/SergioBenitez/version_check",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/version_check/version_check-0.9.5.crate",
+  "crate_sha256": "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "fd4d36271280b7893e595f97096f6ff1c9de41d7567c6aa4a684fe7e29e2ce69",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "399ea74400a173c02eabe91cb9487d0cf351117857a5d2ebc6231f0efde67681",
+      "size": 1049
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "be3876ab29038ad4ef2ec2d5c625e3b499a9a7bc7b6485fbc57f64e213331ea2",
+      "size": 423
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "b7e650f3fce5c53249d1cdc608b54df156a97edd636cf9d23498d0cfe7aec63e",
+      "size": 1085
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

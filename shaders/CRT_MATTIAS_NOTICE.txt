@@ -1,0 +1,13 @@
+CRT Mattias · user-supplied source
+=================================
+Original attachment: crt-mattias(1).glsl
+Bundled as: crt-mattias.glsl
+Author in source: Mattias
+Original link in source: https://www.shadertoy.com/view/lsB3DV
+SHA-256: b6de4b3a951662697826e864303e91835c38b645e9d06f093aa97c17a937c083
+
+The GLSL file is copied byte for byte from the user's attachment.
+Its original author and source notices are retained. The attachment does not
+contain a separate license grant. This bundle does not relicense that shader
+under the emulator's GPL notice. The accompanying .glslp only supplies loading
+and parameter defaults for Mesen KO.

@@ -1,0 +1,54 @@
+{
+  "name": "rand_chacha",
+  "version": "0.9.0",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The Rand Project Developers",
+    "The Rust Project Developers",
+    "The CryptoCorrosion Contributors"
+  ],
+  "repository": "https://github.com/rust-random/rand",
+  "homepage": "https://rust-random.github.io/book",
+  "crate_url": "https://static.crates.io/crates/rand_chacha/rand_chacha-0.9.0.crate",
+  "crate_sha256": "d3022b5f1df60f26e1ffddd6c66e8aa15de382ae63b3a0c1bfc0e4d3e3f325cb",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "7ba9b51f1f94aa2f9bdb8b5202a69f8ae495be4fa46b63ac2ac72f9496494ee7",
+      "size": 105
+    },
+    {
+      "path": "COPYRIGHT",
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5",
+      "size": 569
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "f413a8d1156cb6c7271427e5f406ed65e3056e2422224ad5d13f7d40a0c35803",
+      "size": 1745
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "1acccaeba470188c3a0286b17efe27e001f41ef8c9cb0041aa9e9113f894fe5c",
+      "size": 1108
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab",
+      "size": 9724
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b",
+      "size": 1117
+    }
+  ],
+  "license_files": [
+    "COPYRIGHT",
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

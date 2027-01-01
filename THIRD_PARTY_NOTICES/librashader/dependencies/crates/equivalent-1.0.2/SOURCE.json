@@ -1,0 +1,44 @@
+{
+  "name": "equivalent",
+  "version": "1.0.2",
+  "license_expression": "Apache-2.0 OR MIT",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/indexmap-rs/equivalent",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/equivalent/equivalent-1.0.2.crate",
+  "crate_sha256": "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "7a265eb795c96fb83f685289f6c0b0c317e2029ef7fba66eb26205f1ccd79efd",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "92fcf6d8b32d99f40a5053b9026e417c958d6f5f19581c632d675211b7eeb9f9",
+      "size": 946
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "763d2c9054b7e6d3a908639cb6ec7487006b699f90f40f0d368d313548cc93b0",
+      "size": 283
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "7365cc8878a1d7ce155a58c4ca09c3d7a6be413efa5334a80ea842912b669349",
+      "size": 1049
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

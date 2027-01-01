@@ -1,0 +1,31 @@
+{
+  "name": "vec_extract_if_polyfill",
+  "version": "0.1.0",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/chyyran/vec_extract_if_polyfill",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/vec_extract_if_polyfill/vec_extract_if_polyfill-0.1.0.crate",
+  "crate_sha256": "40c9cb5fb67c2692310b6eb3fce7dd4b6e4c9a75be4f2f46b27f0b2b7799759c",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "abefd4376170e9611553a181268a98ed97afcdb2a0384f7073915cdef49ad382",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "7c621e62b1c166e755a45f0bf1e8f788b2ddcbda08d48d75ae58fc8f2148bf49",
+      "size": 688
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "bc8e5d699d5160115f50c7d507846049293c77d4ddb1b381c85fb6fd5cec6e17",
+      "size": 318
+    }
+  ],
+  "license_files": []
+}

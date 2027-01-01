@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><AllowUnsafeBlocks>true</AllowUnsafeBlocks><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+<ItemGroup><PackageReference Include="Avalonia.Desktop" Version="11.3.14" /></ItemGroup>
+<ItemGroup><Compile Include="../../UI/Controls/ShaderRenderer.cs" Link="Production/ShaderRenderer.cs" /><Compile Include="../../UI/Utilities/ShaderPreset.cs" Link="Production/ShaderPreset.cs" /><Compile Include="../../UI/Utilities/ShaderRuntime.cs" Link="Production/ShaderRuntime.cs" /><Compile Include="../../UI/Utilities/ShaderImage.cs" Link="Production/ShaderImage.cs" /></ItemGroup>
+<ItemGroup><Compile Include="../../UI/Utilities/SlangShader.cs" Link="Production/SlangShader.cs" /></ItemGroup>
+</Project>

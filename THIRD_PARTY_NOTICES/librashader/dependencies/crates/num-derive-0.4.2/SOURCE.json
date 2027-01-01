@@ -1,0 +1,46 @@
+{
+  "name": "num-derive",
+  "version": "0.4.2",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The Rust Project Developers"
+  ],
+  "repository": "https://github.com/rust-num/num-derive",
+  "homepage": "https://github.com/rust-num/num-derive",
+  "crate_url": "https://static.crates.io/crates/num-derive/num-derive-0.4.2.crate",
+  "crate_sha256": "ed3955f1a9c7c0c15e092f9c887db08b1fc683305fdf6eb6684f22555355e202",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "50505a63a3ff49c7e98d824a8920aea73127036a05ae126e7dd99fbbcb1ef397",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "659a3cf18a53cb7bcf017efaf2e498494e854f91ebb56c9acb067e94f076f43a",
+      "size": 1419
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "181f1b6da8e4b87decfd2746416d848d354161ab7db3188f18de5e90b0e3fa72",
+      "size": 973
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "size": 1071
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

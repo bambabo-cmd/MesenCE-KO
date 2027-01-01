@@ -1,0 +1,46 @@
+{
+  "name": "smallvec",
+  "version": "1.15.1",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The Servo Project Developers"
+  ],
+  "repository": "https://github.com/servo/rust-smallvec",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/smallvec/smallvec-1.15.1.crate",
+  "crate_sha256": "67b1b7a3b5fe4f1376887184045fcf45c69e92af734b7aaddc05fb777b6fbd03",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "dbcd8b99426489f9e499576aa29fef793acaebb0753ca68ab6dc72628874f0c1",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "23b775d343d15c7c212134c69a791d75fcdfb4527224b20daf401b494dd4f0c9",
+      "size": 2250
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "10e1448257b105a82da85aceb3f735a352b6f2c63d09dce1a9ff8b01f913acd2",
+      "size": 1776
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9",
+      "size": 1072
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

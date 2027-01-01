@@ -1,0 +1,6 @@
+shaders=1
+shader0="base/shaders/lut-mipmap.glsl"
+textures=ColorLUT
+ColorLUT="base/images/colors.png"
+ColorLUT_mipmap=true
+ColorLUT_linear=true

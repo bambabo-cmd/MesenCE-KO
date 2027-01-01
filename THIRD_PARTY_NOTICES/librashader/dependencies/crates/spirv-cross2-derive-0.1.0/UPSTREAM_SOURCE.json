@@ -1,0 +1,20 @@
+{
+  "source_repository": "https://github.com/SnowflakePowered/spirv-cross2",
+  "source_commit": "aded817c71e0b5fb6171cc3b396352075de6acda",
+  "commit_origin": "checksum-verified crate .cargo_vcs_info.json",
+  "crate_published_with_dirty_worktree": true,
+  "files": [
+    {
+      "path": "upstream-root/LICENSE-APACHE",
+      "url": "https://raw.githubusercontent.com/SnowflakePowered/spirv-cross2/aded817c71e0b5fb6171cc3b396352075de6acda/LICENSE-APACHE",
+      "sha256": "769f80b5bcb42ed0af4e4d2fd74e1ac9bf843cb80c5a29219d1ef3544428a6bb",
+      "size": 10846
+    },
+    {
+      "path": "upstream-root/LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/SnowflakePowered/spirv-cross2/aded817c71e0b5fb6171cc3b396352075de6acda/LICENSE-MIT",
+      "sha256": "59a7815d2e2a7e4f7645bb1597e8fdd622541b9af54e0ace40758ecd5d057c46",
+      "size": 1119
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "encoding_rs",
+  "version": "0.8.35",
+  "license_expression": "(Apache-2.0 OR MIT) AND BSD-3-Clause",
+  "license_file": null,
+  "authors": [
+    "Henri Sivonen <hsivonen@hsivonen.fi>"
+  ],
+  "repository": "https://github.com/hsivonen/encoding_rs",
+  "homepage": "https://docs.rs/encoding_rs/",
+  "crate_url": "https://static.crates.io/crates/encoding_rs/encoding_rs-0.8.35.crate",
+  "crate_sha256": "75030f3c4f45dafd7586dd6780965a8c7e8e285a5ecb86713e63a79c5b2766f3",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "022d0d4a218bdf087dc7ab554a26319d57e3bb97d9adcb388b94dfab3e7accec",
+      "size": 94
+    },
+    {
+      "path": "COPYRIGHT",
+      "sha256": "11789f45bb180841cd362a5eee6789c68ddb573a11105e30768c308a6add0190",
+      "size": 713
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "d7405d2bcf99cf9729075473c45f677630f4c1947c8ba9757db607f2025a7da2",
+      "size": 1997
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "7fece6ec8988f17d2bd64559ad444a5ceaed1e3cafb3832fc193e314b441bde3",
+      "size": 1330
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c",
+      "size": 1053
+    },
+    {
+      "path": "LICENSE-WHATWG",
+      "sha256": "838118388fe5c2e7f1dbbaeed13e1c7f3ebf88be91319c7c1d77c18e987d1a50",
+      "size": 1501
+    }
+  ],
+  "license_files": [
+    "COPYRIGHT",
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "LICENSE-WHATWG"
+  ]
+}

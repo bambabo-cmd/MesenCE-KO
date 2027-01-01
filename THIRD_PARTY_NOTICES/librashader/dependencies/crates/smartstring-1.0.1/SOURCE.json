@@ -1,0 +1,40 @@
+{
+  "name": "smartstring",
+  "version": "1.0.1",
+  "license_expression": "MPL-2.0+",
+  "license_file": null,
+  "authors": [
+    "Bodil Stokke <bodil@bodil.org>"
+  ],
+  "repository": "https://github.com/bodil/smartstring",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/smartstring/smartstring-1.0.1.crate",
+  "crate_sha256": "3fb72c633efbaa2dd666986505016c32c3044395ceaf881518399d2f4127ee29",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "ff9104b262d1ad31a7c9c29d268179e3b1e5d18a730145dcbdae1d92d6ce2bee",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "ac0cbfde6b17bc73e52a859746d0e5cd9c6daaeec796e14dc1c1be1d2a4e0c77",
+      "size": 1793
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "958eed81a779ee611a71f0c490a9cbe4dd306bc811572b15b3e5de89a312202f",
+      "size": 1130
+    },
+    {
+      "path": "LICENCE.md",
+      "sha256": "e6b6566f085df5746515c6d7e2edcaec0d2b77d527ac40d91409d783fb6c8508",
+      "size": 15550
+    }
+  ],
+  "license_files": [
+    "LICENCE.md"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "memchr",
+  "version": "2.8.1",
+  "license_expression": "Unlicense OR MIT",
+  "license_file": null,
+  "authors": [
+    "Andrew Gallant <jamslam@gmail.com>",
+    "bluss"
+  ],
+  "repository": "https://github.com/BurntSushi/memchr",
+  "homepage": "https://github.com/BurntSushi/memchr",
+  "crate_url": "https://static.crates.io/crates/memchr/memchr-2.8.1.crate",
+  "crate_sha256": "6b947ae49db0d222b1dbc6b113ce7248a3fc3a6ca21b696717bfc000ba4484d8",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "61f6b67beafb9ec243137b7f36859c9619ce4037b11c98794477711c861e06b6",
+      "size": 94
+    },
+    {
+      "path": "COPYING",
+      "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+      "size": 126
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "bd4d7fb637a4a719ed166f42ae9f27a12f7c3ebc62998aceb7ea6b6befe6cc9b",
+      "size": 1833
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "045550b1bfe7598641c83a5d6ad2f9ff86cb9cec3ca338eb6221ed9d09272051",
+      "size": 2560
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+      "size": 1081
+    },
+    {
+      "path": "UNLICENSE",
+      "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+      "size": 1211
+    }
+  ],
+  "license_files": [
+    "COPYING",
+    "LICENSE-MIT",
+    "UNLICENSE"
+  ]
+}

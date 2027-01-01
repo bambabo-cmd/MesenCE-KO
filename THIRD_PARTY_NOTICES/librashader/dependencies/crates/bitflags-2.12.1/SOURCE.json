@@ -1,0 +1,46 @@
+{
+  "name": "bitflags",
+  "version": "2.12.1",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The Rust Project Developers"
+  ],
+  "repository": "https://github.com/bitflags/bitflags",
+  "homepage": "https://github.com/bitflags/bitflags",
+  "crate_url": "https://static.crates.io/crates/bitflags/bitflags-2.12.1.crate",
+  "crate_sha256": "84d7ced0ae9557296835c32bf1b1e02b44c746701f898460fb000d7eaa84f00a",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "28a39e9703e21e0003a1dd8776db938541fa1d37f24bf37f0354211ae6efb176",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "558bf84a5c1def52553a869ce04b0f1c2da34a562d30cc2d906f83c89ab29466",
+      "size": 2354
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "7acbaf3d66b8cf3a48f01cd8ea559feba7ff59b3ae1f3352ed72973eda3e325b",
+      "size": 1260
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "size": 1071
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

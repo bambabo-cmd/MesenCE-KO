@@ -1,0 +1,46 @@
+{
+  "name": "stable_deref_trait",
+  "version": "1.2.1",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Robert Grosse <n210241048576@gmail.com>"
+  ],
+  "repository": "https://github.com/storyyeller/stable_deref_trait",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/stable_deref_trait/stable_deref_trait-1.2.1.crate",
+  "crate_sha256": "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "e58d6ca3bc691221bb37ea20808b6168e7120494124e9b0aa7080acff3236c57",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "5cddd84a243940e60e772ecba2f05b28b00cbd825d341d9e0b0881dcae7847dc",
+      "size": 1238
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "e0d471ba7acef517f26f4c34c4017d78436999bcfdbd9f11338df3fce732cc7f",
+      "size": 599
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "5e05b024f653a5ce199e77cbbbd42fb5553562ec714b819421ed0c3e552a75d7",
+      "size": 1056
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

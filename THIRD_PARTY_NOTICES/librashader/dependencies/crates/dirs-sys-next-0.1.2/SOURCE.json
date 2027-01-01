@@ -1,0 +1,46 @@
+{
+  "name": "dirs-sys-next",
+  "version": "0.1.2",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The @xdg-rs members"
+  ],
+  "repository": "https://github.com/xdg-rs/dirs/tree/master/dirs-sys",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/dirs-sys-next/dirs-sys-next-0.1.2.crate",
+  "crate_sha256": "4ebda144c4fe02d1f7ea1a7d9641b6fc6b580adcfa024ae48797ecdeb6825b4d",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "1159629db0a573b1d83c1116c2883bdba5d544f40868a6e43dce23c171b07737",
+      "size": 74
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "c175070c42d97fe11d1d684b4e47f6a3bcdfef2a1fa6afda44ef42279dbe93ab",
+      "size": 1237
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "915eba1b0c5b62e68a6957d467c665ba486377133a5edd83a65946781dcf33f3",
+      "size": 778
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "d3174ad63e721d4c9dccb8ad4320848992d314369bc46319720b5802c9153fe9",
+      "size": 9694
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "6a2e0ade09a7d5f816f11566fee2b151b32235a7fad52b41d49cce96f833c1a9",
+      "size": 1069
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

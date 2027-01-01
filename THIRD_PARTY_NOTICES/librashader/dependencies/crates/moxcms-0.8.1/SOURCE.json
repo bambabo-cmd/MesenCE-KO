@@ -1,0 +1,46 @@
+{
+  "name": "moxcms",
+  "version": "0.8.1",
+  "license_expression": "BSD-3-Clause OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Radzivon Bartoshyk"
+  ],
+  "repository": "https://github.com/awxkee/moxcms.git",
+  "homepage": "https://github.com/awxkee/moxcms",
+  "crate_url": "https://static.crates.io/crates/moxcms/moxcms-0.8.1.crate",
+  "crate_sha256": "bb85c154ba489f01b25c0d36ae69a87e4a1c73a72631fc6c0eb6dde34a73e44b",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "facb6ff36cfb47e365a8c4b428bd3f80e7566b5cc41a01ee855544b3d86d391c",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "290c7622a797623db3c35105061673a1231ee462e529fe717bde96b96ff49679",
+      "size": 2361
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "eddc99f9d6e06ce41562b02f407e1a3c4baec75585b0bd30bcd8b83f4a5309ac",
+      "size": 3875
+    },
+    {
+      "path": "LICENSE-APACHE.md",
+      "sha256": "90bf2d659c43045111b65c733ab2a6d4cbcb422a098368c8c58a9ba3db4ed0c5",
+      "size": 11348
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "2aa92cada6431e75615e3fe6cb1a9082c98f777d48ae1c087c0da0e37f7b8bff",
+      "size": 1506
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE.md",
+    "LICENSE.md"
+  ]
+}

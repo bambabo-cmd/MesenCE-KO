@@ -1,0 +1,38 @@
+{
+  "name": "glslang",
+  "version": "0.8.1",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Ronny Chan <ronny@ronnychan.ca>"
+  ],
+  "repository": "https://github.com/SnowflakePowered/glslang-rs",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/glslang/glslang-0.8.1.crate",
+  "crate_sha256": "0db73ac0e8bd6f9c253b70205f2bb1c63845b6e263665ac8063316ce16f408c8",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "358e79e8f5140921d13691a0cb87f0130abebd4cca4f48efc19cc75bd969a560",
+      "size": 101
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "488e8c495e7b741ddf9c99e70948145cd37f0a59cac2bec53a0dd517e5942db8",
+      "size": 1277
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "c1c21d90aed6dd5233adc3bd344407432aa0f253f2bfdfb1b92f1c5aac4a9aaf",
+      "size": 656
+    },
+    {
+      "path": "README.md",
+      "sha256": "0d3d9579481b01175e119b147fda96011649c45354097795382038e5b597df30",
+      "size": 1579
+    }
+  ],
+  "license_files": []
+}

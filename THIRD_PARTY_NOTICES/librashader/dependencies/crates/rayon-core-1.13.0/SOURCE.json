@@ -1,0 +1,44 @@
+{
+  "name": "rayon-core",
+  "version": "1.13.0",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/rayon-rs/rayon",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/rayon-core/rayon-core-1.13.0.crate",
+  "crate_sha256": "22e18b0f0062d30d4230b2e85ff77fdfe4326feb054b9783a3460d8435c8ab91",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "c6bfcaeeeb689844bb154055fe696ced313b9b5f3523528346dbbe46806c35dd",
+      "size": 104
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "ab50ad4709436f6bda04e5345444f1197b1eda2bd3b49f9412c0cb318111b5a2",
+      "size": 1937
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "2fb5b9f5a2ec91a1e3f2d9c26cf611bb5a9eeb30fcccb68cf6d087ad522176ab",
+      "size": 878
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+      "size": 1071
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "winapi",
+  "version": "0.3.9",
+  "license_expression": "MIT/Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Peter Atashian <retep998@gmail.com>"
+  ],
+  "repository": "https://github.com/retep998/winapi-rs",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/winapi/winapi-0.3.9.crate",
+  "crate_sha256": "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "93fbb5eaeac7f0b9c6ef4ccfea0fb0603ef6a5295421c79eb9bf68bcf2dd5af4",
+      "size": 74
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "d25b7c71c515a1869c75b3ff957bf845386bec03bcb407532e3726919f0b36c7",
+      "size": 7144
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "b8940ebcdbb1d12e6bcad231cba9e599fd89d3bf3a300873b8a1391bb15e88a6",
+      "size": 6706
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "size": 11357
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "ce7bc3499fee93d5022ef430d5e4201e79a6d9154f3974e42f41349f0569e09b",
+      "size": 1073
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

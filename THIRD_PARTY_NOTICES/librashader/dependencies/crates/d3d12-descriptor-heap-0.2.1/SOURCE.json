@@ -1,0 +1,46 @@
+{
+  "name": "d3d12-descriptor-heap",
+  "version": "0.2.1",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Ronny Chan <ronny@ronnychan.ca>"
+  ],
+  "repository": "https://github.com/SnowflakePowered/d3d12-descriptor-heap-rs",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/d3d12-descriptor-heap/d3d12-descriptor-heap-0.2.1.crate",
+  "crate_sha256": "667b7d3cd82f34250e3340908e33a7160c03c680c4ce64e5abf63d85ad0f3033",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "b55345d628e3b61ec185c55338fd97e8b3f3f049b17a205c2a7943a5506a114f",
+      "size": 113
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "ced77233e8f078edf2b652abd8ab809b10d269f3e30375901232cd3753a4da68",
+      "size": 1493
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "aa4af43fadd84e4d70a37476d3e0efd1fa1b53ce3c3735e74a8e547822b5f19e",
+      "size": 814
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "2514772e5475f208616174f81b67168179a7c51bdcb9570a96a9dc5962b83116",
+      "size": 10347
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "a52f0b6fa41c076535b7e9aef7e5f4ab23115c257d4b08001a6ea56fb512ee47",
+      "size": 1086
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

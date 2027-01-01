@@ -1,0 +1,42 @@
+{
+  "source_repository": "https://github.com/SnowflakePowered/librashader",
+  "source_tag": "librashader-v0.12.0",
+  "source_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "tag_object": "5537e838fc4680f5a9b2c0f4b9b669edea6e981b",
+  "implementation_license": "MPL-2.0 (GPL-3.0 alternative as documented by upstream)",
+  "c_headers_license": "MIT",
+  "windows_native": "Official upstream v0.12.0 optimized Windows x64 release; see build-support/native/windows-native-provenance.json",
+  "linux_test_native": "Separate SourMesen fork runtime-opengl build; see build-support/native/linux-native-provenance.json. Linux tests do not constitute Windows DLL runtime execution.",
+  "files": [
+    {
+      "file": "LICENSE.md",
+      "url": "https://raw.githubusercontent.com/SnowflakePowered/librashader/87e8a97b50516d997defeaa168173dcd185d4022/LICENSE.md",
+      "sha256": "69c15395f33bc9ce8e1d8b6cef42b7e49cdec4c6f5233d4b9cfc4bfa335f97f9",
+      "size": 15383
+    },
+    {
+      "file": "LICENSE-GPL.md",
+      "url": "https://raw.githubusercontent.com/SnowflakePowered/librashader/87e8a97b50516d997defeaa168173dcd185d4022/LICENSE-GPL.md",
+      "sha256": "831e92808eb553250066261a1387a9323cbf300d4559a41f2c71fd3712bdb44a",
+      "size": 34903
+    },
+    {
+      "file": "README.md",
+      "url": "https://raw.githubusercontent.com/SnowflakePowered/librashader/87e8a97b50516d997defeaa168173dcd185d4022/README.md",
+      "sha256": "32c57eb98fc8f66442d5272384efc23069e150f5cf2483f8a164975dc6836ab2",
+      "size": 20651
+    },
+    {
+      "file": "Cargo.lock",
+      "url": "https://raw.githubusercontent.com/SnowflakePowered/librashader/87e8a97b50516d997defeaa168173dcd185d4022/Cargo.lock",
+      "sha256": "9abad84ffcf6761b3b69ba82cca398224fe43ca472652b5f8ef04421f0af2d50",
+      "size": 118613
+    },
+    {
+      "file": "C_API_HEADER_LICENSE.txt",
+      "source": "librashader.h first license comment, extracted verbatim from the official v0.12.0 Windows archive",
+      "sha256": "9bee7de5808c2933352c1ca6bc9482d11c81e2769d50786b31cee583c4b0d3dc",
+      "size": 1160
+    }
+  ]
+}

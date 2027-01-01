@@ -1,0 +1,46 @@
+{
+  "name": "arc-swap",
+  "version": "1.9.1",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Michal 'vorner' Vaner <vorner@vorner.cz>"
+  ],
+  "repository": "https://github.com/vorner/arc-swap",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/arc-swap/arc-swap-1.9.1.crate",
+  "crate_sha256": "6a3a1fd6f75306b68087b831f025c712524bcb19aad54e557b1129cfa0a2b207",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "2f8b2af954ef77cc65cbd40dd1d0974d429753eba62c749e4073715a3d67decb",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "4fd2aac1e75ef7bf8847bf7f208607a47edbb36ae0d919d876afd391f6cc75e0",
+      "size": 2261
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "92f2cf887c8e9627d00de8e805ca10a5b5bcda296f55dd17ca9e17379720a29c",
+      "size": 1517
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "ff3f1cd12af8866d9bde961d6cc40df774cd131d484de31d3170c4b02b21a7b5",
+      "size": 1063
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "Version": "2.2.1",
+  "ConfigUpgrade": 1,
+  "DefaultKeyMappings": "Xbox, ArrowKeys",
+  "Preferences": {
+    "AutomaticallyCheckForUpdates": false,
+    "AutoHideMenu": true
+  },
+  "Video": {
+    "UseSoftwareRenderer": true,
+    "ShaderEnabled": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "glow",
+  "version": "0.17.0",
+  "license_expression": "MIT OR Apache-2.0 OR Zlib",
+  "license_file": null,
+  "authors": [
+    "Joshua Groves <josh@joshgroves.com>",
+    "Dzmitry Malyshau <kvarkus@gmail.com>"
+  ],
+  "repository": "https://github.com/grovesNL/glow",
+  "homepage": "https://github.com/grovesNL/glow.git",
+  "crate_url": "https://static.crates.io/crates/glow/glow-0.17.0.crate",
+  "crate_sha256": "29038e1c483364cc6bb3cf78feee1816002e127c331a1eec55a4d202b9e1adb5",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "3fb6bce7526178deb1a41e926bb7e2b15ac6570bdb5274ea6829694272c33d46",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "757204d28880317814ab679c91fdda4d245b95082a2d59fcd3e0fa6fe26e2c11",
+      "size": 3177
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "9f9ddd48e9dfd06f32287bc1130f91113e2985d899ec0e79339e4708e8652670",
+      "size": 2509
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "b8601fc79bdf8d8088f0938bea861ffc63ed0eebbedf25f44ab2cf2e85bd7edc",
+      "size": 11046
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "cdbd06e25b8c9c5d6019949d2de8123f56d29cee4166396423d2ba8c81700845",
+      "size": 1044
+    },
+    {
+      "path": "LICENSE-ZLIB",
+      "sha256": "636f644f1e149eb62961657c0e34953681eff64435653912e7bd19992666faa5",
+      "size": 834
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "LICENSE-ZLIB"
+  ]
+}

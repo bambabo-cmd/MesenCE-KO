@@ -1,0 +1,40 @@
+{
+  "name": "persy",
+  "version": "1.7.1",
+  "license_expression": "MPL-2.0",
+  "license_file": null,
+  "authors": [
+    "Tglman <tglman@tglman.com>"
+  ],
+  "repository": "https://gitlab.com/persy/persy",
+  "homepage": "https://persy.rs",
+  "crate_url": "https://static.crates.io/crates/persy/persy-1.7.1.crate",
+  "crate_sha256": "1bce6ad02b7ddcdd9978d99d17bb2c717c8e15b94801785a262641cbdf10c5a5",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "e0ed4eea20061bfc47cd827655c91d433dd66919fea50ff14a762315add83ed8",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "0d4188604bfaadade965d80471ee7f2d793e8e688f1f94ad33bf9b8e656853a9",
+      "size": 2671
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "9b78bc51b7b833b766845bce27dfe36b0dc18d067d274f007313fe968a45e244",
+      "size": 994
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+      "size": 16725
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ]
+}

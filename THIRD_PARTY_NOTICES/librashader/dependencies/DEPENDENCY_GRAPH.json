@@ -1,0 +1,3467 @@
+{
+  "source_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "root": "librashader-capi 0.12.0",
+  "target": "x86_64-pc-windows-msvc",
+  "root_features": [
+    "default (runtime-all)"
+  ],
+  "method": "Cargo.lock-pinned Cargo.toml normal dependency and feature closure; build-only companions classified separately",
+  "normal_packages": [
+    {
+      "name": "adler2",
+      "version": "2.0.1",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "aho-corasick",
+      "version": "1.1.4",
+      "requested_features": [
+        "perf-literal"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "allocator-api2",
+      "version": "0.2.21",
+      "requested_features": [
+        "alloc"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "arc-swap",
+      "version": "1.9.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "array-concat",
+      "version": "0.5.5",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "array-init",
+      "version": "2.1.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "arrayref",
+      "version": "0.3.9",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "arrayvec",
+      "version": "0.7.6",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "ash",
+      "version": "0.38.0+1.3.281",
+      "requested_features": [
+        "debug",
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "bincode",
+      "version": "2.0.1",
+      "requested_features": [
+        "default",
+        "serde"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "bincode_derive",
+      "version": "2.0.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "bit-set",
+      "version": "0.10.1",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "bit-set",
+      "version": "0.8.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "bit-vec",
+      "version": "0.10.0",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "bit-vec",
+      "version": "0.8.0",
+      "requested_features": [
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "bitflags",
+      "version": "2.12.1",
+      "requested_features": [
+        "default",
+        "serde"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "bitvec",
+      "version": "1.0.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "blake3",
+      "version": "1.8.5",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "bytecount",
+      "version": "0.6.9",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "bytemuck",
+      "version": "1.25.0",
+      "requested_features": [
+        "default",
+        "derive",
+        "extern_crate_alloc",
+        "must_cast"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "bytemuck_derive",
+      "version": "1.10.2",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "byteorder-lite",
+      "version": "0.1.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "cfg-if",
+      "version": "1.0.4",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "codespan-reporting",
+      "version": "0.13.1",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "constant_time_eq",
+      "version": "0.4.2",
+      "requested_features": [
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "cpufeatures",
+      "version": "0.3.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "crc",
+      "version": "3.4.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "crc-catalog",
+      "version": "2.5.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "crc32fast",
+      "version": "1.5.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "crossbeam-deque",
+      "version": "0.8.6",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "crossbeam-epoch",
+      "version": "0.9.18",
+      "requested_features": [
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "crossbeam-utils",
+      "version": "0.8.21",
+      "requested_features": [
+        "default",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "d3d12-descriptor-heap",
+      "version": "0.2.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "data-encoding",
+      "version": "2.11.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "dirs-next",
+      "version": "1.0.2",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "dirs-sys-next",
+      "version": "0.1.2",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "either",
+      "version": "1.16.0",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "encoding_rs",
+      "version": "0.8.35",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "equivalent",
+      "version": "1.0.2",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "fdeflate",
+      "version": "0.3.7",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "fixedbitset",
+      "version": "0.5.7",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "flate2",
+      "version": "1.1.9",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "foldhash",
+      "version": "0.1.5",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "foldhash",
+      "version": "0.2.0",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "fs2",
+      "version": "0.4.3",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "funty",
+      "version": "2.0.0",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "getrandom",
+      "version": "0.3.4",
+      "requested_features": [
+        "default",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "glow",
+      "version": "0.17.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "glslang",
+      "version": "0.8.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "glslang-sys",
+      "version": "0.8.1+275822a",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "gpu-allocator",
+      "version": "0.28.0",
+      "requested_features": [
+        "d3d12",
+        "hashbrown",
+        "vulkan"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "half",
+      "version": "2.7.1",
+      "requested_features": [
+        "num-traits",
+        "serde"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "halfbrown",
+      "version": "0.4.0",
+      "requested_features": [
+        "default",
+        "serde"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.15.5",
+      "requested_features": [
+        "default-hasher",
+        "inline-more"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.16.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.17.1",
+      "requested_features": [
+        "default-hasher",
+        "inline-more",
+        "serde"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "image",
+      "version": "0.25.10",
+      "requested_features": [
+        "bmp",
+        "jpeg",
+        "png",
+        "tga"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "indexmap",
+      "version": "2.14.0",
+      "requested_features": [
+        "serde"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "libloading",
+      "version": "0.8.9",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "libm",
+      "version": "0.2.16",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "librashader",
+      "version": "0.12.0",
+      "requested_features": [
+        "preprocess",
+        "presets",
+        "reflect",
+        "runtime-d3d11",
+        "runtime-d3d11-seh",
+        "runtime-d3d12",
+        "runtime-d3d9",
+        "runtime-gl",
+        "runtime-metal",
+        "runtime-vk"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-cache",
+      "version": "0.12.0",
+      "requested_features": [
+        "d3d",
+        "default"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-capi",
+      "version": "0.12.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-common",
+      "version": "0.12.0",
+      "requested_features": [
+        "d3d11",
+        "d3d12",
+        "d3d9",
+        "default",
+        "metal",
+        "opengl",
+        "serde",
+        "vulkan"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-pack",
+      "version": "0.12.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-preprocess",
+      "version": "0.12.0",
+      "requested_features": [
+        "default",
+        "serde"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-presets",
+      "version": "0.12.0",
+      "requested_features": [
+        "default",
+        "serde"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-reflect",
+      "version": "0.12.0",
+      "requested_features": [
+        "cross",
+        "default",
+        "dxil",
+        "naga",
+        "naga-in",
+        "serde"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-runtime",
+      "version": "0.12.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-runtime-d3d11",
+      "version": "0.12.0",
+      "requested_features": [
+        "microseh"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-runtime-d3d12",
+      "version": "0.12.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-runtime-d3d9",
+      "version": "0.12.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-runtime-gl",
+      "version": "0.12.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-runtime-mtl",
+      "version": "0.12.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "librashader-runtime-vk",
+      "version": "0.12.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": true
+    },
+    {
+      "name": "linked-hash-map",
+      "version": "0.5.6",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "lock_api",
+      "version": "0.4.14",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "log",
+      "version": "0.4.32",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "mach-siegbert-vogt-dxcsa",
+      "version": "0.1.3",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "memchr",
+      "version": "2.8.1",
+      "requested_features": [
+        "default",
+        "std",
+        "use_std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "microseh",
+      "version": "1.2.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "miniz_oxide",
+      "version": "0.8.9",
+      "requested_features": [
+        "default",
+        "simd",
+        "with-alloc"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "moxcms",
+      "version": "0.8.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "naga",
+      "version": "30.0.0",
+      "requested_features": [
+        "default",
+        "deserialize",
+        "msl-out",
+        "serialize",
+        "spv-in",
+        "spv-out",
+        "wgsl-in",
+        "wgsl-out"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "naga-types",
+      "version": "30.0.0",
+      "requested_features": [
+        "default",
+        "deserialize",
+        "serialize"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "nom",
+      "version": "8.0.0",
+      "requested_features": [
+        "alloc",
+        "default",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "nom_locate",
+      "version": "5.0.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "num-derive",
+      "version": "0.4.2",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "num-traits",
+      "version": "0.2.19",
+      "requested_features": [
+        "default",
+        "libm"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "once_cell",
+      "version": "1.21.4",
+      "requested_features": [
+        "alloc",
+        "default",
+        "race"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "parking_lot",
+      "version": "0.12.5",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "parking_lot_core",
+      "version": "0.9.12",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "paste",
+      "version": "1.0.15",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "persy",
+      "version": "1.7.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "petgraph",
+      "version": "0.8.3",
+      "requested_features": [
+        "graphmap"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "platform-dirs",
+      "version": "0.3.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "png",
+      "version": "0.18.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "ppv-lite86",
+      "version": "0.2.21",
+      "requested_features": [
+        "simd",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "presser",
+      "version": "0.3.1",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "proc-macro2",
+      "version": "1.0.106",
+      "requested_features": [
+        "default",
+        "proc-macro"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "pxfm",
+      "version": "0.1.29",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "quote",
+      "version": "1.0.45",
+      "requested_features": [
+        "default",
+        "proc-macro"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "radium",
+      "version": "0.7.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "rand",
+      "version": "0.9.4",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "rand_chacha",
+      "version": "0.9.0",
+      "requested_features": [
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "rand_core",
+      "version": "0.9.5",
+      "requested_features": [
+        "default",
+        "os_rng",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "rayon",
+      "version": "1.12.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "rayon-core",
+      "version": "1.13.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "regex",
+      "version": "1.12.3",
+      "requested_features": [
+        "perf"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "regex-automata",
+      "version": "0.4.14",
+      "requested_features": [
+        "alloc",
+        "dfa-onepass",
+        "hybrid",
+        "meta",
+        "nfa-backtrack",
+        "nfa-pikevm",
+        "perf-inline",
+        "perf-literal",
+        "syntax"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "regex-syntax",
+      "version": "0.8.10",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "rspirv",
+      "version": "0.13.0+sdk-1.4.341.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "rustc-hash",
+      "version": "1.1.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "rustc-hash",
+      "version": "2.1.2",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "rustversion",
+      "version": "1.0.22",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "scopeguard",
+      "version": "1.2.0",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "serde",
+      "version": "1.0.228",
+      "requested_features": [
+        "alloc",
+        "default",
+        "derive",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.228",
+      "requested_features": [
+        "alloc",
+        "result",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "serde_derive",
+      "version": "1.0.228",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "simd-adler32",
+      "version": "0.3.9",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "smallvec",
+      "version": "1.15.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "smartstring",
+      "version": "1.0.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "spirv",
+      "version": "0.4.0+sdk-1.4.341.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "spirv-cross-sys",
+      "version": "0.7.2+38681a3",
+      "requested_features": [
+        "default",
+        "glsl",
+        "hlsl",
+        "msl"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "spirv-cross2",
+      "version": "0.7.1",
+      "requested_features": [
+        "glsl",
+        "hlsl",
+        "msl"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "spirv-cross2-derive",
+      "version": "0.1.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "spirv-to-dxil",
+      "version": "0.4.7",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "spirv-to-dxil-sys",
+      "version": "0.4.7",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "sptr",
+      "version": "0.3.2",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "stable_deref_trait",
+      "version": "1.2.1",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "static_assertions",
+      "version": "1.1.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "strumbra",
+      "version": "0.6.0",
+      "requested_features": [
+        "default",
+        "serde"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "syn",
+      "version": "2.0.117",
+      "requested_features": [
+        "clone-impls",
+        "default",
+        "derive",
+        "full",
+        "parsing",
+        "printing",
+        "proc-macro"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "tap",
+      "version": "1.0.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "thiserror",
+      "version": "1.0.69",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "thiserror",
+      "version": "2.0.18",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "thiserror-impl",
+      "version": "1.0.69",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "thiserror-impl",
+      "version": "2.0.18",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "triomphe",
+      "version": "0.1.15",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "unicode-ident",
+      "version": "1.0.24",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "unicode-width",
+      "version": "0.2.2",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "unsigned-varint",
+      "version": "0.8.0",
+      "requested_features": [
+        "default",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "unty",
+      "version": "0.0.4",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "vec_extract_if_polyfill",
+      "version": "0.1.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "virtue",
+      "version": "0.0.18",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "widestring",
+      "version": "1.2.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "winapi",
+      "version": "0.3.9",
+      "requested_features": [
+        "default",
+        "fileapi",
+        "handleapi",
+        "knownfolders",
+        "objbase",
+        "processthreadsapi",
+        "shlobj",
+        "std",
+        "winbase",
+        "winerror"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "windows",
+      "version": "0.62.2",
+      "requested_features": [
+        "Foundation_Numerics",
+        "Win32_Foundation",
+        "Win32_Graphics_Direct3D",
+        "Win32_Graphics_Direct3D11",
+        "Win32_Graphics_Direct3D12",
+        "Win32_Graphics_Direct3D9",
+        "Win32_Graphics_Direct3D_Dxc",
+        "Win32_Graphics_Direct3D_Fxc",
+        "Win32_Graphics_Dxgi_Common",
+        "Win32_Security",
+        "Win32_System_Threading",
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "windows-collections",
+      "version": "0.3.2",
+      "requested_features": [
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "windows-core",
+      "version": "0.62.2",
+      "requested_features": [
+        "default",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "windows-future",
+      "version": "0.3.2",
+      "requested_features": [
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "windows-implement",
+      "version": "0.60.2",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "windows-interface",
+      "version": "0.59.3",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "windows-link",
+      "version": "0.2.1",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "windows-numerics",
+      "version": "0.3.1",
+      "requested_features": [
+        "default",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "windows-result",
+      "version": "0.4.1",
+      "requested_features": [
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "windows-strings",
+      "version": "0.5.1",
+      "requested_features": [
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "windows-threading",
+      "version": "0.2.1",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "wyz",
+      "version": "0.5.1",
+      "requested_features": [],
+      "workspace": false
+    },
+    {
+      "name": "zerocopy",
+      "version": "0.8.50",
+      "requested_features": [
+        "default",
+        "derive",
+        "simd"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "zerocopy-derive",
+      "version": "0.8.50",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "zigzag",
+      "version": "0.1.0",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "zune-core",
+      "version": "0.5.1",
+      "requested_features": [
+        "default",
+        "std"
+      ],
+      "workspace": false
+    },
+    {
+      "name": "zune-jpeg",
+      "version": "0.5.15",
+      "requested_features": [
+        "default"
+      ],
+      "workspace": false
+    }
+  ],
+  "build_only_packages": [
+    {
+      "name": "autocfg",
+      "version": "1.5.1",
+      "requested_features": [
+        "default"
+      ]
+    },
+    {
+      "name": "build-target",
+      "version": "0.4.0",
+      "requested_features": [
+        "default"
+      ]
+    },
+    {
+      "name": "cc",
+      "version": "1.2.63",
+      "requested_features": [
+        "default",
+        "parallel"
+      ]
+    },
+    {
+      "name": "cfg_aliases",
+      "version": "0.2.1",
+      "requested_features": [
+        "default"
+      ]
+    },
+    {
+      "name": "find-msvc-tools",
+      "version": "0.1.9",
+      "requested_features": [
+        "default"
+      ]
+    },
+    {
+      "name": "glob",
+      "version": "0.3.3",
+      "requested_features": [
+        "default"
+      ]
+    },
+    {
+      "name": "jobserver",
+      "version": "0.1.34",
+      "requested_features": []
+    },
+    {
+      "name": "shlex",
+      "version": "2.0.1",
+      "requested_features": [
+        "default"
+      ]
+    },
+    {
+      "name": "version_check",
+      "version": "0.9.5",
+      "requested_features": [
+        "default"
+      ]
+    }
+  ],
+  "normal_edges": [
+    {
+      "from": "aho-corasick 1.1.4",
+      "to": "memchr 2.8.1",
+      "dependency_name": "memchr"
+    },
+    {
+      "from": "arc-swap 1.9.1",
+      "to": "rustversion 1.0.22",
+      "dependency_name": "rustversion"
+    },
+    {
+      "from": "ash 0.38.0+1.3.281",
+      "to": "libloading 0.8.9",
+      "dependency_name": "libloading"
+    },
+    {
+      "from": "bincode 2.0.1",
+      "to": "bincode_derive 2.0.1",
+      "dependency_name": "bincode_derive"
+    },
+    {
+      "from": "bincode 2.0.1",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "bincode 2.0.1",
+      "to": "unty 0.0.4",
+      "dependency_name": "unty"
+    },
+    {
+      "from": "bincode_derive 2.0.1",
+      "to": "virtue 0.0.18",
+      "dependency_name": "virtue"
+    },
+    {
+      "from": "bit-set 0.10.1",
+      "to": "bit-vec 0.10.0",
+      "dependency_name": "bit-vec"
+    },
+    {
+      "from": "bit-set 0.8.0",
+      "to": "bit-vec 0.8.0",
+      "dependency_name": "bit-vec"
+    },
+    {
+      "from": "bitflags 2.12.1",
+      "to": "serde_core 1.0.228",
+      "dependency_name": "serde_core"
+    },
+    {
+      "from": "bitvec 1.0.1",
+      "to": "funty 2.0.0",
+      "dependency_name": "funty"
+    },
+    {
+      "from": "bitvec 1.0.1",
+      "to": "radium 0.7.0",
+      "dependency_name": "radium"
+    },
+    {
+      "from": "bitvec 1.0.1",
+      "to": "tap 1.0.1",
+      "dependency_name": "tap"
+    },
+    {
+      "from": "bitvec 1.0.1",
+      "to": "wyz 0.5.1",
+      "dependency_name": "wyz"
+    },
+    {
+      "from": "blake3 1.8.5",
+      "to": "arrayref 0.3.9",
+      "dependency_name": "arrayref"
+    },
+    {
+      "from": "blake3 1.8.5",
+      "to": "arrayvec 0.7.6",
+      "dependency_name": "arrayvec"
+    },
+    {
+      "from": "blake3 1.8.5",
+      "to": "cfg-if 1.0.4",
+      "dependency_name": "cfg-if"
+    },
+    {
+      "from": "blake3 1.8.5",
+      "to": "constant_time_eq 0.4.2",
+      "dependency_name": "constant_time_eq"
+    },
+    {
+      "from": "blake3 1.8.5",
+      "to": "cpufeatures 0.3.0",
+      "dependency_name": "cpufeatures"
+    },
+    {
+      "from": "bytemuck 1.25.0",
+      "to": "bytemuck_derive 1.10.2",
+      "dependency_name": "bytemuck_derive"
+    },
+    {
+      "from": "bytemuck_derive 1.10.2",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "bytemuck_derive 1.10.2",
+      "to": "quote 1.0.45",
+      "dependency_name": "quote"
+    },
+    {
+      "from": "bytemuck_derive 1.10.2",
+      "to": "syn 2.0.117",
+      "dependency_name": "syn"
+    },
+    {
+      "from": "codespan-reporting 0.13.1",
+      "to": "unicode-width 0.2.2",
+      "dependency_name": "unicode-width"
+    },
+    {
+      "from": "crc 3.4.0",
+      "to": "crc-catalog 2.5.0",
+      "dependency_name": "crc-catalog"
+    },
+    {
+      "from": "crc32fast 1.5.0",
+      "to": "cfg-if 1.0.4",
+      "dependency_name": "cfg-if"
+    },
+    {
+      "from": "crossbeam-deque 0.8.6",
+      "to": "crossbeam-epoch 0.9.18",
+      "dependency_name": "crossbeam-epoch"
+    },
+    {
+      "from": "crossbeam-deque 0.8.6",
+      "to": "crossbeam-utils 0.8.21",
+      "dependency_name": "crossbeam-utils"
+    },
+    {
+      "from": "crossbeam-epoch 0.9.18",
+      "to": "crossbeam-utils 0.8.21",
+      "dependency_name": "crossbeam-utils"
+    },
+    {
+      "from": "d3d12-descriptor-heap 0.2.1",
+      "to": "array-init 2.1.0",
+      "dependency_name": "array-init"
+    },
+    {
+      "from": "d3d12-descriptor-heap 0.2.1",
+      "to": "bitvec 1.0.1",
+      "dependency_name": "bitvec"
+    },
+    {
+      "from": "d3d12-descriptor-heap 0.2.1",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "d3d12-descriptor-heap 0.2.1",
+      "to": "triomphe 0.1.15",
+      "dependency_name": "triomphe"
+    },
+    {
+      "from": "d3d12-descriptor-heap 0.2.1",
+      "to": "windows 0.62.2",
+      "dependency_name": "windows"
+    },
+    {
+      "from": "dirs-next 1.0.2",
+      "to": "cfg-if 1.0.4",
+      "dependency_name": "cfg-if"
+    },
+    {
+      "from": "dirs-next 1.0.2",
+      "to": "dirs-sys-next 0.1.2",
+      "dependency_name": "dirs-sys-next"
+    },
+    {
+      "from": "dirs-sys-next 0.1.2",
+      "to": "winapi 0.3.9",
+      "dependency_name": "winapi"
+    },
+    {
+      "from": "encoding_rs 0.8.35",
+      "to": "cfg-if 1.0.4",
+      "dependency_name": "cfg-if"
+    },
+    {
+      "from": "fdeflate 0.3.7",
+      "to": "simd-adler32 0.3.9",
+      "dependency_name": "simd-adler32"
+    },
+    {
+      "from": "flate2 1.1.9",
+      "to": "crc32fast 1.5.0",
+      "dependency_name": "crc32fast"
+    },
+    {
+      "from": "flate2 1.1.9",
+      "to": "miniz_oxide 0.8.9",
+      "dependency_name": "miniz_oxide"
+    },
+    {
+      "from": "fs2 0.4.3",
+      "to": "winapi 0.3.9",
+      "dependency_name": "winapi"
+    },
+    {
+      "from": "getrandom 0.3.4",
+      "to": "cfg-if 1.0.4",
+      "dependency_name": "cfg-if"
+    },
+    {
+      "from": "glslang 0.8.1",
+      "to": "bitflags 2.12.1",
+      "dependency_name": "bitflags"
+    },
+    {
+      "from": "glslang 0.8.1",
+      "to": "glslang-sys 0.8.1+275822a",
+      "dependency_name": "glslang-sys"
+    },
+    {
+      "from": "glslang 0.8.1",
+      "to": "rustc-hash 2.1.2",
+      "dependency_name": "rustc-hash"
+    },
+    {
+      "from": "glslang 0.8.1",
+      "to": "smartstring 1.0.1",
+      "dependency_name": "smartstring"
+    },
+    {
+      "from": "glslang 0.8.1",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "gpu-allocator 0.28.0",
+      "to": "ash 0.38.0+1.3.281",
+      "dependency_name": "ash"
+    },
+    {
+      "from": "gpu-allocator 0.28.0",
+      "to": "hashbrown 0.16.1",
+      "dependency_name": "hashbrown"
+    },
+    {
+      "from": "gpu-allocator 0.28.0",
+      "to": "log 0.4.32",
+      "dependency_name": "log"
+    },
+    {
+      "from": "gpu-allocator 0.28.0",
+      "to": "presser 0.3.1",
+      "dependency_name": "presser"
+    },
+    {
+      "from": "gpu-allocator 0.28.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "gpu-allocator 0.28.0",
+      "to": "windows 0.62.2",
+      "dependency_name": "windows"
+    },
+    {
+      "from": "half 2.7.1",
+      "to": "cfg-if 1.0.4",
+      "dependency_name": "cfg-if"
+    },
+    {
+      "from": "half 2.7.1",
+      "to": "num-traits 0.2.19",
+      "dependency_name": "num-traits"
+    },
+    {
+      "from": "half 2.7.1",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "half 2.7.1",
+      "to": "zerocopy 0.8.50",
+      "dependency_name": "zerocopy"
+    },
+    {
+      "from": "halfbrown 0.4.0",
+      "to": "hashbrown 0.16.1",
+      "dependency_name": "hashbrown"
+    },
+    {
+      "from": "halfbrown 0.4.0",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "hashbrown 0.15.5",
+      "to": "foldhash 0.1.5",
+      "dependency_name": "foldhash"
+    },
+    {
+      "from": "hashbrown 0.16.1",
+      "to": "allocator-api2 0.2.21",
+      "dependency_name": "allocator-api2"
+    },
+    {
+      "from": "hashbrown 0.16.1",
+      "to": "equivalent 1.0.2",
+      "dependency_name": "equivalent"
+    },
+    {
+      "from": "hashbrown 0.16.1",
+      "to": "foldhash 0.2.0",
+      "dependency_name": "foldhash"
+    },
+    {
+      "from": "hashbrown 0.17.1",
+      "to": "foldhash 0.2.0",
+      "dependency_name": "foldhash"
+    },
+    {
+      "from": "hashbrown 0.17.1",
+      "to": "serde_core 1.0.228",
+      "dependency_name": "serde_core"
+    },
+    {
+      "from": "image 0.25.10",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "image 0.25.10",
+      "to": "byteorder-lite 0.1.0",
+      "dependency_name": "byteorder-lite"
+    },
+    {
+      "from": "image 0.25.10",
+      "to": "moxcms 0.8.1",
+      "dependency_name": "moxcms"
+    },
+    {
+      "from": "image 0.25.10",
+      "to": "num-traits 0.2.19",
+      "dependency_name": "num-traits"
+    },
+    {
+      "from": "image 0.25.10",
+      "to": "png 0.18.1",
+      "dependency_name": "png"
+    },
+    {
+      "from": "image 0.25.10",
+      "to": "zune-core 0.5.1",
+      "dependency_name": "zune-core"
+    },
+    {
+      "from": "image 0.25.10",
+      "to": "zune-jpeg 0.5.15",
+      "dependency_name": "zune-jpeg"
+    },
+    {
+      "from": "indexmap 2.14.0",
+      "to": "equivalent 1.0.2",
+      "dependency_name": "equivalent"
+    },
+    {
+      "from": "indexmap 2.14.0",
+      "to": "hashbrown 0.17.1",
+      "dependency_name": "hashbrown"
+    },
+    {
+      "from": "indexmap 2.14.0",
+      "to": "serde_core 1.0.228",
+      "dependency_name": "serde_core"
+    },
+    {
+      "from": "libloading 0.8.9",
+      "to": "windows-link 0.2.1",
+      "dependency_name": "windows-link"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "ash 0.38.0+1.3.281",
+      "dependency_name": "ash"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-cache 0.12.0",
+      "dependency_name": "librashader-cache"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-pack 0.12.0",
+      "dependency_name": "librashader-pack"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-presets 0.12.0",
+      "dependency_name": "librashader-presets"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-reflect 0.12.0",
+      "dependency_name": "librashader-reflect"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-runtime 0.12.0",
+      "dependency_name": "librashader-runtime"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-runtime-d3d11 0.12.0",
+      "dependency_name": "librashader-runtime-d3d11"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-runtime-d3d12 0.12.0",
+      "dependency_name": "librashader-runtime-d3d12"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-runtime-d3d9 0.12.0",
+      "dependency_name": "librashader-runtime-d3d9"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-runtime-gl 0.12.0",
+      "dependency_name": "librashader-runtime-gl"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-runtime-mtl 0.12.0",
+      "dependency_name": "librashader-runtime-mtl"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "librashader-runtime-vk 0.12.0",
+      "dependency_name": "librashader-runtime-vk"
+    },
+    {
+      "from": "librashader 0.12.0",
+      "to": "windows 0.62.2",
+      "dependency_name": "windows"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "bincode 2.0.1",
+      "dependency_name": "bincode"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "blake3 1.8.5",
+      "dependency_name": "blake3"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "librashader-reflect 0.12.0",
+      "dependency_name": "librashader-reflect"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "parking_lot 0.12.5",
+      "dependency_name": "parking_lot"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "persy 1.7.1",
+      "dependency_name": "persy"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "platform-dirs 0.3.0",
+      "dependency_name": "platform-dirs"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "librashader-cache 0.12.0",
+      "to": "windows 0.62.2",
+      "dependency_name": "windows"
+    },
+    {
+      "from": "librashader-capi 0.12.0",
+      "to": "ash 0.38.0+1.3.281",
+      "dependency_name": "ash"
+    },
+    {
+      "from": "librashader-capi 0.12.0",
+      "to": "glow 0.17.0",
+      "dependency_name": "glow"
+    },
+    {
+      "from": "librashader-capi 0.12.0",
+      "to": "librashader 0.12.0",
+      "dependency_name": "librashader"
+    },
+    {
+      "from": "librashader-capi 0.12.0",
+      "to": "paste 1.0.15",
+      "dependency_name": "paste"
+    },
+    {
+      "from": "librashader-capi 0.12.0",
+      "to": "rustc-hash 2.1.2",
+      "dependency_name": "rustc-hash"
+    },
+    {
+      "from": "librashader-capi 0.12.0",
+      "to": "sptr 0.3.2",
+      "dependency_name": "sptr"
+    },
+    {
+      "from": "librashader-capi 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "librashader-capi 0.12.0",
+      "to": "windows 0.62.2",
+      "dependency_name": "windows"
+    },
+    {
+      "from": "librashader-common 0.12.0",
+      "to": "ash 0.38.0+1.3.281",
+      "dependency_name": "ash"
+    },
+    {
+      "from": "librashader-common 0.12.0",
+      "to": "bitflags 2.12.1",
+      "dependency_name": "bitflags"
+    },
+    {
+      "from": "librashader-common 0.12.0",
+      "to": "glow 0.17.0",
+      "dependency_name": "glow"
+    },
+    {
+      "from": "librashader-common 0.12.0",
+      "to": "halfbrown 0.4.0",
+      "dependency_name": "halfbrown"
+    },
+    {
+      "from": "librashader-common 0.12.0",
+      "to": "num-traits 0.2.19",
+      "dependency_name": "num-traits"
+    },
+    {
+      "from": "librashader-common 0.12.0",
+      "to": "rustc-hash 2.1.2",
+      "dependency_name": "rustc-hash"
+    },
+    {
+      "from": "librashader-common 0.12.0",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "librashader-common 0.12.0",
+      "to": "strumbra 0.6.0",
+      "dependency_name": "strumbra"
+    },
+    {
+      "from": "librashader-common 0.12.0",
+      "to": "windows 0.62.2",
+      "dependency_name": "windows"
+    },
+    {
+      "from": "librashader-pack 0.12.0",
+      "to": "image 0.25.10",
+      "dependency_name": "image"
+    },
+    {
+      "from": "librashader-pack 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-pack 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-pack 0.12.0",
+      "to": "librashader-presets 0.12.0",
+      "dependency_name": "librashader-presets"
+    },
+    {
+      "from": "librashader-pack 0.12.0",
+      "to": "rayon 1.12.0",
+      "dependency_name": "rayon"
+    },
+    {
+      "from": "librashader-preprocess 0.12.0",
+      "to": "encoding_rs 0.8.35",
+      "dependency_name": "encoding_rs"
+    },
+    {
+      "from": "librashader-preprocess 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-preprocess 0.12.0",
+      "to": "nom 8.0.0",
+      "dependency_name": "nom"
+    },
+    {
+      "from": "librashader-preprocess 0.12.0",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "librashader-preprocess 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "librashader-presets 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-presets 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-presets 0.12.0",
+      "to": "nom 8.0.0",
+      "dependency_name": "nom"
+    },
+    {
+      "from": "librashader-presets 0.12.0",
+      "to": "nom_locate 5.0.0",
+      "dependency_name": "nom_locate"
+    },
+    {
+      "from": "librashader-presets 0.12.0",
+      "to": "num-traits 0.2.19",
+      "dependency_name": "num-traits"
+    },
+    {
+      "from": "librashader-presets 0.12.0",
+      "to": "once_cell 1.21.4",
+      "dependency_name": "once_cell"
+    },
+    {
+      "from": "librashader-presets 0.12.0",
+      "to": "regex 1.12.3",
+      "dependency_name": "regex"
+    },
+    {
+      "from": "librashader-presets 0.12.0",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "librashader-presets 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "librashader-presets 0.12.0",
+      "to": "vec_extract_if_polyfill 0.1.0",
+      "dependency_name": "vec_extract_if_polyfill"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "bitflags 2.12.1",
+      "dependency_name": "bitflags"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "glslang 0.8.1",
+      "dependency_name": "glslang"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "librashader-pack 0.12.0",
+      "dependency_name": "librashader-pack"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "librashader-presets 0.12.0",
+      "dependency_name": "librashader-presets"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "naga 30.0.0",
+      "dependency_name": "naga"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "rspirv 0.13.0+sdk-1.4.341.0",
+      "dependency_name": "rspirv"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "rustc-hash 2.1.2",
+      "dependency_name": "rustc-hash"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "spirv 0.4.0+sdk-1.4.341.0",
+      "dependency_name": "spirv"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "spirv-cross2 0.7.1",
+      "dependency_name": "spirv-cross2"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "spirv-to-dxil 0.4.7",
+      "dependency_name": "spirv-to-dxil"
+    },
+    {
+      "from": "librashader-reflect 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "arc-swap 1.9.1",
+      "dependency_name": "arc-swap"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "array-concat 0.5.5",
+      "dependency_name": "array-concat"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "bit-set 0.8.0",
+      "dependency_name": "bit-set"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "image 0.25.10",
+      "dependency_name": "image"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "librashader-pack 0.12.0",
+      "dependency_name": "librashader-pack"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "librashader-presets 0.12.0",
+      "dependency_name": "librashader-presets"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "librashader-reflect 0.12.0",
+      "dependency_name": "librashader-reflect"
+    },
+    {
+      "from": "librashader-runtime 0.12.0",
+      "to": "num-traits 0.2.19",
+      "dependency_name": "num-traits"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "array-concat 0.5.5",
+      "dependency_name": "array-concat"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "librashader-cache 0.12.0",
+      "dependency_name": "librashader-cache"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "librashader-pack 0.12.0",
+      "dependency_name": "librashader-pack"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "librashader-presets 0.12.0",
+      "dependency_name": "librashader-presets"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "librashader-reflect 0.12.0",
+      "dependency_name": "librashader-reflect"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "librashader-runtime 0.12.0",
+      "dependency_name": "librashader-runtime"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "microseh 1.2.0",
+      "dependency_name": "microseh"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "rayon 1.12.0",
+      "dependency_name": "rayon"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "librashader-runtime-d3d11 0.12.0",
+      "to": "windows 0.62.2",
+      "dependency_name": "windows"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "array-concat 0.5.5",
+      "dependency_name": "array-concat"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "array-init 2.1.0",
+      "dependency_name": "array-init"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "d3d12-descriptor-heap 0.2.1",
+      "dependency_name": "d3d12-descriptor-heap"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "gpu-allocator 0.28.0",
+      "dependency_name": "gpu-allocator"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "librashader-cache 0.12.0",
+      "dependency_name": "librashader-cache"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "librashader-pack 0.12.0",
+      "dependency_name": "librashader-pack"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "librashader-presets 0.12.0",
+      "dependency_name": "librashader-presets"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "librashader-reflect 0.12.0",
+      "dependency_name": "librashader-reflect"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "librashader-runtime 0.12.0",
+      "dependency_name": "librashader-runtime"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "mach-siegbert-vogt-dxcsa 0.1.3",
+      "dependency_name": "mach-siegbert-vogt-dxcsa"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "parking_lot 0.12.5",
+      "dependency_name": "parking_lot"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "rayon 1.12.0",
+      "dependency_name": "rayon"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "widestring 1.2.1",
+      "dependency_name": "widestring"
+    },
+    {
+      "from": "librashader-runtime-d3d12 0.12.0",
+      "to": "windows 0.62.2",
+      "dependency_name": "windows"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "array-concat 0.5.5",
+      "dependency_name": "array-concat"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "librashader-cache 0.12.0",
+      "dependency_name": "librashader-cache"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "librashader-pack 0.12.0",
+      "dependency_name": "librashader-pack"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "librashader-presets 0.12.0",
+      "dependency_name": "librashader-presets"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "librashader-reflect 0.12.0",
+      "dependency_name": "librashader-reflect"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "librashader-runtime 0.12.0",
+      "dependency_name": "librashader-runtime"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "num-traits 0.2.19",
+      "dependency_name": "num-traits"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "rayon 1.12.0",
+      "dependency_name": "rayon"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "windows 0.62.2",
+      "dependency_name": "windows"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "windows-core 0.62.2",
+      "dependency_name": "windows-core"
+    },
+    {
+      "from": "librashader-runtime-d3d9 0.12.0",
+      "to": "windows-numerics 0.3.1",
+      "dependency_name": "windows-numerics"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "array-init 2.1.0",
+      "dependency_name": "array-init"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "glow 0.17.0",
+      "dependency_name": "glow"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "librashader-cache 0.12.0",
+      "dependency_name": "librashader-cache"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "librashader-pack 0.12.0",
+      "dependency_name": "librashader-pack"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "librashader-presets 0.12.0",
+      "dependency_name": "librashader-presets"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "librashader-reflect 0.12.0",
+      "dependency_name": "librashader-reflect"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "librashader-runtime 0.12.0",
+      "dependency_name": "librashader-runtime"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "rayon 1.12.0",
+      "dependency_name": "rayon"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "spirv-cross2 0.7.1",
+      "dependency_name": "spirv-cross2"
+    },
+    {
+      "from": "librashader-runtime-gl 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "librashader-runtime-mtl 0.12.0",
+      "to": "array-concat 0.5.5",
+      "dependency_name": "array-concat"
+    },
+    {
+      "from": "librashader-runtime-mtl 0.12.0",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "librashader-runtime-mtl 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-runtime-mtl 0.12.0",
+      "to": "librashader-pack 0.12.0",
+      "dependency_name": "librashader-pack"
+    },
+    {
+      "from": "librashader-runtime-mtl 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-runtime-mtl 0.12.0",
+      "to": "librashader-presets 0.12.0",
+      "dependency_name": "librashader-presets"
+    },
+    {
+      "from": "librashader-runtime-mtl 0.12.0",
+      "to": "librashader-reflect 0.12.0",
+      "dependency_name": "librashader-reflect"
+    },
+    {
+      "from": "librashader-runtime-mtl 0.12.0",
+      "to": "librashader-runtime 0.12.0",
+      "dependency_name": "librashader-runtime"
+    },
+    {
+      "from": "librashader-runtime-mtl 0.12.0",
+      "to": "rayon 1.12.0",
+      "dependency_name": "rayon"
+    },
+    {
+      "from": "librashader-runtime-mtl 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "array-concat 0.5.5",
+      "dependency_name": "array-concat"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "ash 0.38.0+1.3.281",
+      "dependency_name": "ash"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "gpu-allocator 0.28.0",
+      "dependency_name": "gpu-allocator"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "librashader-cache 0.12.0",
+      "dependency_name": "librashader-cache"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "librashader-common 0.12.0",
+      "dependency_name": "librashader-common"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "librashader-pack 0.12.0",
+      "dependency_name": "librashader-pack"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "librashader-preprocess 0.12.0",
+      "dependency_name": "librashader-preprocess"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "librashader-presets 0.12.0",
+      "dependency_name": "librashader-presets"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "librashader-reflect 0.12.0",
+      "dependency_name": "librashader-reflect"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "librashader-runtime 0.12.0",
+      "dependency_name": "librashader-runtime"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "parking_lot 0.12.5",
+      "dependency_name": "parking_lot"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "rayon 1.12.0",
+      "dependency_name": "rayon"
+    },
+    {
+      "from": "librashader-runtime-vk 0.12.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "lock_api 0.4.14",
+      "to": "scopeguard 1.2.0",
+      "dependency_name": "scopeguard"
+    },
+    {
+      "from": "mach-siegbert-vogt-dxcsa 0.1.3",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "miniz_oxide 0.8.9",
+      "to": "adler2 2.0.1",
+      "dependency_name": "adler2"
+    },
+    {
+      "from": "miniz_oxide 0.8.9",
+      "to": "simd-adler32 0.3.9",
+      "dependency_name": "simd-adler32"
+    },
+    {
+      "from": "moxcms 0.8.1",
+      "to": "num-traits 0.2.19",
+      "dependency_name": "num-traits"
+    },
+    {
+      "from": "moxcms 0.8.1",
+      "to": "pxfm 0.1.29",
+      "dependency_name": "pxfm"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "arrayvec 0.7.6",
+      "dependency_name": "arrayvec"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "bit-set 0.10.1",
+      "dependency_name": "bit-set"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "bitflags 2.12.1",
+      "dependency_name": "bitflags"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "cfg-if 1.0.4",
+      "dependency_name": "cfg-if"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "codespan-reporting 0.13.1",
+      "dependency_name": "codespan-reporting"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "half 2.7.1",
+      "dependency_name": "half"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "hashbrown 0.17.1",
+      "dependency_name": "hashbrown"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "indexmap 2.14.0",
+      "dependency_name": "indexmap"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "libm 0.2.16",
+      "dependency_name": "libm"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "log 0.4.32",
+      "dependency_name": "log"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "naga-types 30.0.0",
+      "dependency_name": "naga-types"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "num-traits 0.2.19",
+      "dependency_name": "num-traits"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "once_cell 1.21.4",
+      "dependency_name": "once_cell"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "petgraph 0.8.3",
+      "dependency_name": "petgraph"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "rustc-hash 1.1.0",
+      "dependency_name": "rustc-hash"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "spirv 0.4.0+sdk-1.4.341.0",
+      "dependency_name": "spirv"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "naga 30.0.0",
+      "to": "unicode-ident 1.0.24",
+      "dependency_name": "unicode-ident"
+    },
+    {
+      "from": "naga-types 30.0.0",
+      "to": "hashbrown 0.17.1",
+      "dependency_name": "hashbrown"
+    },
+    {
+      "from": "naga-types 30.0.0",
+      "to": "indexmap 2.14.0",
+      "dependency_name": "indexmap"
+    },
+    {
+      "from": "naga-types 30.0.0",
+      "to": "rustc-hash 1.1.0",
+      "dependency_name": "rustc-hash"
+    },
+    {
+      "from": "naga-types 30.0.0",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "naga-types 30.0.0",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "nom 8.0.0",
+      "to": "memchr 2.8.1",
+      "dependency_name": "memchr"
+    },
+    {
+      "from": "nom_locate 5.0.0",
+      "to": "bytecount 0.6.9",
+      "dependency_name": "bytecount"
+    },
+    {
+      "from": "nom_locate 5.0.0",
+      "to": "memchr 2.8.1",
+      "dependency_name": "memchr"
+    },
+    {
+      "from": "nom_locate 5.0.0",
+      "to": "nom 8.0.0",
+      "dependency_name": "nom"
+    },
+    {
+      "from": "num-derive 0.4.2",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "num-derive 0.4.2",
+      "to": "quote 1.0.45",
+      "dependency_name": "quote"
+    },
+    {
+      "from": "num-derive 0.4.2",
+      "to": "syn 2.0.117",
+      "dependency_name": "syn"
+    },
+    {
+      "from": "num-traits 0.2.19",
+      "to": "libm 0.2.16",
+      "dependency_name": "libm"
+    },
+    {
+      "from": "parking_lot 0.12.5",
+      "to": "lock_api 0.4.14",
+      "dependency_name": "lock_api"
+    },
+    {
+      "from": "parking_lot 0.12.5",
+      "to": "parking_lot_core 0.9.12",
+      "dependency_name": "parking_lot_core"
+    },
+    {
+      "from": "parking_lot_core 0.9.12",
+      "to": "cfg-if 1.0.4",
+      "dependency_name": "cfg-if"
+    },
+    {
+      "from": "parking_lot_core 0.9.12",
+      "to": "smallvec 1.15.1",
+      "dependency_name": "smallvec"
+    },
+    {
+      "from": "parking_lot_core 0.9.12",
+      "to": "windows-link 0.2.1",
+      "dependency_name": "windows-link"
+    },
+    {
+      "from": "persy 1.7.1",
+      "to": "crc 3.4.0",
+      "dependency_name": "crc"
+    },
+    {
+      "from": "persy 1.7.1",
+      "to": "data-encoding 2.11.0",
+      "dependency_name": "data-encoding"
+    },
+    {
+      "from": "persy 1.7.1",
+      "to": "fs2 0.4.3",
+      "dependency_name": "fs2"
+    },
+    {
+      "from": "persy 1.7.1",
+      "to": "linked-hash-map 0.5.6",
+      "dependency_name": "linked-hash-map"
+    },
+    {
+      "from": "persy 1.7.1",
+      "to": "rand 0.9.4",
+      "dependency_name": "rand"
+    },
+    {
+      "from": "persy 1.7.1",
+      "to": "thiserror 2.0.18",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "persy 1.7.1",
+      "to": "unsigned-varint 0.8.0",
+      "dependency_name": "unsigned-varint"
+    },
+    {
+      "from": "persy 1.7.1",
+      "to": "zigzag 0.1.0",
+      "dependency_name": "zigzag"
+    },
+    {
+      "from": "petgraph 0.8.3",
+      "to": "fixedbitset 0.5.7",
+      "dependency_name": "fixedbitset"
+    },
+    {
+      "from": "petgraph 0.8.3",
+      "to": "hashbrown 0.15.5",
+      "dependency_name": "hashbrown"
+    },
+    {
+      "from": "petgraph 0.8.3",
+      "to": "indexmap 2.14.0",
+      "dependency_name": "indexmap"
+    },
+    {
+      "from": "platform-dirs 0.3.0",
+      "to": "dirs-next 1.0.2",
+      "dependency_name": "dirs-next"
+    },
+    {
+      "from": "png 0.18.1",
+      "to": "bitflags 2.12.1",
+      "dependency_name": "bitflags"
+    },
+    {
+      "from": "png 0.18.1",
+      "to": "crc32fast 1.5.0",
+      "dependency_name": "crc32fast"
+    },
+    {
+      "from": "png 0.18.1",
+      "to": "fdeflate 0.3.7",
+      "dependency_name": "fdeflate"
+    },
+    {
+      "from": "png 0.18.1",
+      "to": "flate2 1.1.9",
+      "dependency_name": "flate2"
+    },
+    {
+      "from": "png 0.18.1",
+      "to": "miniz_oxide 0.8.9",
+      "dependency_name": "miniz_oxide"
+    },
+    {
+      "from": "ppv-lite86 0.2.21",
+      "to": "zerocopy 0.8.50",
+      "dependency_name": "zerocopy"
+    },
+    {
+      "from": "proc-macro2 1.0.106",
+      "to": "unicode-ident 1.0.24",
+      "dependency_name": "unicode-ident"
+    },
+    {
+      "from": "quote 1.0.45",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "rand 0.9.4",
+      "to": "rand_chacha 0.9.0",
+      "dependency_name": "rand_chacha"
+    },
+    {
+      "from": "rand 0.9.4",
+      "to": "rand_core 0.9.5",
+      "dependency_name": "rand_core"
+    },
+    {
+      "from": "rand_chacha 0.9.0",
+      "to": "ppv-lite86 0.2.21",
+      "dependency_name": "ppv-lite86"
+    },
+    {
+      "from": "rand_chacha 0.9.0",
+      "to": "rand_core 0.9.5",
+      "dependency_name": "rand_core"
+    },
+    {
+      "from": "rand_core 0.9.5",
+      "to": "getrandom 0.3.4",
+      "dependency_name": "getrandom"
+    },
+    {
+      "from": "rayon 1.12.0",
+      "to": "either 1.16.0",
+      "dependency_name": "either"
+    },
+    {
+      "from": "rayon 1.12.0",
+      "to": "rayon-core 1.13.0",
+      "dependency_name": "rayon-core"
+    },
+    {
+      "from": "rayon-core 1.13.0",
+      "to": "crossbeam-deque 0.8.6",
+      "dependency_name": "crossbeam-deque"
+    },
+    {
+      "from": "rayon-core 1.13.0",
+      "to": "crossbeam-utils 0.8.21",
+      "dependency_name": "crossbeam-utils"
+    },
+    {
+      "from": "regex 1.12.3",
+      "to": "aho-corasick 1.1.4",
+      "dependency_name": "aho-corasick"
+    },
+    {
+      "from": "regex 1.12.3",
+      "to": "memchr 2.8.1",
+      "dependency_name": "memchr"
+    },
+    {
+      "from": "regex 1.12.3",
+      "to": "regex-automata 0.4.14",
+      "dependency_name": "regex-automata"
+    },
+    {
+      "from": "regex 1.12.3",
+      "to": "regex-syntax 0.8.10",
+      "dependency_name": "regex-syntax"
+    },
+    {
+      "from": "regex-automata 0.4.14",
+      "to": "aho-corasick 1.1.4",
+      "dependency_name": "aho-corasick"
+    },
+    {
+      "from": "regex-automata 0.4.14",
+      "to": "memchr 2.8.1",
+      "dependency_name": "memchr"
+    },
+    {
+      "from": "regex-automata 0.4.14",
+      "to": "regex-syntax 0.8.10",
+      "dependency_name": "regex-syntax"
+    },
+    {
+      "from": "rspirv 0.13.0+sdk-1.4.341.0",
+      "to": "rustc-hash 1.1.0",
+      "dependency_name": "rustc-hash"
+    },
+    {
+      "from": "rspirv 0.13.0+sdk-1.4.341.0",
+      "to": "spirv 0.4.0+sdk-1.4.341.0",
+      "dependency_name": "spirv"
+    },
+    {
+      "from": "serde 1.0.228",
+      "to": "serde_core 1.0.228",
+      "dependency_name": "serde_core"
+    },
+    {
+      "from": "serde 1.0.228",
+      "to": "serde_derive 1.0.228",
+      "dependency_name": "serde_derive"
+    },
+    {
+      "from": "serde_derive 1.0.228",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "serde_derive 1.0.228",
+      "to": "quote 1.0.45",
+      "dependency_name": "quote"
+    },
+    {
+      "from": "serde_derive 1.0.228",
+      "to": "syn 2.0.117",
+      "dependency_name": "syn"
+    },
+    {
+      "from": "smartstring 1.0.1",
+      "to": "static_assertions 1.1.0",
+      "dependency_name": "static_assertions"
+    },
+    {
+      "from": "spirv 0.4.0+sdk-1.4.341.0",
+      "to": "bitflags 2.12.1",
+      "dependency_name": "bitflags"
+    },
+    {
+      "from": "spirv-cross-sys 0.7.2+38681a3",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "spirv-cross-sys 0.7.2+38681a3",
+      "to": "num-derive 0.4.2",
+      "dependency_name": "num-derive"
+    },
+    {
+      "from": "spirv-cross-sys 0.7.2+38681a3",
+      "to": "num-traits 0.2.19",
+      "dependency_name": "num-traits"
+    },
+    {
+      "from": "spirv-cross2 0.7.1",
+      "to": "bitflags 2.12.1",
+      "dependency_name": "bitflags"
+    },
+    {
+      "from": "spirv-cross2 0.7.1",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "spirv-cross2 0.7.1",
+      "to": "memchr 2.8.1",
+      "dependency_name": "memchr"
+    },
+    {
+      "from": "spirv-cross2 0.7.1",
+      "to": "spirv 0.4.0+sdk-1.4.341.0",
+      "dependency_name": "spirv"
+    },
+    {
+      "from": "spirv-cross2 0.7.1",
+      "to": "spirv-cross-sys 0.7.2+38681a3",
+      "dependency_name": "spirv-cross-sys"
+    },
+    {
+      "from": "spirv-cross2 0.7.1",
+      "to": "spirv-cross2-derive 0.1.0",
+      "dependency_name": "spirv-cross2-derive"
+    },
+    {
+      "from": "spirv-cross2 0.7.1",
+      "to": "thiserror 1.0.69",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "spirv-cross2-derive 0.1.0",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "spirv-cross2-derive 0.1.0",
+      "to": "quote 1.0.45",
+      "dependency_name": "quote"
+    },
+    {
+      "from": "spirv-cross2-derive 0.1.0",
+      "to": "syn 2.0.117",
+      "dependency_name": "syn"
+    },
+    {
+      "from": "spirv-to-dxil 0.4.7",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "spirv-to-dxil 0.4.7",
+      "to": "mach-siegbert-vogt-dxcsa 0.1.3",
+      "dependency_name": "mach-siegbert-vogt-dxcsa"
+    },
+    {
+      "from": "spirv-to-dxil 0.4.7",
+      "to": "spirv-to-dxil-sys 0.4.7",
+      "dependency_name": "spirv-to-dxil-sys"
+    },
+    {
+      "from": "spirv-to-dxil 0.4.7",
+      "to": "thiserror 1.0.69",
+      "dependency_name": "thiserror"
+    },
+    {
+      "from": "spirv-to-dxil-sys 0.4.7",
+      "to": "bytemuck 1.25.0",
+      "dependency_name": "bytemuck"
+    },
+    {
+      "from": "strumbra 0.6.0",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "syn 2.0.117",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "syn 2.0.117",
+      "to": "quote 1.0.45",
+      "dependency_name": "quote"
+    },
+    {
+      "from": "syn 2.0.117",
+      "to": "unicode-ident 1.0.24",
+      "dependency_name": "unicode-ident"
+    },
+    {
+      "from": "thiserror 1.0.69",
+      "to": "thiserror-impl 1.0.69",
+      "dependency_name": "thiserror-impl"
+    },
+    {
+      "from": "thiserror 2.0.18",
+      "to": "thiserror-impl 2.0.18",
+      "dependency_name": "thiserror-impl"
+    },
+    {
+      "from": "thiserror-impl 1.0.69",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "thiserror-impl 1.0.69",
+      "to": "quote 1.0.45",
+      "dependency_name": "quote"
+    },
+    {
+      "from": "thiserror-impl 1.0.69",
+      "to": "syn 2.0.117",
+      "dependency_name": "syn"
+    },
+    {
+      "from": "thiserror-impl 2.0.18",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "thiserror-impl 2.0.18",
+      "to": "quote 1.0.45",
+      "dependency_name": "quote"
+    },
+    {
+      "from": "thiserror-impl 2.0.18",
+      "to": "syn 2.0.117",
+      "dependency_name": "syn"
+    },
+    {
+      "from": "triomphe 0.1.15",
+      "to": "serde 1.0.228",
+      "dependency_name": "serde"
+    },
+    {
+      "from": "triomphe 0.1.15",
+      "to": "stable_deref_trait 1.2.1",
+      "dependency_name": "stable_deref_trait"
+    },
+    {
+      "from": "windows 0.62.2",
+      "to": "windows-collections 0.3.2",
+      "dependency_name": "windows-collections"
+    },
+    {
+      "from": "windows 0.62.2",
+      "to": "windows-core 0.62.2",
+      "dependency_name": "windows-core"
+    },
+    {
+      "from": "windows 0.62.2",
+      "to": "windows-future 0.3.2",
+      "dependency_name": "windows-future"
+    },
+    {
+      "from": "windows 0.62.2",
+      "to": "windows-numerics 0.3.1",
+      "dependency_name": "windows-numerics"
+    },
+    {
+      "from": "windows-collections 0.3.2",
+      "to": "windows-core 0.62.2",
+      "dependency_name": "windows-core"
+    },
+    {
+      "from": "windows-core 0.62.2",
+      "to": "windows-implement 0.60.2",
+      "dependency_name": "windows-implement"
+    },
+    {
+      "from": "windows-core 0.62.2",
+      "to": "windows-interface 0.59.3",
+      "dependency_name": "windows-interface"
+    },
+    {
+      "from": "windows-core 0.62.2",
+      "to": "windows-link 0.2.1",
+      "dependency_name": "windows-link"
+    },
+    {
+      "from": "windows-core 0.62.2",
+      "to": "windows-result 0.4.1",
+      "dependency_name": "windows-result"
+    },
+    {
+      "from": "windows-core 0.62.2",
+      "to": "windows-strings 0.5.1",
+      "dependency_name": "windows-strings"
+    },
+    {
+      "from": "windows-future 0.3.2",
+      "to": "windows-core 0.62.2",
+      "dependency_name": "windows-core"
+    },
+    {
+      "from": "windows-future 0.3.2",
+      "to": "windows-link 0.2.1",
+      "dependency_name": "windows-link"
+    },
+    {
+      "from": "windows-future 0.3.2",
+      "to": "windows-threading 0.2.1",
+      "dependency_name": "windows-threading"
+    },
+    {
+      "from": "windows-implement 0.60.2",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "windows-implement 0.60.2",
+      "to": "quote 1.0.45",
+      "dependency_name": "quote"
+    },
+    {
+      "from": "windows-implement 0.60.2",
+      "to": "syn 2.0.117",
+      "dependency_name": "syn"
+    },
+    {
+      "from": "windows-interface 0.59.3",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "windows-interface 0.59.3",
+      "to": "quote 1.0.45",
+      "dependency_name": "quote"
+    },
+    {
+      "from": "windows-interface 0.59.3",
+      "to": "syn 2.0.117",
+      "dependency_name": "syn"
+    },
+    {
+      "from": "windows-numerics 0.3.1",
+      "to": "windows-core 0.62.2",
+      "dependency_name": "windows-core"
+    },
+    {
+      "from": "windows-numerics 0.3.1",
+      "to": "windows-link 0.2.1",
+      "dependency_name": "windows-link"
+    },
+    {
+      "from": "windows-result 0.4.1",
+      "to": "windows-link 0.2.1",
+      "dependency_name": "windows-link"
+    },
+    {
+      "from": "windows-strings 0.5.1",
+      "to": "windows-link 0.2.1",
+      "dependency_name": "windows-link"
+    },
+    {
+      "from": "windows-threading 0.2.1",
+      "to": "windows-link 0.2.1",
+      "dependency_name": "windows-link"
+    },
+    {
+      "from": "wyz 0.5.1",
+      "to": "tap 1.0.1",
+      "dependency_name": "tap"
+    },
+    {
+      "from": "zerocopy 0.8.50",
+      "to": "zerocopy-derive 0.8.50",
+      "dependency_name": "zerocopy-derive"
+    },
+    {
+      "from": "zerocopy-derive 0.8.50",
+      "to": "proc-macro2 1.0.106",
+      "dependency_name": "proc-macro2"
+    },
+    {
+      "from": "zerocopy-derive 0.8.50",
+      "to": "quote 1.0.45",
+      "dependency_name": "quote"
+    },
+    {
+      "from": "zerocopy-derive 0.8.50",
+      "to": "syn 2.0.117",
+      "dependency_name": "syn"
+    },
+    {
+      "from": "zigzag 0.1.0",
+      "to": "num-traits 0.2.19",
+      "dependency_name": "num-traits"
+    },
+    {
+      "from": "zune-jpeg 0.5.15",
+      "to": "zune-core 0.5.1",
+      "dependency_name": "zune-core"
+    }
+  ]
+}

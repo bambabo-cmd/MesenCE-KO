@@ -1,0 +1,9 @@
+<Project>
+  <!-- The native core is the SHA-verified official core for the exact source tag.
+       Managed-only customizations can be published on any .NET 8 SDK host. -->
+  <Target Name="PreBuildWindows" BeforeTargets="PreBuildEvent" Condition="'$(RuntimeIdentifier)' == 'win-x64'">
+    <Error Condition="'$(MesenDependenciesArchive)' == ''" Text="Set MesenDependenciesArchive to the verified Dependencies.zip." />
+    <Error Condition="!Exists('$(MesenDependenciesArchive)')" Text="MesenDependenciesArchive does not exist." />
+    <Copy SourceFiles="$(MesenDependenciesArchive)" DestinationFiles="$(MSBuildProjectDirectory)/Dependencies.zip" />
+  </Target>
+</Project>

@@ -1,0 +1,53 @@
+{
+  "name": "unicode-width",
+  "version": "0.2.2",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "kwantam <kwantam@gmail.com>",
+    "Manish Goregaokar <manishsmail@gmail.com>"
+  ],
+  "repository": "https://github.com/unicode-rs/unicode-width",
+  "homepage": "https://github.com/unicode-rs/unicode-width",
+  "crate_url": "https://static.crates.io/crates/unicode-width/unicode-width-0.2.2.crate",
+  "crate_sha256": "b4ac048d71ede7ee76d585517add45da530660ef4390e49b098733c6e897f254",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "2b3ffdf5745bce739a2d8c7c277074ec5f1753df8323746cc012ca2c2fe2d0b0",
+      "size": 94
+    },
+    {
+      "path": "COPYRIGHT",
+      "sha256": "23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d",
+      "size": 321
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "dbf0a72e293238d87afd46f58ba597408f40c86e372a1d0b271c89fb4c3639c4",
+      "size": 1681
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "89226314e939630cee63bbcaadb4710c9809e57a3117853fb8d443f0641563f1",
+      "size": 953
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0",
+      "size": 1071
+    }
+  ],
+  "license_files": [
+    "COPYRIGHT",
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

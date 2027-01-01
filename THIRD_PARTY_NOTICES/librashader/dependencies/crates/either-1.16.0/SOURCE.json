@@ -1,0 +1,44 @@
+{
+  "name": "either",
+  "version": "1.16.0",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/rayon-rs/either",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/either/either-1.16.0.crate",
+  "crate_sha256": "91622ff5e7162018101f2fea40d6ebf4a78bbe5a49736a2020649edf9693679e",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "3f0041c1992d886f8f19441bd5fd859e3a68cbc9f91d006494ec4bd587653bfc",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "1f4d971b97901d1420a508ca4c9cc7ec3e2114c782500e5192801509cf043725",
+      "size": 1505
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "f82350f4effc4946b40f8d37e3db28488319cf4def755d00f5687f7cf768621a",
+      "size": 879
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545",
+      "size": 1043
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

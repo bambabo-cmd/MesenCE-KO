@@ -1,0 +1,46 @@
+{
+  "name": "fdeflate",
+  "version": "0.3.7",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The image-rs Developers"
+  ],
+  "repository": "https://github.com/image-rs/fdeflate",
+  "homepage": "https://github.com/image-rs/fdeflate",
+  "crate_url": "https://static.crates.io/crates/fdeflate/fdeflate-0.3.7.crate",
+  "crate_sha256": "1e6853b52649d4ac5c0bd02320cddc5ba956bdb407c4b75a2c6b75bf51500f8c",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "2d015f7408904d9dbe4613dc70ae57f8c4974123aae9887a0529d7c93c8b2811",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "d5f832103c61c132a406b738c55d0fbc31de926186ded715816bc56ee04e3c53",
+      "size": 1350
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "7f18f454c5a2ae4597ed3701887ebb332c8c92327fd99a4fe476ff721aec92f6",
+      "size": 740
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "size": 10174
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "c77a4cf9da729987d0fe7ccd811e3bd27393914ddf3d23467c18cc22954513b3",
+      "size": 1036
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

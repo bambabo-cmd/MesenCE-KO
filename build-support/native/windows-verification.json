@@ -1,0 +1,174 @@
+{
+  "verified": true,
+  "verified_utc": "2026-11-23T11:45:39.750568+00:00",
+  "target": "Windows 10/11 x64",
+  "verification_scope": "Pinned file sizes and SHA256; PE32+ x64 architecture; required OpenGL C ABI exports; complete hard/delay-import DLL closure against app-local files and Windows system DLLs. This is static inspection, not Windows runtime execution.",
+  "files": [
+    {
+      "path": "build-support/native/windows/librashader.dll",
+      "size": 15157760,
+      "sha256": "1890f647c7fbe52d4cc591526db24367caca284996855c4565c6003c7e46f8cc"
+    },
+    {
+      "path": "build-support/native/windows/msvcp140.dll",
+      "size": 557728,
+      "sha256": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9"
+    },
+    {
+      "path": "build-support/native/windows/vcruntime140.dll",
+      "size": 124544,
+      "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066"
+    },
+    {
+      "path": "build-support/native/windows/vcruntime140_1.dll",
+      "size": 49792,
+      "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f"
+    },
+    {
+      "path": "build-support/native/windows/D3DX9_43.dll",
+      "size": 2404248,
+      "sha256": "36b84dfa0ef9d3ff3549a7ad54d2a8032bd22c879219ee1a959137c4ef8786c4"
+    },
+    {
+      "path": "build-support/native/windows/D3DCompiler_43.dll",
+      "size": 2529176,
+      "sha256": "ffedb064adc25328b24dcf145b04045a867a5574c931516d7845babf2a08937f"
+    },
+    {
+      "path": "build-support/native/windows/dxcompiler.dll",
+      "size": 22274872,
+      "sha256": "0689e2fee0a1c9df8662a59680469f24e2a3ad7ce6bbbcc9284f7a83172bfc59"
+    },
+    {
+      "path": "build-support/native/windows/dxil.dll",
+      "size": 1995584,
+      "sha256": "64be2368211d257a038a7d4ea6bb3e24c878eb8d588c7b8414fccf759b69c2ac"
+    }
+  ],
+  "required_exports_verified": [
+    "libra_error_free",
+    "libra_error_free_string",
+    "libra_error_write",
+    "libra_gl_filter_chain_create",
+    "libra_gl_filter_chain_frame",
+    "libra_gl_filter_chain_free",
+    "libra_gl_filter_chain_get_active_pass_count",
+    "libra_gl_filter_chain_set_param",
+    "libra_instance_abi_version",
+    "libra_instance_api_version",
+    "libra_preset_create_with_options",
+    "libra_preset_free",
+    "libra_preset_free_runtime_params",
+    "libra_preset_get_param",
+    "libra_preset_get_runtime_params",
+    "libra_preset_set_param"
+  ],
+  "imports": {
+    "librashader.dll": {
+      "imports": [
+        "D3DX9_43.dll",
+        "bcryptprimitives.dll",
+        "kernel32.dll",
+        "api-ms-win-core-synch-l1-2-0.dll",
+        "d3dcompiler_47.dll",
+        "ntdll.dll",
+        "oleaut32.dll",
+        "combase.dll",
+        "api-ms-win-core-winrt-error-l1-1-0.dll",
+        "KERNEL32.dll",
+        "SHELL32.dll",
+        "MSVCP140.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "delay_imports": [
+        "dxcompiler.dll",
+        "d3d12.dll"
+      ]
+    },
+    "msvcp140.dll": {
+      "imports": [
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "delay_imports": []
+    },
+    "vcruntime140.dll": {
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "KERNEL32.dll"
+      ],
+      "delay_imports": []
+    },
+    "vcruntime140_1.dll": {
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "VCRUNTIME140.dll",
+        "KERNEL32.dll"
+      ],
+      "delay_imports": []
+    },
+    "D3DX9_43.dll": {
+      "imports": [
+        "msvcrt.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "ADVAPI32.dll"
+      ],
+      "delay_imports": []
+    },
+    "D3DCompiler_43.dll": {
+      "imports": [
+        "msvcrt.dll",
+        "GDI32.dll",
+        "KERNEL32.dll"
+      ],
+      "delay_imports": []
+    },
+    "dxcompiler.dll": {
+      "imports": [
+        "KERNEL32.dll",
+        "ole32.dll",
+        "OLEAUT32.dll",
+        "ADVAPI32.dll"
+      ],
+      "delay_imports": []
+    },
+    "dxil.dll": {
+      "imports": [
+        "KERNEL32.dll",
+        "ADVAPI32.dll",
+        "ole32.dll"
+      ],
+      "delay_imports": []
+    }
+  }
+}

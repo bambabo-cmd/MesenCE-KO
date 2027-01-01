@@ -1,0 +1,40 @@
+{
+  "name": "codespan-reporting",
+  "version": "0.13.1",
+  "license_expression": "Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Brendan Zabarauskas <bjzaba@yahoo.com.au>"
+  ],
+  "repository": "https://github.com/brendanzab/codespan",
+  "homepage": "https://github.com/brendanzab/codespan",
+  "crate_url": "https://static.crates.io/crates/codespan-reporting/codespan-reporting-0.13.1.crate",
+  "crate_sha256": "af491d569909a7e4dee0ad7db7f5341fef5c614d5b8ec8cf765732aba3cff681",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "9861b3841c7d31024172db2c3b324d5212d915a9bacedb93c1694a1e8192fdbd",
+      "size": 131
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "f20fccee95ee70f154bc65de14a358341251124a60bc2403319b240867b9893e",
+      "size": 2354
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "36b73f8b11bc52d9068cfcdbfc9e50f136f52fc02b7326b574031b90045ad81e",
+      "size": 1434
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ]
+}

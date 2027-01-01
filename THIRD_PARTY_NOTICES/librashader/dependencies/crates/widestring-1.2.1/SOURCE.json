@@ -1,0 +1,44 @@
+{
+  "name": "widestring",
+  "version": "1.2.1",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/VoidStarKat/widestring-rs",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/widestring/widestring-1.2.1.crate",
+  "crate_sha256": "72069c3113ab32ab29e5584db3c6ec55d416895e60715417b5b883a357c3e471",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "3715fca347118930beed30a9df67a1203810d69b70f220f98a347bfe21fe66bc",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "8cecd03a6bb6ee0b02699b2b33029984eefc54c5dad21048fb7fd4554b6ad0c4",
+      "size": 1823
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "f134836ba24ead44490e6f1da277ea3daace1f990779f5761f981ac3f539bdb2",
+      "size": 1271
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "size": 10173
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1",
+      "size": 1036
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

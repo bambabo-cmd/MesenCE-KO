@@ -1,0 +1,40 @@
+{
+  "name": "microseh",
+  "version": "1.2.0",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [
+    "sonodima"
+  ],
+  "repository": "https://github.com/sonodima/microseh",
+  "homepage": "https://github.com/sonodima/microseh",
+  "crate_url": "https://static.crates.io/crates/microseh/microseh-1.2.0.crate",
+  "crate_sha256": "2c21a3b5df1f93ad17fea4bdf3c99fbd841cda0d4102cd42a6003ff3fdf89b59",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "883625a2867b5bfe382e33b7a7d5a5f3096d6dd13f53de8a3695fee647d410d0",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "08bc50aba2b8a4b306c38df00d78987d8155b14307f4a5dec1ed770522be4ff6",
+      "size": 1599
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "175cc05595739a468405e4378fac6d129f39afa11e67a4aef58f7f33bd41d6c9",
+      "size": 720
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a54589f9b8a06956e33838a7fa6c1b627c12f7c4467fa5362a431b35a6186c32",
+      "size": 1086
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ]
+}

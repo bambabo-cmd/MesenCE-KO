@@ -1,0 +1,44 @@
+{
+  "name": "byteorder-lite",
+  "version": "0.1.0",
+  "license_expression": "Unlicense OR MIT",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/image-rs/byteorder-lite",
+  "homepage": "https://github.com/image-rs/byteorder-lite",
+  "crate_url": "https://static.crates.io/crates/byteorder-lite/byteorder-lite-0.1.0.crate",
+  "crate_sha256": "8f1fe948ff07f4bd06c30984e69f5b4899c516a3ef74f34df92a2df2ab535495",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "6f4f945547751f55214188b47a54755879ba8c4ddb74ba8aea0c573d29aadfb3",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "86ad0165e3fa2ad3ef17783be36336461747077416ee2279cc47a85cbfe9b786",
+      "size": 1298
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "b00ac42c0bf7483741251f313f2dbbb782f95df86426094344685c676bb62b5c",
+      "size": 753
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+      "size": 1081
+    },
+    {
+      "path": "UNLICENSE",
+      "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+      "size": 1211
+    }
+  ],
+  "license_files": [
+    "LICENSE-MIT",
+    "UNLICENSE"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "ash",
+  "version": "0.38.0+1.3.281",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Maik Klein <maikklein@googlemail.com>",
+    "Benjamin Saunders <ben.e.saunders@gmail.com>",
+    "Marijn Suijten <marijn@traverseresearch.nl>"
+  ],
+  "repository": "https://github.com/ash-rs/ash",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/ash/ash-0.38.0+1.3.281.crate",
+  "crate_sha256": "0bb44936d800fea8f016d7f2311c6a4f97aebd5dc86f09906139ec848cf3a46f",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "11c4b0291c4fcc9e447629b6a225ec5c6f937dc1253c49716b24e00808dcebc4",
+      "size": 97
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "96e66853e037752590472a80363488424ea6a5622370f147b6944cd619e89b50",
+      "size": 1411
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "0612c4d22214e8091c702a88f14e719d769dffcfd562034f5063da7487c5a6d8",
+      "size": 1101
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "0e8a410375e1ee5c75c6198b08b534fec6e5edef766cf971bab4a404542636ab",
+      "size": 9691
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "c733ccf8ab25df175a63d9d844677b98e3a5ab8f8de1c1616087e6868a7f948e",
+      "size": 1047
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

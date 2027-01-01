@@ -1,0 +1,46 @@
+{
+  "name": "glslang-sys",
+  "version": "0.8.1+275822a",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Ronny Chan <ronny@ronnychan.ca>"
+  ],
+  "repository": "https://github.com/SnowflakePowered/glslang-rs",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/glslang-sys/glslang-sys-0.8.1+275822a.crate",
+  "crate_sha256": "ec80baca8831e8414db40c562fd76ca6a32a792c1db990451d4e7d3cb246e1ed",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "8713bf083f6417cfce69506599883a880c04eb9856b59018ce91c2297457ab31",
+      "size": 105
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "e980ef46c53f00f888f23451a22a91d74fe5d9eeab3b451efd3a10ad81c0108a",
+      "size": 1181
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "938ebb2a5913daabaf1942d46810d8206fde08a599fdc3384498add262c8147c",
+      "size": 601
+    },
+    {
+      "path": "native/glslang/LICENSE.txt",
+      "sha256": "17e70c676e1521ff3e4686f04a2053d93a7e28a33be8de7ec37ab0ff72feb677",
+      "size": 54615
+    },
+    {
+      "path": "native/glslang/license-checker.cfg",
+      "sha256": "de8a63c8a32c3e003af75e66044248164392365f0178da624947cb1b0f3f8cb4",
+      "size": 1683
+    }
+  ],
+  "license_files": [
+    "native/glslang/LICENSE.txt",
+    "native/glslang/license-checker.cfg"
+  ]
+}

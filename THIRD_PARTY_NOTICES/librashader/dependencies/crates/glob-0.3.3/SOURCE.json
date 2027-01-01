@@ -1,0 +1,46 @@
+{
+  "name": "glob",
+  "version": "0.3.3",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The Rust Project Developers"
+  ],
+  "repository": "https://github.com/rust-lang/glob",
+  "homepage": "https://github.com/rust-lang/glob",
+  "crate_url": "https://static.crates.io/crates/glob/glob-0.3.3.crate",
+  "crate_sha256": "0cc23270f6e1808e30a928bdc84dea0b9b4136a8bc82338574f23baf47bbd280",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "861149153b886c52f0f5b13f9401c61e7cb7581d8a1e0874be0c57983d232c9e",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "1962525cc2a684e334a07ad2996eb587b5dbf678e58eb65733471570b49c0b6c",
+      "size": 1172
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "c5dde6f8a5a9bfe170a059cd67fa3cde5897a91da1b56bb036d405475cb3dadb",
+      "size": 493
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "size": 1071
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

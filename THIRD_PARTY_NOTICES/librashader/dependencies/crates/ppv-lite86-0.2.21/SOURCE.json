@@ -1,0 +1,46 @@
+{
+  "name": "ppv-lite86",
+  "version": "0.2.21",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The CryptoCorrosion Contributors"
+  ],
+  "repository": "https://github.com/cryptocorrosion/cryptocorrosion",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/ppv-lite86/ppv-lite86-0.2.21.crate",
+  "crate_sha256": "85eae3c4ed2f50dcfe72643da4befc30deadb458a9b590d720cde2f2b1e97da9",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "2fb1672300ee2dc24306b2ba3a58a3ecec6e4165154232e4ae7ab079226cbe65",
+      "size": 115
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "aa9337145bd03a6e76fd42c2ee5f07c5c23ff6b2eb73cfc35c3070d76c5bacb8",
+      "size": 1223
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "eab2d53c62ed1a81b0f7d9e1cda5c2a6c15b3b3ab2a8f2a2ec8fb5c865db46c9",
+      "size": 604
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "0218327e7a480793ffdd4eb792379a9709e5c135c7ba267f709d6f6d4d70af0a",
+      "size": 10854
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "4cada0bd02ea3692eee6f16400d86c6508bbd3bafb2b65fed0419f36d4f83e8f",
+      "size": 1076
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

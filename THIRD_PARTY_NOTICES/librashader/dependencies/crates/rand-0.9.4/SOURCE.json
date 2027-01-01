@@ -1,0 +1,53 @@
+{
+  "name": "rand",
+  "version": "0.9.4",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The Rand Project Developers",
+    "The Rust Project Developers"
+  ],
+  "repository": "https://github.com/rust-random/rand",
+  "homepage": "https://rust-random.github.io/book",
+  "crate_url": "https://static.crates.io/crates/rand/rand-0.9.4.crate",
+  "crate_sha256": "44c5af06bb1b7d3216d91932aed5265164bf384dc89cd6ba05cf59a35f5f76ea",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "4d7781edba06e909ef03d84fdec31b08b4b2d95d42ab28a7e78e617d28c94f6a",
+      "size": 94
+    },
+    {
+      "path": "COPYRIGHT",
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5",
+      "size": 569
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "9543c929e4d8fc322e530d03dda65c242a3afd00319decdbc1a2f65611db9a2c",
+      "size": 2274
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "76f5c504703e3e26333c64e7f8ace4eff85d5a86c01b94cc369da8af5e49ce26",
+      "size": 2575
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab",
+      "size": 9724
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b",
+      "size": 1117
+    }
+  ],
+  "license_files": [
+    "COPYRIGHT",
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

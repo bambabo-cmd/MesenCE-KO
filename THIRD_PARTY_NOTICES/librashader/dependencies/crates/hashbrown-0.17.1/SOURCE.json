@@ -1,0 +1,44 @@
+{
+  "name": "hashbrown",
+  "version": "0.17.1",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/rust-lang/hashbrown",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/hashbrown/hashbrown-0.17.1.crate",
+  "crate_sha256": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "b41a5623404ae232c5432fb7dfeb74f93c40f532ae057179b9a8b00982a006d4",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "afcb0e62d498f756bd4ddf69785c8282d01ee4fa40016158c7eac12ceb302f8c",
+      "size": 3847
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "3e1f9929f381f46f969ea49faab281dc3c6ee08b24ef41f3ac8e2eec209ca078",
+      "size": 3896
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2",
+      "size": 1060
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

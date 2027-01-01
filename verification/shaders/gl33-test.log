@@ -1,0 +1,35 @@
+PASS all bundled GLSLP presets parse (43)
+PASS Real CRT 14 passes and explicit feedback pass 6
+PASS preset parameter/path round trip
+PASS pass count overflow rejected
+PASS invalid feedback rejected before file access
+PASS out-of-range pass property rejected
+GPU=llvmpipe (LLVM 19.1.7, 256 bits) 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1
+PASS all bundled unique GLSL programs compile and link (19)
+PASS GL state clean after frame
+PASS production renderer compiles and presents simple preset
+PASS simple output contains picture
+PASS BGRA channel conversion and vertical orientation
+PASS GL state clean after frame
+PASS production renderer executes Real CRT 14-pass RGBA16F pipeline
+PASS CRT changes the picture
+PASS GL state clean after frame
+PASS same-frame repaint is deterministic
+PASS GL state clean after frame
+PASS curvature/brightness parameters change GPU output
+PASS GL state clean after frame
+PASS CRT-Pi compiles and renders
+PASS GL state clean after frame
+PASS GL state clean after frame
+PASS GL state clean after frame
+PASS feedback does not advance on repaint
+PASS feedback retains phosphor afterglow after input turns black
+PASS GL state clean after frame
+PASS feedback decays only on a new submitted frame
+PASS GL state clean after frame
+PASS failed preset keeps previous pipeline
+PASS failed load leaves same-frame picture unchanged
+PASS GL state clean after frame
+PASS game/state reset clears feedback history without advancing source
+PASS unchanged general video settings do not recompile shaders
+PASS general configuration reset propagates shader disable

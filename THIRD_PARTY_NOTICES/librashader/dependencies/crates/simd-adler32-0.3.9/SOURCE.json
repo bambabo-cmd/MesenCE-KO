@@ -1,0 +1,40 @@
+{
+  "name": "simd-adler32",
+  "version": "0.3.9",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [
+    "Marvin Countryman <me@maar.vin>"
+  ],
+  "repository": "https://github.com/mcountryman/simd-adler32",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/simd-adler32/simd-adler32-0.3.9.crate",
+  "crate_sha256": "703d5c7ef118737c72f1af64ad2f6f8c5e1921f818cdcb97b8fe6fc69bf66214",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "0ef7ef32a80087908b5365cb291157b8eb5a6c1045d9bbac98b3b412a9241cf2",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "65f1010e28fcd07973259d53e705388091e9dde5aca820b82952717caf90db05",
+      "size": 1401
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "4c1b527f20a81371719bc1f952b2712657320506966ed9757f5deebcafc158c5",
+      "size": 790
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "42a35170233e83e18856792e748de4c1ce4a63b2afce9a370c89ef3fe23f9f2d",
+      "size": 1078
+    }
+  ],
+  "license_files": [
+    "LICENSE.md"
+  ]
+}

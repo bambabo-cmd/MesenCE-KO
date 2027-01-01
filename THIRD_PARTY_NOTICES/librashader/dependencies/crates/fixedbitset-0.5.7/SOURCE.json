@@ -1,0 +1,46 @@
+{
+  "name": "fixedbitset",
+  "version": "0.5.7",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "bluss"
+  ],
+  "repository": "https://github.com/petgraph/fixedbitset",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/fixedbitset/fixedbitset-0.5.7.crate",
+  "crate_sha256": "1d674e81391d1e1ab681a28d99df07927c6d4aa5b027d7da16ba32d1d21ecd99",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "fa5b3ff7eab1a6d5452abba6db61eda70997f8d265e0d44cf954b9d4734ac36e",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "8d265c4f6d6f71a27e1671cc712dbe77274dae1431f455b99b347b8650c1ece0",
+      "size": 1130
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "ef1b9e1c079d216f9ce96b033adca382774a11099dfdbdfa772a32a9b9861fa6",
+      "size": 641
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "ce592787ff2321feab698a4c612237f4378cc658ebb1d472913e5802cc47afb4",
+      "size": 1048
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

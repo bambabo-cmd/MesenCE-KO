@@ -1,0 +1,50 @@
+{
+  "name": "zune-core",
+  "version": "0.5.1",
+  "license_expression": "MIT OR Apache-2.0 OR Zlib",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/etemesi254/zune-image",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/zune-core/zune-core-0.5.1.crate",
+  "crate_sha256": "cb8a0807f7c01457d0379ba880ba6322660448ddebc890ce29bb64da71fb40f9",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "79900349a7b4b642cbdf718f1fc29647e98bc1d7375b089935e5b0e878a299b0",
+      "size": 110
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "b0e33995841bb927d17a2ed4e822ed0821034f53b8c8170d2282cee9a741d8b6",
+      "size": 1143
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "6016a27db0481f858441addb94b0b5bb705b2f70e986da01b7aa1a0624aa64e9",
+      "size": 771
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "d30047bca3b516639339a3c279bb84c3483124fb5a9dafe3c75056a85090e745",
+      "size": 1073
+    },
+    {
+      "path": "LICENSE-ZLIB",
+      "sha256": "d201d14804d3bcd3b944147173175e4abfbd838b7c8069b6bd3452496bf13e6c",
+      "size": 859
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "LICENSE-ZLIB"
+  ]
+}

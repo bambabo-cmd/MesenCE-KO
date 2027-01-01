@@ -1,0 +1,4 @@
+shaders=1
+shader0="base/shaders/lut.glsl"
+textures=ColorLUT
+ColorLUT="missing.png"

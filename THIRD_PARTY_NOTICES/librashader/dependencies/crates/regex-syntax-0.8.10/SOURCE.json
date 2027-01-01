@@ -1,0 +1,53 @@
+{
+  "name": "regex-syntax",
+  "version": "0.8.10",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "The Rust Project Developers",
+    "Andrew Gallant <jamslam@gmail.com>"
+  ],
+  "repository": "https://github.com/rust-lang/regex",
+  "homepage": "https://github.com/rust-lang/regex/tree/master/regex-syntax",
+  "crate_url": "https://static.crates.io/crates/regex-syntax/regex-syntax-0.8.10.crate",
+  "crate_sha256": "dc897dd8d9e8bd1ed8cdad82b5966c3e0ecae09fb1907d58efaa013543185d0a",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "47a21948a4b18c4c1b2f8f9bf0ab57906a5dc38f7912a8e1b1df4c367a0a61eb",
+      "size": 106
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "3ae6ebabbe2e3e56f5499bc2a3ea4d268c0eb28fe11ff9d53bde41d18aaad03a",
+      "size": 2094
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "1138581b9b6d57b000926e72ed1d972776949740836913c754bb068e2372fe7a",
+      "size": 2007
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "size": 1071
+    },
+    {
+      "path": "src/unicode_tables/LICENSE-UNICODE",
+      "sha256": "74db5baf44a41b1000312c673544b3374e4198af5605c7f9080a402cec42cfa3",
+      "size": 2847
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "src/unicode_tables/LICENSE-UNICODE"
+  ]
+}

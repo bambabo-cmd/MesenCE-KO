@@ -1,0 +1,41 @@
+{
+  "name": "radium",
+  "version": "0.7.0",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [
+    "Nika Layzell <nika@thelayzells.com>",
+    "myrrlyn <self@myrrlyn.dev>"
+  ],
+  "repository": "https://github.com/bitvecto-rs/radium",
+  "homepage": "https://github.com/bitvecto-rs/radium",
+  "crate_url": "https://static.crates.io/crates/radium/radium-0.7.0.crate",
+  "crate_sha256": "dc33ff2d4973d518d823d61aa239014831e521c75da58e3df4840d3f47749d09",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "bfc89c873a70587ef4cae76a2bf6f821a9b18ae10d8f6b57100c47d95b4cce9b",
+      "size": 74
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "b41fc2b1f6259ab32f9c93aeb73074efa00739c587a4ebbf5c13beb45a9edb3f",
+      "size": 1093
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "ac6b24ea8c3e17822772c1a9a30455a068bdf4d4107178e17a65eb2cf4f08291",
+      "size": 631
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "13f4cc9fbc8d4a447b28aa84019c10ad4abf4b5f6919db061bf6690ccc23bc02",
+      "size": 1079
+    }
+  ],
+  "license_files": [
+    "LICENSE.txt"
+  ]
+}

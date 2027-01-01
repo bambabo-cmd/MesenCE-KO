@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "recorded_utc": "2026-11-23T11:50:33.5237235+00:00",
+  "runtime": ".NET 8.0.34",
+  "operating_system": "Debian GNU/Linux 13 (trixie)",
+  "production_source": "UI/Utilities/ShaderCatalog.cs",
+  "production_source_sha256": "001948bc0d6ebe0c9f4bf11388094d28e42c65394d5e1c81a10be811bd564ac2",
+  "fixture_entries": [
+    "crt.glslp",
+    "\uD3F4\uB354 \uC774\uB984/same.glslp",
+    "\uD3F4\uB354 \uC774\uB984/slang/chain.SLANGP",
+    "\uD3F4\uB354 \uC774\uB984/sub/same.GLSLP",
+    "\uD3F4\uB354 \uC774\uB984/sub/effect.GLSL",
+    "\uD3F4\uB354 \uC774\uB984/slang/effect.SLANG"
+  ],
+  "shipped_catalog_entries": 64,
+  "checks": [
+    {
+      "Name": "recursive_discovery",
+      "Status": "pass",
+      "Detail": "Both nested folders and all six supported preset/source fixtures must be discovered."
+    },
+    {
+      "Name": "unicode_and_spaces",
+      "Status": "pass",
+      "Detail": "Korean names and spaces must survive filesystem discovery."
+    },
+    {
+      "Name": "duplicate_basename_labels",
+      "Status": "pass",
+      "Detail": "The two same.glslp basenames must retain distinct relative-path labels."
+    },
+    {
+      "Name": "supported_extensions_ignore_case",
+      "Status": "pass",
+      "Detail": "GLSL, GLSLP, Slang and SLANGP are discovered, including uppercase extensions."
+    },
+    {
+      "Name": "presets_before_sources",
+      "Status": "pass",
+      "Detail": "All four presets precede both standalone source files."
+    },
+    {
+      "Name": "builtin_label_and_order",
+      "Status": "pass",
+      "Detail": "The root crt.glslp retains its friendly built-in label and priority."
+    },
+    {
+      "Name": "unsupported_cg_filtered",
+      "Status": "pass",
+      "Detail": "Legacy Cg source and presets are not offered as supported entries."
+    },
+    {
+      "Name": "symlink_cycle",
+      "Status": "pass",
+      "Detail": "A symbolic link to the root does not recurse or duplicate entries."
+    },
+    {
+      "Name": "missing_folder",
+      "Status": "pass",
+      "Detail": "A folder that does not exist produces an empty catalog."
+    }
+  ]
+}

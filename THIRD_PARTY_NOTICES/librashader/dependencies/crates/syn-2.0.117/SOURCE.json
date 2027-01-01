@@ -1,0 +1,46 @@
+{
+  "name": "syn",
+  "version": "2.0.117",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "David Tolnay <dtolnay@gmail.com>"
+  ],
+  "repository": "https://github.com/dtolnay/syn",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/syn/syn-2.0.117.crate",
+  "crate_sha256": "e665b8803e7b1d2a727f4023456bbbbe74da67099c585258af0ad9c5013b9b99",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "c2cf758eef247da6ef8ac19fe3ebe156ae26397bfbee100e56a160fb32f70727",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "43affc9aa6ba5823974fb5ffe300e0f94e29a3f39e4da3dbacaab2e5138e82b5",
+      "size": 5007
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "371711e65f0ca50cce00b686e4032023530203b5da54842b7071d4c0db59218d",
+      "size": 2413
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "size": 9723
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "size": 1023
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

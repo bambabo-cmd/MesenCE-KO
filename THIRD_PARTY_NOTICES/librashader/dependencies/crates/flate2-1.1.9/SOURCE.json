@@ -1,0 +1,47 @@
+{
+  "name": "flate2",
+  "version": "1.1.9",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "Alex Crichton <alex@alexcrichton.com>",
+    "Josh Triplett <josh@joshtriplett.org>"
+  ],
+  "repository": "https://github.com/rust-lang/flate2-rs",
+  "homepage": "https://github.com/rust-lang/flate2-rs",
+  "crate_url": "https://static.crates.io/crates/flate2/flate2-1.1.9.crate",
+  "crate_sha256": "843fba2746e448b37e26a819579957415c8cef339bf08564fe8b7ddbd959573c",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "2f2b2f2c5303d08333d3be75473f84be0a7a9811876cf74bf847c2773f4ab7fb",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "06464242e6674c339ff6c564551fddc9288a57c2bc1b78f363a643d7c566f007",
+      "size": 5253
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "688299f32b3704baf5e47d817587ca8a2be8e0a3b2bf767b8fca5df45e5e37b9",
+      "size": 6225
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "025436edff4cfcdde17a5811fdea78892d8482efd1abdec5a17872d07a4f2112",
+      "size": 1062
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

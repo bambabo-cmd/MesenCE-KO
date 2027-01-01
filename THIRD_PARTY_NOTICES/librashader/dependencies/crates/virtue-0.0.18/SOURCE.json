@@ -1,0 +1,38 @@
+{
+  "name": "virtue",
+  "version": "0.0.18",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/bincode-org/virtue",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/virtue/virtue-0.0.18.crate",
+  "crate_sha256": "051eb1abcf10076295e815102942cc58f9d5e3b4560e46e53c21e8ff6f3af7b1",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "f6207a6885b6b40c035918be786cefa1d6069596fc0cc017e37ed62944af4ee1",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "a19fad882bf15d7a7dd6b6effdebf700d780f71670f71fcbcc188dfc91e016fd",
+      "size": 963
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "359e27d719361533c822fb25a11e518477fdb2f16c65c5c3c65323b8c0b64f64",
+      "size": 411
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "ddcbb6914b62d5bebc3cb58ebe8d2738ffa9a48555469bbcbe65159979b878cf",
+      "size": 1103
+    }
+  ],
+  "license_files": [
+    "LICENSE.md"
+  ]
+}

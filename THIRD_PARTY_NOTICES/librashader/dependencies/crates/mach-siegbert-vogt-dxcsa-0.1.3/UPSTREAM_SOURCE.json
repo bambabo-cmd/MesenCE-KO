@@ -1,0 +1,14 @@
+{
+  "source_repository": "https://github.com/SnowflakePowered/spirv-to-dxil-rs",
+  "source_commit": "f512841daf78db28c5171164e6c2845a27928f23",
+  "commit_origin": "checksum-verified crate .cargo_vcs_info.json",
+  "crate_published_with_dirty_worktree": false,
+  "files": [
+    {
+      "path": "upstream-root/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/SnowflakePowered/spirv-to-dxil-rs/f512841daf78db28c5171164e6c2845a27928f23/LICENSE.md",
+      "sha256": "74baca8a86039cfe7dfc7e3204dbcfee90123fcd16dbf76f66db85e8ebdb1cdb",
+      "size": 1105
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "checks": 67,
+  "runtime": ".NET SDK 8.0.428 on Linux x64",
+  "command": "dotnet run --project tests/KoInputCapture/KoInputCapture.csproj --configuration Release",
+  "verified": [
+    "initial held input suppressed",
+    "stable press-release gate",
+    "one capture per physical cycle",
+    "repeat prevention",
+    "simultaneous input rejection and recovery",
+    "cancel/reset discards pending key",
+    "XInput button masks 1-16",
+    "trigger thresholds match native Mesen Windows reader",
+    "stick deadzones match native Mesen Windows reader",
+    "full-state reading unaffected by more than three held buttons",
+    "XInput port/code boundary validation"
+  ],
+  "not_verified": [
+    "physical gamepad hardware input",
+    "Windows UI runtime and focus behavior"
+  ]
+}

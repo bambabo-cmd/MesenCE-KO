@@ -1,0 +1,40 @@
+{
+  "name": "array-concat",
+  "version": "0.5.5",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [
+    "inspier <devdevin541@gmail.com>"
+  ],
+  "repository": "https://github.com/inspier/array-concat",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/array-concat/array-concat-0.5.5.crate",
+  "crate_sha256": "de9067cfeb22d851858da2a5af9a82e385d363623094efa61cef7a45e651fc81",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "36342572d32fc26b329cd11b26f9ad709addca772455a410cf0b5ab62878ef52",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "39f8503838bacc339c06feb64f89fb8ceb7a6407605fb686e8bd48a6bf7cabdf",
+      "size": 1020
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "7747c6a1e91c93d16682186684c424bc0b0630b591ea894af0d960aa7e6cfd30",
+      "size": 372
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "7c978404f381993fbfff263f8675fd26699c83aa8b21ce724247203ad6b5c9fb",
+      "size": 1064
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ]
+}

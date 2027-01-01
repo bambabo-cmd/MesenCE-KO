@@ -1,0 +1,46 @@
+{
+  "name": "arrayvec",
+  "version": "0.7.6",
+  "license_expression": "MIT OR Apache-2.0",
+  "license_file": null,
+  "authors": [
+    "bluss"
+  ],
+  "repository": "https://github.com/bluss/arrayvec",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/arrayvec/arrayvec-0.7.6.crate",
+  "crate_sha256": "7c02d123df017efcdfbd739ef81735b36c5ba83ec3c59c80a9d7ecc718f92e50",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "1ef8308fb4d0d339fa4af5def4c223fd1448028393815c87fbb1bf894ffa263d",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "ed90cef00235d8e2b9a3027e11baed38b66a2cf6003bccd805c056c1ec70c722",
+      "size": 2101
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "005452a286b000b817a3b0671af8d450894eea0f58e5563477844b70081752fc",
+      "size": 1208
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "size": 10847
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "4da95ec4ecb65b738d470b7d762894ad9c97da93e6cbfb18b570fc2c96f4b871",
+      "size": 1071
+    }
+  ],
+  "license_files": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

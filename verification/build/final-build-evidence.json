@@ -1,0 +1,38 @@
+{
+  "product": "MesenCE KO 2.2.1 R1 TEST",
+  "edition": "20261120_01",
+  "target": "win-x64",
+  "upstream_version": "2.2.1",
+  "upstream_commit": "20ba206cef5ba207c21203176d02cb9f43dda9fb",
+  "native_core_modified": false,
+  "sdk": "8.0.428",
+  "runtime": "8.0.34",
+  "self_contained": true,
+  "publish_warnings": 0,
+  "publish_errors": 0,
+  "windows_runtime_verified": false,
+  "input_assertions_passed": 67,
+  "managed_behavior_assertions_passed": 56,
+  "shader_assertions_per_backend": 34,
+  "shader_unique_check_names_per_backend": 24,
+  "bundled_presets_parsed": 43,
+  "unique_shader_programs_linked": 19,
+  "binary_sha256": {
+    "Mesen.exe": "a9fb79bd8a186998f4fc09e0d886cc9ffb6fef36575c7c8d79e42d5fa7f6a33e",
+    "Mesen.dll": "1defeb44b8a112fc831cad472b39c8441427039c803d96e58ca640ecb2ebf202"
+  },
+  "native_dependencies_archive_sha256": "8ed7c11111ee6db28a77be04d56e3042230af1f9c27657f636039d31ebc0064b",
+  "production_source_sha256": {
+    "UI/Config/PlaybackConfig.cs": "af2eae9d919df6e06553b55c17ba0d517421a38640bde8f8b8f2622e86699125",
+    "UI/Config/VideoConfig.cs": "037bdaa9c7758801121ad637c44c2af9b5ceb3b788759c7f66bca45e379cbf55",
+    "UI/Controls/ShaderRenderer.cs": "88f715730060709922cb565328273051d36fc446dc3606b4fb0e9f9cf52af146",
+    "UI/Utilities/ShaderPreset.cs": "700dd04aed04d226aaa7e5d29e1b2a9a03778baff2841af44cdc32f5dba1de35",
+    "UI/Utilities/ShaderRuntime.cs": "d1a35f57d3a8844d1f4e39d72aa0a068da2acbddc2ddf8da29b369699c8621b3",
+    "UI/Utilities/BatchCaptureGate.cs": "7ee3cfd12a5cda40398b94bac5d83dc740dd6ef18f77c37d07db4b49e2250961",
+    "UI/Utilities/XInputPlaybackReader.cs": "a63e0e806caec76fbe24cafd14cf2e2239b9745d59a54a683388981b4fc13090",
+    "UI/Utilities/PlaybackService.cs": "e327e64515d02b42590fba157665ad735cda13c00750db5ae465332b67f096a8",
+    "UI/Utilities/GameShortcutHelper.cs": "9a6ed170287317eaca0ca252268da90585e7f951312749abb785874152ebc558",
+    "UI/Windows/MainWindow.axaml.cs": "ab56787417db9112324feb6810a02e9b5d95fa744c39eed4566820a15fd669fc",
+    "UI/Config/FileAssociationHelper.cs": "7067a1d323041997007b31604dfc40d2a7815d3b300f7f510e5f2d93ce378774"
+  }
+}

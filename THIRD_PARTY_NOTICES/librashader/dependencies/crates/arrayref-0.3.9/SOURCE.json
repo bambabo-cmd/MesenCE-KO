@@ -1,0 +1,40 @@
+{
+  "name": "arrayref",
+  "version": "0.3.9",
+  "license_expression": "BSD-2-Clause",
+  "license_file": null,
+  "authors": [
+    "David Roundy <roundyd@physics.oregonstate.edu>"
+  ],
+  "repository": "https://github.com/droundy/arrayref",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/arrayref/arrayref-0.3.9.crate",
+  "crate_sha256": "76a2e8124351fda1ef8aaaa3bbd7ebbcb486bbcd4225aca0aa0d84bb2db8fecb",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "38cf63576b82b1cbd13a45debc16b4a8db667de12fc7e8f4262c828211734a60",
+      "size": 94
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "517b570f4136de5b5a07e1c41a84d6876227b09aab84e69e578bfa8be2e67546",
+      "size": 819
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "122da2bce2d1aea793e4dc4d38a98966c67f3339a4db2f8fc740bd74ce97e668",
+      "size": 323
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "1bc7e6f475b3ec99b7e2643411950ae2368c250dd4c5c325f80f9811362a94a1",
+      "size": 1336
+    }
+  ],
+  "license_files": [
+    "LICENSE"
+  ]
+}

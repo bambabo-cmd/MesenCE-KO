@@ -1,0 +1,15 @@
+{
+  "crate_url": "https://static.crates.io/crates/spirv-cross-sys/spirv-cross-sys-0.7.2+38681a3.crate",
+  "crate_sha256": "9291b270f65ee1e61842d0a4dadc707d3b1669d8001e0900433e341c897d5d1b",
+  "source_files_scanned": 53,
+  "unique_original_notice_blocks": 16,
+  "notice_file": "NATIVE_SOURCE_NOTICES.txt",
+  "notice_sha256": "38d8c0d003e1a1097055695cbb36d4af34f08e8e4d52432684e4ed71e0dbb255",
+  "build_metadata": [
+    {
+      "archive_path": "build.rs",
+      "saved_path": "NATIVE_BUILD.rs",
+      "sha256": "6490ef8ea94d008acb2e22afbde4f4d3ed7e8157c2fb8ae4232d9da544661f09"
+    }
+  ]
+}

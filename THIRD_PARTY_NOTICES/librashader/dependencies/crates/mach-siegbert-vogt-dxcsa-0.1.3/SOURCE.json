@@ -1,0 +1,36 @@
+{
+  "name": "mach-siegbert-vogt-dxcsa",
+  "version": "0.1.3",
+  "license_expression": "MIT",
+  "license_file": null,
+  "authors": [],
+  "repository": "https://github.com/SnowflakePowered/spirv-to-dxil-rs",
+  "homepage": null,
+  "crate_url": "https://static.crates.io/crates/mach-siegbert-vogt-dxcsa/mach-siegbert-vogt-dxcsa-0.1.3.crate",
+  "crate_sha256": "7d3e62358869047ad84e507d5bcd47e7f3917629947ba34ac0b3e5969db00a7b",
+  "cargo_lock_commit": "87e8a97b50516d997defeaa168173dcd185d4022",
+  "source_kind": "checksum-verified original crates.io archive",
+  "files": [
+    {
+      "path": ".cargo_vcs_info.json",
+      "sha256": "e7c1152119f8d739ebf8c50e743c43a80da77fbd8521c24c96038ef788840918",
+      "size": 118
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "b3acd8ca4fe7f347b2d3be3ccca845387908a730518ebb4857011c2173cff170",
+      "size": 847
+    },
+    {
+      "path": "Cargo.toml.orig",
+      "sha256": "2bf9fb547cb3144ec2193e4d7e69c8a14aa906d5f52525deaadaf3c108b30642",
+      "size": 450
+    },
+    {
+      "path": "README.md",
+      "sha256": "b21b476a59227f0f45b22e943191a9604c387845ea01f4386250a7e933de048f",
+      "size": 230
+    }
+  ],
+  "license_files": []
+}
