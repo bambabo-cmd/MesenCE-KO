@@ -1,0 +1,24 @@
+name: 배포 파일 옮겨오기
+
+# 사람이 Actions 화면에서 직접 실행할 때만 동작합니다.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: copy-releases
+  cancel-in-progress: false
+
+jobs:
+  copy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: retro-korean-patches의 배포 파일 확인 후 등록
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREFIX: mesen-ko-
+        run: bash .github/scripts/copy_releases.sh
